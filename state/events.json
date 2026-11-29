@@ -240,5 +240,9 @@
   "publish_at": "2026-12-05T18:00:00Z",
   "mode": "scheduled_public",
   "warnings": []
+ },
+ {
+  "at": "2026-11-29T21:52:38+00:00",
+  "msg": "Nothing ready to produce"
  }
 ]

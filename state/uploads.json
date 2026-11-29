@@ -251,5 +251,47 @@
   "uploaded_at": "2026-11-28T08:14:50+00:00",
   "plan_hash": "9ee0abd577358036",
   "warnings": []
+ },
+ "episodes/0017-stand-on-venus/shorts/short-01.json": {
+  "video_id": "rOMgyqiT1hU",
+  "title": "What If You Stood on Venus?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-04T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 61.8,
+  "uploaded_at": "2026-11-29T08:05:56+00:00",
+  "plan_hash": "031fa4d5ba5d09f6",
+  "warnings": []
+ },
+ "episodes/0020-earth-no-tilt/shorts/short-01.json": {
+  "video_id": "7W4wvLjkZ4o",
+  "title": "What If Earth Had No Tilt?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-05T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 61.9,
+  "uploaded_at": "2026-11-29T08:07:55+00:00",
+  "plan_hash": "e09a06604215811c",
+  "warnings": []
+ },
+ "episodes/0021-hear-like-bat/shorts/short-01.json": {
+  "video_id": "K1bN9GW7PsM",
+  "title": "What If You Could Hear Like a Bat?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-05T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Life",
+  "duration": 62.2,
+  "uploaded_at": "2026-11-29T08:09:24+00:00",
+  "plan_hash": "5dbfaa7b946549ee",
+  "warnings": []
  }
 }

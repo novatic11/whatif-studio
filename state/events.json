@@ -213,5 +213,32 @@
  {
   "at": "2026-11-28T21:49:42+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-11-29T08:05:57+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0017-stand-on-venus/shorts/short-01.json",
+  "video_id": "rOMgyqiT1hU",
+  "publish_at": "2026-12-04T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-11-29T08:07:56+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0020-earth-no-tilt/shorts/short-01.json",
+  "video_id": "7W4wvLjkZ4o",
+  "publish_at": "2026-12-05T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-11-29T08:09:25+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0021-hear-like-bat/shorts/short-01.json",
+  "video_id": "K1bN9GW7PsM",
+  "publish_at": "2026-12-05T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
  }
 ]

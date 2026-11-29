@@ -82,6 +82,7 @@ def _draw_planet(ctx, b, sx, sy, rpx, t, light_pos, light):
     rgb, a = bodies.render_sphere(b.get("planet", "earth"), rq, rot=b.get("rot0", 0.0) + t * b.get("spin", 0.05),
                                   light_dir=ld, light=light, seed=b.get("seed", 3), cloud_rot=t * 0.012,
                                   frozen=kf(b.get("frozen", 0.0), t),
+                                  tilt=kf(b.get("tilt", 0.35), t),
                                   atmosphere=(1.0, 0.85, 0.55) if b.get("planet") == "venus" else (0.35, 0.65, 1.0),
                                   atmo_strength=b.get("atmo", 0.9 if b.get("planet", "earth") == "earth" else 0.35))
     draw.paint_array(ctx, rgb, a, sx, sy, rpx / rq)
@@ -173,7 +174,7 @@ def cosmos(ctx, t, dur, p, env):
     """Free camera over a 2D world of stars, planets and black holes.
     bodies: [{kind: star|planet|black_hole, x, y, r, ...}]
     stars may set class: sun (default) | red_dwarf. planet kinds: earth|rocky|moon|gas|venus.
-    planets may add rings: {inner, outer, squash, angle, alpha, grow, color, shadow} (see _draw_rings)."""
+    planets may set tilt (radians, keyframable; default 0.35). planets may add rings: {inner, outer, squash, angle, alpha, grow, color, shadow} (see _draw_rings)."""
     cam = _camera(p, t)
     draw.background(ctx, env.pal)
     env.stars.draw(ctx, (cam.x, cam.y, cam.zoom), t, kf(p.get("star_alpha", 1.0), t))
@@ -462,10 +463,14 @@ def compare(ctx, t, dur, p, env):
     if p.get("mode", "bars") == "bars":
         top, bottom = 260, brand.H - 200
         bw = min(220, (brand.W - 300) / n * 0.6)
+        # soft ambient glow + empty bar tracks, so the frame never reads as black before bars grow
+        draw.glow(ctx, brand.W / 2, (top + bottom) / 2, brand.H * 0.55, env.pal["accent"], 0.10 * a)
         for i, it in enumerate(items):
             at = it.get("at", 0.4 + i * 0.5)
             u = in_out_cubic(window(t, at, 1.1))
             x = 150 + (brand.W - 300) * (i + 0.5) / n
+            ctx.set_source_rgba(*env.pal["muted"], 0.10 * a)
+            draw.rounded_rect(ctx, x - bw / 2, top, bw, bottom - top, min(14, bw / 4)); ctx.fill()
             h = (bottom - top) * (f(it["value"]) - lo) / (hi - lo + 1e-9) * u
             col = env.pal.get(it.get("color", "accent"), env.pal["accent"])
             g = cairo.LinearGradient(0, bottom - h, 0, bottom)
@@ -520,15 +525,19 @@ def timeline(ctx, t, dur, p, env):
         cam_x = (n - 1) * spacing / 2
     y = brand.H / 2 + 40
     x_of = lambda i: brand.W / 2 + i * spacing - cam_x
+    # soft ambient glow around the line, so the frame never reads as black before the first event
+    draw.glow(ctx, brand.W / 2, y, brand.H * 0.5, env.pal["accent"], 0.10 * a)
     ctx.set_source_rgba(*env.pal["muted"], 0.5 * a); ctx.set_line_width(3)
     ctx.move_to(x_of(0) - 400, y); ctx.line_to(x_of(n - 1) + 400, y); ctx.stroke()
     for i, e in enumerate(ev):
         at = e.get("at", 0.5 + i * 2.0)
         u = out_back(window(t, at, 0.6))
-        if u <= 0:
-            continue
         x = x_of(i)
         col = env.pal.get(e.get("color", "accent"), env.pal["accent"])
+        if u <= 0:  # upcoming event: faint ghost marker
+            ctx.set_source_rgba(*env.pal["muted"], 0.45 * a); ctx.set_line_width(2); ctx.new_path()
+            ctx.arc(x, y, 10, 0, 2 * math.pi); ctx.stroke()
+            continue
         draw.glow(ctx, x, y, 40 * u, col, 0.6)
         ctx.set_source_rgba(*col, 1); ctx.new_path(); ctx.arc(x, y, 12 * u, 0, 2 * math.pi); ctx.fill()
         up = i % 2 == 0
@@ -631,7 +640,7 @@ def _life(t, at, out, fade=0.5):
 @scene("figures")
 def figures(ctx, t, dur, p, env):
     """Clean vector silhouettes of living things (see studio/figures.py SHAPES:
-    person, head, bee, butterfly, beetle, flower, leaf, bird, dolphin, sea_slug, sun).
+    person, head, bee, butterfly, beetle, flower, leaf, bird, bat, dolphin, sea_slug, sun).
     params:
       backdrop: stars (default) | pulse | none
       title, kicker: optional heading near the top (y ~ 230)

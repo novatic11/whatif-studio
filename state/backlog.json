@@ -191,36 +191,6 @@
   "added": "2026-11-27"
  },
  {
-  "idea": "What if you could hear like a bat?",
-  "premise": "Human hearing extended into ultrasound.",
-  "angle": "Echolocation, the ultrasonic world of insects and rodents; blind people who echolocate.",
-  "theme": "life",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-28"
- },
- {
-  "idea": "What if Earth stopped tilting?",
-  "premise": "Axial tilt goes to zero.",
-  "angle": "No seasons, permanent climate bands; Milankovitch cycles and the Moon's stabilizing role.",
-  "theme": "earth",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-28"
- },
- {
   "idea": "What if you swallowed a tardigrade?",
   "premise": "The toughest animal meets your stomach.",
   "angle": "What tardigrades survive (vacuum, radiation, drying) and what they don't.",
@@ -234,5 +204,35 @@
    "advertiser_friendly": 5
   },
   "added": "2026-11-28"
+ },
+ {
+  "idea": "What if Earth's core cooled down?",
+  "premise": "The inner heat engine fades.",
+  "angle": "No geodynamo, no plate tectonics, a quieter and eventually Mars-like planet.",
+  "theme": "earth",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 4,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-11-29"
+ },
+ {
+  "idea": "What if the Moon had a thick atmosphere?",
+  "premise": "Give the Moon an Earth-like sky.",
+  "angle": "How long it could hold one, and evidence the Moon briefly had a volcanic atmosphere billions of years ago.",
+  "theme": "space",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-11-29"
  }
 ]

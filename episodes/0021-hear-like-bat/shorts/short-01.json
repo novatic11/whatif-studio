@@ -1,0 +1,352 @@
+{
+ "title": "What If You Could Hear Like a Bat?",
+ "palette": "violet",
+ "music_mood": "mystery",
+ "seed": 121,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0021-hear-like-bat-short-01",
+ "sources": [
+  {
+   "title": "Scientific American: How do bats echolocate and how are they adapted to this activity?",
+   "url": "https://www.scientificamerican.com/article/how-do-bats-echolocate-an/"
+  },
+  {
+   "title": "BioScience (2008): A Wide Range of Hearing",
+   "url": "https://bioone.org/journals/bioscience/volume-58/issue-7/B580717/A-Wide-Range-of-Hearing/10.1641/B580717.full"
+  },
+  {
+   "title": "Thaler, Arnott & Goodale (2011), PLOS ONE: Neural Correlates of Natural Human Echolocation in Early and Late Blind Echolocation Experts",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3102086"
+  },
+  {
+   "title": "Scientific American: Anyone Can Learn Echolocation in Just 10 Weeks, and It Remodels Your Brain",
+   "url": "https://www.scientificamerican.com/article/anyone-can-learn-echolocation-in-just-10-weeks-and-it-remodels-your-brain/"
+  },
+  {
+   "title": "Maryland DNR: Bat Echolocation",
+   "url": "https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/bats/batelocu.aspx"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Human hearing normally tops out around 20 kHz; bat echolocation calls range roughly 20 to 200 kHz, so we cannot hear most of them",
+   "source": 0
+  },
+  {
+   "claim": "Bat calls can be about 115-120 dB, comparable to a rock concert (measured close to the bat)",
+   "source": 1
+  },
+  {
+   "claim": "Bats use returning echoes to locate prey such as flying insects in the dark",
+   "source": 4
+  },
+  {
+   "claim": "A quiet night near bats would probably sound loud if we could hear ultrasound (inference from call loudness, phrased as 'probably')",
+   "source": 1
+  },
+  {
+   "claim": "Some blind people echolocate with mouth clicks, and in expert echolocators echoes activated visual cortex",
+   "source": 2
+  },
+  {
+   "claim": "In a study, blind and sighted beginners trained for 10 weeks learned to echolocate, and visual cortex (V1) responses to echoes increased",
+   "source": 3
+  }
+ ],
+ "meta": {
+  "title": "What If You Could Hear Like a Bat?",
+  "summary": "Bats shout into the night at volumes like a rock concert, just too high for us to hear. Gain their hearing and the dark gets loud, but people can already learn a version of their trick.",
+  "tags": [
+   "what if",
+   "bats",
+   "echolocation",
+   "ultrasound",
+   "hearing",
+   "human echolocation",
+   "brain",
+   "animals",
+   "science shorts"
+  ],
+  "playlist": "What If: Life"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "narration": "Imagine waking up tonight with a bat's hearing. You step outside, and the quiet night sky suddenly starts shouting.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "bat",
+      "x": 540,
+      "y": 640,
+      "size": [
+       [
+        0,
+        520
+       ],
+       [
+        6,
+        600
+       ]
+      ],
+      "color": "accent",
+      "at": 0.2,
+      "bob": 14,
+      "glow": 0.3
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@shouting",
+     "name": "drone_drop",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Hit like, then listen closely.",
+   "params": {
+    "lines": [
+     "LISTEN",
+     "CLOSELY"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "range",
+   "type": "compare",
+   "music_intensity": 0.55,
+   "narration": "Human ears top out around twenty kilohertz. Bat calls run from about there all the way up to two hundred.",
+   "params": {
+    "title": "HIGHEST PITCH",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "HUMANS",
+      "value": 20,
+      "display": "20 kHz",
+      "color": "muted",
+      "at": "@Human"
+     },
+     {
+      "label": "BATS",
+      "value": 200,
+      "display": "200 kHz",
+      "color": "accent",
+      "at": "@two"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@two",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "loud",
+   "type": "statement",
+   "music_intensity": 0.65,
+   "transition": "flash",
+   "narration": "And those calls aren't whispers. Close to the bat, some hit around a hundred and twenty decibels. That's as loud as a rock concert.",
+   "params": {
+    "kicker": "NEAR A BAT",
+    "lines": [
+     "~120 dB"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "overlays": [
+    {
+     "at": "@rock",
+     "dur": 2.2,
+     "text": "ROCK CONCERT",
+     "style": "label",
+     "y": 1250,
+     "size": 60,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@loud",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "type": "figures",
+   "music_intensity": 0.65,
+   "narration": "So a summer evening near a bat colony would probably sound less like crickets and more like a stadium.",
+   "params": {
+    "backdrop": "stars",
+    "title": "SUMMER EVENING",
+    "swarm": {
+     "shapes": [
+      "bat"
+     ],
+     "count": 14,
+     "seed": 4,
+     "area": [
+      120,
+      360,
+      960,
+      1050
+     ],
+     "size": 110,
+     "color": "accent",
+     "at": 0.3
+    }
+   }
+  },
+  {
+   "id": "echo",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "narration": "You'd hear the echoes too, bouncing back off trees, walls and moths. Bats use them to map the dark and snatch insects in mid-air.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "bat",
+      "x": [
+       [
+        0,
+        330
+       ],
+       [
+        5,
+        560
+       ]
+      ],
+      "y": 700,
+      "size": 380,
+      "color": "accent",
+      "at": 0.2
+     },
+     {
+      "shape": "beetle",
+      "x": 820,
+      "y": 560,
+      "size": 120,
+      "color": "warn",
+      "at": "@insects",
+      "out": 5.6,
+      "rot": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@echoes",
+     "dur": 2.0,
+     "text": "ECHO MAP",
+     "style": "label",
+     "y": 300,
+     "size": 56,
+     "color": "cool"
+    }
+   ]
+  },
+  {
+   "id": "humans",
+   "type": "figures",
+   "music_intensity": 0.65,
+   "transition": "dip",
+   "narration": "Here's the twist. Some blind people already do this, making tongue clicks and listening for what bounces back. In brain scans, those echoes light up visual areas.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "head",
+      "x": 540,
+      "y": 680,
+      "size": 520,
+      "color": "text",
+      "at": 0.2,
+      "detail_color": "muted",
+      "tint_at": "@light",
+      "to_color": "accent"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@clicks",
+     "dur": 2.0,
+     "text": "CLICK",
+     "style": "pop",
+     "x": 840,
+     "y": 440,
+     "size": 70,
+     "color": "cool"
+    },
+    {
+     "at": "@visual",
+     "dur": 2.2,
+     "text": "VISUAL CORTEX",
+     "style": "label",
+     "y": 1180,
+     "size": 56,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@clicks",
+     "name": "tick",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "train",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "narration": "And in one study, blind and sighted beginners picked up the basics in just ten weeks, and their brains' visual areas started answering echoes too.",
+   "params": {
+    "kicker": "BEGINNERS LEARNED IT IN",
+    "lines": [
+     "10 WEEKS"
+    ],
+    "accent_line": 0,
+    "backdrop": "stars"
+   }
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "transition": "dip",
+   "music_intensity": 0.8,
+   "tail": 0.7,
+   "narration": "So you'll never hear like a bat. But with some practice, you could learn to see a little like one.",
+   "params": {
+    "lines": [
+     "WHAT IF",
+     "YOU COULD",
+     "HEAR LIKE A BAT?"
+    ],
+    "accent_line": 2,
+    "size": 84,
+    "backdrop": "none"
+   }
+  }
+ ]
+}

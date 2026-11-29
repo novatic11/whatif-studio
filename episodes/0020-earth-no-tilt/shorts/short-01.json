@@ -1,0 +1,472 @@
+{
+ "title": "What If Earth Had No Tilt?",
+ "palette": "deep_space",
+ "music_mood": "mystery",
+ "seed": 120,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0020-earth-no-tilt-short-01",
+ "sources": [
+  {
+   "title": "NASA Science: Milankovitch (Orbital) Cycles and Their Role in Earth's Climate",
+   "url": "https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/"
+  },
+  {
+   "title": "U.S. Naval Observatory: The Seasons and the Earth's Orbit",
+   "url": "https://aa.usno.navy.mil/faq/seasons_orbit"
+  },
+  {
+   "title": "Laskar, Joutel & Robutel (1993), Nature: Stabilization of the Earth's obliquity by the Moon",
+   "url": "https://doi.org/10.1038/361615a0"
+  },
+  {
+   "title": "Laskar & Robutel (1993), Nature: The chaotic obliquity of the planets",
+   "url": "https://doi.org/10.1038/361608a0"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Earth's axis is currently tilted about 23.4 degrees",
+   "source": 0
+  },
+  {
+   "claim": "The tilt is why we have seasons; each hemisphere gets more sunlight when tilted toward the Sun",
+   "source": 1
+  },
+  {
+   "claim": "With no tilt, every day would be like an equinox, with roughly equal day and night everywhere (inference from how equinoxes work)",
+   "source": 1
+  },
+  {
+   "claim": "Smaller tilt means milder seasons with cooler summers at high latitudes, which lets snow and ice persist and build up",
+   "source": 0
+  },
+  {
+   "claim": "Over the last million years the tilt has varied between 22.1 and 24.5 degrees in a cycle of about 41,000 years",
+   "source": 0
+  },
+  {
+   "claim": "The Moon stabilizes Earth's obliquity; without it the tilt could vary chaotically from near 0 to about 85 degrees",
+   "source": 2
+  },
+  {
+   "claim": "Mars, with no large moon, has a chaotic obliquity",
+   "source": 3
+  }
+ ],
+ "meta": {
+  "title": "What If Earth Had No Tilt?",
+  "summary": "Stand Earth's axis perfectly upright and the seasons vanish, every day becomes an equinox, and the poles may slowly bury themselves in ice. And the Moon turns out to be what keeps our real tilt in check.",
+  "tags": [
+   "what if",
+   "earth",
+   "axial tilt",
+   "seasons",
+   "equinox",
+   "milankovitch cycles",
+   "moon",
+   "climate",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "narration": "Imagine Earth slowly straightening up, until its axis points perfectly upright, with no tilt at all.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       0.9
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -200,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": -560,
+      "y": -720,
+      "r": 120
+     },
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -200,
+      "r": 300,
+      "spin": 0.06,
+      "tilt": [
+       [
+        0,
+        0.41
+       ],
+       [
+        2.0,
+        0.41
+       ],
+       [
+        6.0,
+        0.0
+       ]
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@upright",
+     "dur": 2.2,
+     "text": "TILT: 0°",
+     "style": "label",
+     "y": 1280,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@straightening",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Drop a like, then let's see what we lose.",
+   "params": {
+    "lines": [
+     "WHAT DO",
+     "WE LOSE?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "lean",
+   "type": "statement",
+   "music_intensity": 0.55,
+   "narration": "Right now, Earth leans about twenty-three point four degrees. That lean is the reason we have seasons.",
+   "params": {
+    "kicker": "EARTH'S TILT TODAY",
+    "lines": [
+     "23.4°"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "overlays": [
+    {
+     "at": "@seasons",
+     "dur": 2.0,
+     "text": "= SEASONS",
+     "style": "label",
+     "y": 1250,
+     "size": 60,
+     "color": "cool"
+    }
+   ]
+  },
+  {
+   "id": "equinox",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "transition": "flash",
+   "narration": "Take it away, and every day becomes an equinox: roughly twelve hours of light and twelve of dark, everywhere, all year.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -220,
+       1.0
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -220,
+       1.15
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": -620,
+      "y": -220,
+      "r": 140
+     },
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 120,
+      "y": -220,
+      "r": 260,
+      "spin": 0.08,
+      "tilt": 0.0
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@twelve",
+     "dur": 3.0,
+     "text": "12 h DAY · 12 h NIGHT",
+     "style": "label",
+     "y": 1420,
+     "size": 58,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@equinox",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "nosummer",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "narration": "No summer and no winter, just the same weather, month after month. The tropics stay hot, and the poles get a low, weak Sun forever.",
+   "params": {
+    "lines": [
+     "NO SUMMER.",
+     "NO WINTER."
+    ],
+    "accent_line": 1,
+    "backdrop": "stars"
+   }
+  },
+  {
+   "id": "ice",
+   "type": "cosmos",
+   "music_intensity": 0.65,
+   "narration": "Cool summers are exactly what lets snow survive. Far north, it could probably pile up year after year into ice sheets.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       1.0
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -200,
+       1.2
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -200,
+      "r": 320,
+      "spin": 0.04,
+      "tilt": 0.0,
+      "frozen": [
+       [
+        0,
+        0
+       ],
+       [
+        7,
+        0.55
+       ]
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@ice",
+     "dur": 2.2,
+     "text": "ICE SHEETS GROW",
+     "style": "label",
+     "y": 1280,
+     "size": 60,
+     "color": "cool"
+    }
+   ]
+  },
+  {
+   "id": "wobble",
+   "type": "compare",
+   "music_intensity": 0.6,
+   "narration": "Our real tilt already wobbles, between about twenty-two and twenty-four and a half degrees, every forty-one thousand years.",
+   "params": {
+    "title": "EARTH'S TILT",
+    "mode": "bars",
+    "source": "NASA",
+    "items": [
+     {
+      "label": "MINIMUM",
+      "value": 22.1,
+      "display": "22.1°",
+      "color": "cool",
+      "at": "@twentytwo"
+     },
+     {
+      "label": "TODAY",
+      "value": 23.4,
+      "display": "23.4°",
+      "color": "accent",
+      "at": "@wobbles"
+     },
+     {
+      "label": "MAXIMUM",
+      "value": 24.5,
+      "display": "24.5°",
+      "color": "warn",
+      "at": "@twentyfour"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@fortyone",
+     "dur": 2.6,
+     "text": "41,000-YEAR CYCLE",
+     "style": "label",
+     "y": 220,
+     "size": 46,
+     "color": "muted"
+    }
+   ]
+  },
+  {
+   "id": "moon",
+   "type": "cosmos",
+   "music_intensity": 0.7,
+   "transition": "dip",
+   "narration": "And what keeps that wobble small is the Moon. Without it, calculations suggest our tilt could swing wildly, from nearly zero to over eighty degrees.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       0.8
+      ]
+     ],
+     [
+      9,
+      [
+       0,
+       -200,
+       0.95
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": -600,
+      "y": -760,
+      "r": 90
+     },
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -200,
+      "r": 200,
+      "spin": 0.06
+     },
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "r": 55,
+      "orbit": {
+       "cx": 0,
+       "cy": -200,
+       "r": 420,
+       "period": 9,
+       "phase": 0.2
+      },
+      "ghost_orbit": true,
+      "label": "MOON",
+      "label_alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@eighty",
+     "dur": 2.6,
+     "text": "0° ↔ 85°",
+     "style": "stat",
+     "y": 1250,
+     "size": 100,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@wildly",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "transition": "dip",
+   "music_intensity": 0.8,
+   "tail": 0.7,
+   "narration": "So every summer you've ever had comes from one small lean in our planet, quietly held steady by the Moon.",
+   "params": {
+    "lines": [
+     "WHAT IF",
+     "EARTH HAD",
+     "NO TILT?"
+    ],
+    "accent_line": 2,
+    "size": 92,
+    "backdrop": "none"
+   }
+  }
+ ]
+}

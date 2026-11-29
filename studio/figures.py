@@ -198,6 +198,35 @@ def bird(ctx, layer, t):
     ctx.close_path()
 
 
+def bat(ctx, layer, t):
+    """Bat in flight, front view, wings spread with a scalloped trailing edge; slow wing beats.
+    detail = ears' inner tone and wing finger bones."""
+    w = math.sin(t * 3.2)
+    lift = -0.10 * w  # wingtips rise and fall
+    if layer == "detail":
+        for sgn in (-1, 1):
+            for fx, fy in ((0.40, 0.20), (0.33, 0.05), (0.50, -0.02)):
+                capsule(ctx, sgn * 0.20, -0.12 + lift * 0.6, sgn * fx * 0.97, fy + lift * (0.7 if fy > 0 else 1.0), 0.008)
+        return
+    # body and head
+    ellipse(ctx, 0, 0.04, 0.075, 0.17)
+    circle(ctx, 0, -0.16, 0.07)
+    poly(ctx, [(-0.06, -0.19), (-0.085, -0.31), (-0.02, -0.21)])
+    poly(ctx, [(0.06, -0.19), (0.085, -0.31), (0.02, -0.21)])
+    # one wing per side: leading edge up to the wrist, out to the tip, scalloped back to the body
+    for sgn in (-1, 1):
+        ctx.new_sub_path()
+        ctx.move_to(sgn * 0.05, -0.08)
+        ctx.curve_to(sgn * 0.12, -0.16 + lift * 0.3, sgn * 0.17, -0.14 + lift * 0.5, sgn * 0.20, -0.12 + lift * 0.6)
+        ctx.curve_to(sgn * 0.32, -0.10 + lift * 0.8, sgn * 0.42, -0.06 + lift, sgn * 0.50, -0.02 + lift)
+        # scallops between finger tips
+        ctx.curve_to(sgn * 0.44, 0.06 + lift * 0.9, sgn * 0.42, 0.14 + lift * 0.8, sgn * 0.40, 0.20 + lift * 0.7)
+        ctx.curve_to(sgn * 0.36, 0.12 + lift * 0.6, sgn * 0.34, 0.09 + lift * 0.5, sgn * 0.33, 0.05 + lift * 0.5)
+        ctx.curve_to(sgn * 0.27, 0.10 + lift * 0.4, sgn * 0.22, 0.16 + lift * 0.3, sgn * 0.16, 0.20)
+        ctx.curve_to(sgn * 0.12, 0.14, sgn * 0.08, 0.14, sgn * 0.05, 0.16)
+        ctx.close_path()
+
+
 def dolphin(ctx, layer, t):
     """Dolphin, side view."""
     if layer != "base":
@@ -261,5 +290,5 @@ def sun(ctx, layer, t):
 SHAPES = {
     "person": person, "head": head, "bee": bee, "butterfly": butterfly, "beetle": beetle,
     "flower": flower, "leaf": leaf, "bird": bird, "dolphin": dolphin, "sea_slug": sea_slug,
-    "sun": sun,
+    "sun": sun, "bat": bat,
 }

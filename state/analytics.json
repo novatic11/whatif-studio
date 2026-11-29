@@ -32,34 +32,65 @@
      "subscribersGained": 2,
      "likes": 7,
      "shares": 0
+    },
+    {
+     "date": "2026-11-29",
+     "views": 348,
+     "estimatedMinutesWatched": 125,
+     "averageViewDuration": 37,
+     "averageViewPercentage": 60.73,
+     "subscribersGained": 2,
+     "likes": 8,
+     "shares": 0
     }
    ],
    "title": "What If the Sun Became a Black Hole?",
    "privacy": "public",
    "published": "2026-11-25T18:00:34Z",
-   "views": 358,
+   "views": 361,
    "likes": 8,
    "comments": 0,
    "analytics": {
     "video": "6F7MraHHZwg",
-    "views": 314,
-    "estimatedMinutesWatched": 118,
+    "views": 348,
+    "estimatedMinutesWatched": 125,
     "averageViewDuration": 37,
-    "averageViewPercentage": 61.01,
+    "averageViewPercentage": 60.73,
     "subscribersGained": 2,
-    "likes": 7,
+    "likes": 8,
     "shares": 0
    }
   },
   "tbu4xuPL4ME": {
    "item": "episodes/0002-moon-vanished/shorts/short-01.json",
-   "history": [],
+   "history": [
+    {
+     "date": "2026-11-29",
+     "views": 83,
+     "estimatedMinutesWatched": 33,
+     "averageViewDuration": 39,
+     "averageViewPercentage": 56.84,
+     "subscribersGained": 1,
+     "likes": 10,
+     "shares": 0
+    }
+   ],
    "title": "What If the Moon Vanished Tonight?",
    "privacy": "public",
    "published": "2026-11-26T18:00:07Z",
-   "views": 98,
+   "views": 101,
    "likes": 10,
-   "comments": 1
+   "comments": 1,
+   "analytics": {
+    "video": "tbu4xuPL4ME",
+    "views": 83,
+    "estimatedMinutesWatched": 33,
+    "averageViewDuration": 39,
+    "averageViewPercentage": 56.84,
+    "subscribersGained": 1,
+    "likes": 10,
+    "shares": 0
+   }
   },
   "x8qKCCr1DNE": {
    "item": "episodes/0003-earth-stopped-spinning/shorts/short-01.json",
@@ -67,7 +98,7 @@
    "title": "What If Earth Stopped Spinning?",
    "privacy": "public",
    "published": "2026-11-27T18:00:05Z",
-   "views": 149,
+   "views": 154,
    "likes": 3,
    "comments": 0
   },
@@ -77,9 +108,9 @@
    "title": "What If Betelgeuse Exploded Tonight?",
    "privacy": "public",
    "published": "2026-11-28T18:00:04Z",
-   "views": 11,
+   "views": 99,
    "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   "5JvPHps963I": {
    "item": "episodes/0005-insects-vanished/shorts/short-01.json",
@@ -103,20 +134,30 @@
      "subscribersGained": 0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "date": "2026-11-29",
+     "views": 48,
+     "estimatedMinutesWatched": 6,
+     "averageViewDuration": 15,
+     "averageViewPercentage": 24.98,
+     "subscribersGained": 0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "title": "What If Every Insect Vanished Overnight?",
    "privacy": "public",
    "published": "2026-11-26T01:00:14Z",
-   "views": 67,
+   "views": 69,
    "likes": 0,
    "comments": 0,
    "analytics": {
     "video": "5JvPHps963I",
-    "views": 4,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 7,
-    "averageViewPercentage": 11.52,
+    "views": 48,
+    "estimatedMinutesWatched": 6,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 24.98,
     "subscribersGained": 0,
     "likes": 0,
     "shares": 0
@@ -124,13 +165,34 @@
   },
   "ttWUJ90nyoI": {
    "item": "episodes/0006-human-photosynthesis/shorts/short-01.json",
-   "history": [],
+   "history": [
+    {
+     "date": "2026-11-29",
+     "views": 968,
+     "estimatedMinutesWatched": 274,
+     "averageViewDuration": 26,
+     "averageViewPercentage": 43.26,
+     "subscribersGained": 4,
+     "likes": 24,
+     "shares": 0
+    }
+   ],
    "title": "What If Humans Could Photosynthesize?",
    "privacy": "public",
    "published": "2026-11-27T01:00:30Z",
-   "views": 1387,
+   "views": 1394,
    "likes": 30,
-   "comments": 2
+   "comments": 2,
+   "analytics": {
+    "video": "ttWUJ90nyoI",
+    "views": 968,
+    "estimatedMinutesWatched": 274,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 43.26,
+    "subscribersGained": 4,
+    "likes": 24,
+    "shares": 0
+   }
   },
   "O_EF_40E3BQ": {
    "item": "episodes/0007-never-slept/shorts/short-01.json",
@@ -154,12 +216,22 @@
      "subscribersGained": 0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "date": "2026-11-29",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 38,
+     "averageViewPercentage": 61.4,
+     "subscribersGained": 0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "title": "What If You Never Slept Again?",
    "privacy": "public",
    "published": "2026-11-28T01:00:06Z",
-   "views": 83,
+   "views": 99,
    "likes": 3,
    "comments": 0,
    "analytics": {
@@ -177,20 +249,20 @@
    "item": "episodes/0009-fall-into-jupiter/shorts/short-01.json",
    "history": [],
    "title": "What If You Fell Into Jupiter?",
-   "privacy": "private",
-   "published": "2026-11-25T17:24:42Z",
-   "views": 0,
-   "likes": 0,
+   "privacy": "public",
+   "published": "2026-11-29T01:00:36Z",
+   "views": 69,
+   "likes": 5,
    "comments": 0
   },
   "zW-0kQktFhQ": {
    "item": "episodes/0010-hole-through-earth/shorts/short-01.json",
    "history": [],
    "title": "What If You Fell Through a Hole in the Earth?",
-   "privacy": "private",
-   "published": "2026-11-25T17:31:15Z",
-   "views": 0,
-   "likes": 0,
+   "privacy": "public",
+   "published": "2026-11-29T18:00:24Z",
+   "views": 184,
+   "likes": 10,
    "comments": 0
   },
   "u3ozmCwLQ4U": {
@@ -208,6 +280,16 @@
     },
     {
      "date": "2026-11-28",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 56,
+     "averageViewPercentage": 83.88,
+     "subscribersGained": 0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "date": "2026-11-29",
      "views": 1,
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 56,
@@ -313,6 +395,36 @@
    "views": 0,
    "likes": 0,
    "comments": 0
+  },
+  "rOMgyqiT1hU": {
+   "item": "episodes/0017-stand-on-venus/shorts/short-01.json",
+   "history": [],
+   "title": "What If You Stood on Venus?",
+   "privacy": "private",
+   "published": "2026-11-29T08:05:54Z",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  "7W4wvLjkZ4o": {
+   "item": "episodes/0020-earth-no-tilt/shorts/short-01.json",
+   "history": [],
+   "title": "What If Earth Had No Tilt?",
+   "privacy": "private",
+   "published": "2026-11-29T08:07:53Z",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  "K1bN9GW7PsM": {
+   "item": "episodes/0021-hear-like-bat/shorts/short-01.json",
+   "history": [],
+   "title": "What If You Could Hear Like a Bat?",
+   "privacy": "private",
+   "published": "2026-11-29T08:09:23Z",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   }
  },
  "channel": [],
@@ -326,20 +438,20 @@
    "minutes": 1
   },
   "YT_SEARCH": {
-   "views": 43,
-   "minutes": 9
+   "views": 73,
+   "minutes": 15
   },
   "RELATED_VIDEO": {
-   "views": 1,
+   "views": 2,
    "minutes": 0
   },
   "YT_OTHER_PAGE": {
-   "views": 9,
-   "minutes": 1
+   "views": 19,
+   "minutes": 5
   },
   "SHORTS": {
-   "views": 264,
-   "minutes": 106
+   "views": 1346,
+   "minutes": 417
   }
  },
  "channel_daily_28d": [
@@ -352,11 +464,18 @@
   ],
   [
    "2026-11-25",
-   319,
+   313,
    2,
    1,
    119
+  ],
+  [
+   "2026-11-26",
+   1129,
+   5,
+   0,
+   320
   ]
  ],
- "updated": "2026-11-28T19:06:06+00:00"
+ "updated": "2026-11-29T19:32:12+00:00"
 }

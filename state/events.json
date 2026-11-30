@@ -244,5 +244,31 @@
  {
   "at": "2026-11-29T21:52:38+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-11-30T08:10:10+00:00",
+  "msg": "QC failed (media)",
+  "item": "episodes/0022-sun-disappeared/shorts/short-01.json",
+  "failed": [
+   "black_frames"
+  ]
+ },
+ {
+  "at": "2026-11-30T08:11:55+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0023-neutron-star-spoon/shorts/short-01.json",
+  "video_id": "siU-BeU7Bng",
+  "publish_at": "2026-12-06T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-11-30T08:13:39+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0024-tough-as-tardigrade/shorts/short-01.json",
+  "video_id": "YMDY42EL68c",
+  "publish_at": "2026-12-06T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
  }
 ]

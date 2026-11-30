@@ -1,1 +1,24 @@
-{}
+{
+ "episodes/0022-sun-disappeared/shorts/short-01.json": {
+  "hash": "a563d5ddf082eb4c",
+  "stage": "media",
+  "failed": [
+   "black_frames"
+  ],
+  "details": {
+   "black_frames": {
+    "ok": false,
+    "value": [
+     [
+      2.2,
+      3.066667
+     ],
+     [
+      32.7,
+      33.433333
+     ]
+    ]
+   }
+  }
+ }
+}

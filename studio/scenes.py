@@ -48,10 +48,19 @@ def _camera(p, t):
 
 # ------------------------------------------------------------ body drawing
 def _draw_star(ctx, sx, sy, rpx, light, env, seed, t, cls="sun"):
-    """cls: sun (default, yellow-white) | red_dwarf (dim red M dwarf)."""
+    """cls: sun (default, yellow-white) | red_dwarf (dim red M dwarf) | neutron (blue-white neutron star)."""
     if rpx < 0.5:
         return
     red = cls == "red_dwarf"
+    if cls == "neutron":
+        draw.glow(ctx, sx, sy, rpx * 4.0, (0.35, 0.55, 1.0), 0.50 * min(light, 1.5))
+        rq = max(2, int(rpx))
+        rgb, a = bodies.render_sphere("neutron", rq, rot=t * 0.6, emissive=True, seed=seed, light=light)
+        draw.paint_array(ctx, rgb, a, sx, sy, rpx / rq)
+        ctx.set_operator(cairo.OPERATOR_ADD)
+        draw.glow(ctx, sx, sy, rpx * 1.5, (0.70, 0.84, 1.0), 0.35 * light)
+        ctx.set_operator(cairo.OPERATOR_OVER)
+        return
     draw.glow(ctx, sx, sy, rpx * 2.8, (0.95, 0.18, 0.06) if red else (1.0, 0.45, 0.10), 0.42 * min(light, 1.5))
     rq = max(2, int(rpx))
     rgb, a = bodies.render_sphere("red_dwarf" if red else "star", rq, rot=t * 0.02, emissive=True, seed=seed, light=light)
@@ -173,7 +182,7 @@ def _body_pos(b, t):
 def cosmos(ctx, t, dur, p, env):
     """Free camera over a 2D world of stars, planets and black holes.
     bodies: [{kind: star|planet|black_hole, x, y, r, ...}]
-    stars may set class: sun (default) | red_dwarf. planet kinds: earth|rocky|moon|gas|venus.
+    stars may set class: sun (default) | red_dwarf | neutron. planet kinds: earth|rocky|moon|gas|venus.
     planets may set tilt (radians, keyframable; default 0.35). planets may add rings: {inner, outer, squash, angle, alpha, grow, color, shadow} (see _draw_rings)."""
     cam = _camera(p, t)
     draw.background(ctx, env.pal)
@@ -247,10 +256,15 @@ def _label(ctx, x, y, s, env, alpha, size=30):
 @scene("light_travel")
 def light_travel(ctx, t, dur, p, env):
     """Light (or any signal) crossing a distance, with a timer.
-    params: start, end (s), counter_to (seconds shown), from_label, to_label, distance_label"""
+    params: start, end (s), counter_to (seconds shown), from_label, to_label, distance_label,
+      counter_label (default "TIME SINCE COLLAPSE"), source: black_hole (default) | none (an empty
+      spot where the source was, e.g. a vanished Sun). Layout adapts to vertical frames."""
     draw.background(ctx, env.pal)
     env.stars.draw(ctx, (0, 0, 1), t, 0.7)
-    x0, x1, y = 300, 1600, 560
+    if brand.W < brand.H:  # vertical: keep both ends inside the frame, upper half
+        x0, x1, y = 170, brand.W - 190, 700
+    else:
+        x0, x1, y = 300, 1600, 560
     start = p.get("start", 0.6)
     travel = max(0.5, p.get("end", start + 6.0) - start)
     u = window(t, start, travel)
@@ -277,8 +291,11 @@ def light_travel(ctx, t, dur, p, env):
         ctx.new_path()
         ctx.arc(x0, y, rr, -0.30, 0.30)
         ctx.stroke()
-    # source (black hole) and Earth
-    _draw_black_hole(ctx, x0, y, 46, t)
+    # source (black hole, or an empty marker) and Earth
+    if p.get("source", "black_hole") == "black_hole":
+        _draw_black_hole(ctx, x0, y, 46, t)
+    else:
+        draw.dashed_circle(ctx, x0, y, 46, env.pal["muted"], 0.6 * a, 2.0, (6, 8))
     earth_light = 1.0 - smooth(window(t, start + travel - 0.05, 1.6)) * 0.97
     b = {"planet": "earth", "spin": 0.08, "rot0": 2.0}
     _draw_planet(ctx, b, x1, y, 120, t, (x0, y), earth_light)
@@ -640,7 +657,8 @@ def _life(t, at, out, fade=0.5):
 @scene("figures")
 def figures(ctx, t, dur, p, env):
     """Clean vector silhouettes of living things (see studio/figures.py SHAPES:
-    person, head, bee, butterfly, beetle, flower, leaf, bird, bat, dolphin, sea_slug, sun).
+    person, head, bee, butterfly, beetle, flower, leaf, bird, bat, dolphin, sea_slug, sun,
+  tardigrade, tardigrade_tun).
     params:
       backdrop: stars (default) | pulse | none
       title, kicker: optional heading near the top (y ~ 230)

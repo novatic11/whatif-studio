@@ -15,22 +15,6 @@
   "added": "2026-11-25"
  },
  {
-  "idea": "What if a teaspoon of neutron star landed on Earth?",
-  "premise": "Neutron-star matter on Earth",
-  "angle": "Billions of tons in a spoon, and it wouldn't stay compressed",
-  "theme": "physics",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 5,
-   "evidence": 4,
-   "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-25",
-  "note": "2026-11-26: skipped; only popular-press sources for the off-star expansion; needs a solid physics source first"
- },
- {
   "idea": "What if Earth had no atmosphere?",
   "premise": "The atmosphere disappears",
   "angle": "Boiling blood, silence, temperature extremes like the Moon",
@@ -121,20 +105,6 @@
   "added": "2026-11-25"
  },
  {
-  "idea": "What if the Sun disappeared?",
-  "premise": "The Sun vanishes instantly.",
-  "angle": "8 minutes of light still arriving, then cold; Earth flies off in a straight line.",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 4,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-27"
- },
- {
   "idea": "What if Earth had two moons?",
   "premise": "A second moon joins ours.",
   "angle": "Tides, eclipses, orbital stability, and the hypothesis Earth once had a second moon.",
@@ -191,21 +161,6 @@
   "added": "2026-11-27"
  },
  {
-  "idea": "What if you swallowed a tardigrade?",
-  "premise": "The toughest animal meets your stomach.",
-  "angle": "What tardigrades survive (vacuum, radiation, drying) and what they don't.",
-  "theme": "life",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-28"
- },
- {
   "idea": "What if Earth's core cooled down?",
   "premise": "The inner heat engine fades.",
   "angle": "No geodynamo, no plate tectonics, a quieter and eventually Mars-like planet.",
@@ -234,5 +189,47 @@
    "advertiser_friendly": 5
   },
   "added": "2026-11-29"
+ },
+ {
+  "idea": "What if a Carrington-class solar storm hit today?",
+  "premise": "A solar superstorm like the 1859 Carrington Event strikes modern Earth.",
+  "angle": "Auroras near the tropics, telegraph sparks in 1859 vs power grids and satellites now; NOAA/NASA sources",
+  "scores": {
+   "curiosity": 5,
+   "payoff": 4,
+   "evidence": 5,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-11-30"
+ },
+ {
+  "idea": "What if humans could regrow limbs like an axolotl?",
+  "premise": "You lose a finger and it simply grows back.",
+  "angle": "Axolotl blastema regeneration, why mammals scar instead, kids' fingertip regrowth",
+  "scores": {
+   "curiosity": 5,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 3,
+   "freshness": 5,
+   "advertiser_friendly": 4
+  },
+  "added": "2026-11-30"
+ },
+ {
+  "idea": "What if you spent a year on Mars?",
+  "premise": "You live on Mars for a full Earth year.",
+  "angle": "38% gravity, radiation dose vs Earth (Curiosity RAD), bone loss, 24h37m sol",
+  "scores": {
+   "curiosity": 5,
+   "payoff": 4,
+   "evidence": 5,
+   "visual_fit": 4,
+   "freshness": 4,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-11-30"
  }
 ]

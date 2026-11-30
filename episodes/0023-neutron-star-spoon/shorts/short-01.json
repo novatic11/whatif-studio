@@ -1,0 +1,475 @@
+{
+ "title": "What If a Teaspoon of Neutron Star Landed on Earth?",
+ "palette": "deep_space",
+ "music_mood": "mystery",
+ "seed": 123,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0023-neutron-star-spoon-short-01",
+ "sources": [
+  {
+   "title": "NASA: New NASA Mission to Study Mysterious Neutron Stars, Aid in Deep Space Navigation (NICER)",
+   "url": "https://www.nasa.gov/universe/new-nasa-mission-to-study-mysterious-neutron-stars-aid-in-deep-space-navigation/"
+  },
+  {
+   "title": "NASA HEASARC: Internal structure of a neutron star",
+   "url": "https://heasarc.gsfc.nasa.gov/docs/objects/binaries/neutron_star_structure.html"
+  },
+  {
+   "title": "Walpole et al. (2012), BMC Public Health: The weight of nations: an estimation of adult human biomass",
+   "url": "https://bmcpublichealth.biomedcentral.com/articles/10.1186/1471-2458-12-439"
+  },
+  {
+   "title": "Astronomy magazine (Ask Astro): What would happen if a tablespoonful of neutron star was brought to Earth?",
+   "url": "https://www.astronomy.com/science/what-would-happen-if-tablespoonful-neutron-star-was-brought-to-earth/"
+  },
+  {
+   "title": "Ask Dr. Universe (Washington State University): What would happen if you put a piece of a neutron star on Earth?",
+   "url": "https://askdruniverse.wsu.edu/2025/06/18/happen-put-piece-neutron-star-earth/"
+  },
+  {
+   "title": "National Geographic: Gravitational waves discovered from colliding neutron stars",
+   "url": "https://www.nationalgeographic.com/science/article/gravitational-waves-discovered-neutron-stars-pictures-science"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Neutron stars are the collapsed cores left after massive stars die, packing more mass than the Sun into a city-sized sphere (~20 km)",
+   "source": 0
+  },
+  {
+   "claim": "One teaspoon of neutron star matter would weigh about a billion tons; like squeezing Mount Everest into a sugar cube",
+   "source": 0
+  },
+  {
+   "claim": "Neutron star matter is held at this density by the star's enormous gravity and pressure",
+   "source": 1
+  },
+  {
+   "claim": "Total adult human biomass is about 287 million tonnes (2005)",
+   "source": 2
+  },
+  {
+   "claim": "Earth's crust could not bear that much weight on so small an area; a gently placed chunk would sink",
+   "source": 4
+  },
+  {
+   "claim": "Removed from the star's gravity, its internal pressure takes over and it would expand in a huge explosion",
+   "source": 3
+  },
+  {
+   "claim": "Colliding neutron stars (GW170817) made heavy elements like gold and platinum; scientists think such events made much of the universe's gold (phrased as 'scientists think')",
+   "source": 5
+  }
+ ],
+ "meta": {
+  "title": "What If a Teaspoon of Neutron Star Landed on Earth?",
+  "summary": "A teaspoon of neutron star weighs about a billion tons, more than every adult on Earth combined. Here is why it would not stay in the spoon, and why you may already wear a bit of neutron star history.",
+  "tags": [
+   "what if",
+   "neutron star",
+   "density",
+   "teaspoon of neutron star",
+   "gold",
+   "kilonova",
+   "space",
+   "physics",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "narration": "Picture a single teaspoon, holding a scoop of a dead star, sitting right there on your kitchen table. It looks harmless. It isn't.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.8
+      ]
+     ],
+     [
+      6,
+      [
+       0,
+       -150,
+       1.0
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "class": "neutron",
+      "x": 0,
+      "y": -250,
+      "r": [
+       [
+        0,
+        60
+       ],
+       [
+        5,
+        90
+       ]
+      ],
+      "light": [
+       [
+        0,
+        0.8
+       ],
+       [
+        "@dead",
+        1.3
+       ]
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@dead",
+     "name": "drone_drop",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Drop a like, and let's weigh it.",
+   "params": {
+    "lines": [
+     "LET'S",
+     "WEIGH IT"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "what",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "narration": "Neutron stars are the crushed cores of giant stars. They pack more mass than our Sun into a ball about the size of a city.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -220,
+       0.9
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -220,
+       1.1
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "class": "neutron",
+      "x": 0,
+      "y": -240,
+      "r": 120,
+      "light": 1.1,
+      "label": "NEUTRON STAR",
+      "label_alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@city",
+     "dur": 2.4,
+     "text": "~20 KM ACROSS",
+     "style": "label",
+     "y": 1250,
+     "size": 60,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "type": "statement",
+   "music_intensity": 0.65,
+   "transition": "flash",
+   "narration": "So that one teaspoon weighs about a billion tons. Think Mount Everest, squeezed into a sugar cube.",
+   "params": {
+    "kicker": "ONE TEASPOON",
+    "lines": [
+     "~1 BILLION",
+     "TONS"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "overlays": [
+    {
+     "at": "@Everest",
+     "dur": 2.4,
+     "text": "EVEREST → SUGAR CUBE",
+     "style": "label",
+     "y": 1250,
+     "size": 56,
+     "color": "cool"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@billion",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "humans",
+   "type": "compare",
+   "music_intensity": 0.6,
+   "narration": "That's more than every adult on Earth put together, all roughly three hundred million tonnes of us.",
+   "params": {
+    "title": "WEIGHT",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "ALL ADULTS",
+      "value": 287,
+      "display": "~0.3 BN T",
+      "color": "muted",
+      "at": "@adult"
+     },
+     {
+      "label": "TEASPOON",
+      "value": 1000,
+      "display": "~1 BN T",
+      "color": "accent",
+      "at": "@together"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sink",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "narration": "Your table couldn't hold it. Neither could the ground. Even Earth's crust can't carry that much weight on one tiny spot.",
+   "params": {
+    "kicker": "EARTH'S CRUST",
+    "lines": [
+     "CAN'T",
+     "HOLD IT"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "boom",
+   "type": "cosmos",
+   "music_intensity": 0.8,
+   "transition": "cut",
+   "narration": "But it wouldn't stay a teaspoon for long. Only the star's enormous gravity keeps it crushed. Freed from that, it would blow apart in a colossal explosion.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -220,
+       1.0
+      ]
+     ],
+     [
+      9,
+      [
+       0,
+       -220,
+       1.0
+      ]
+     ]
+    ],
+    "shake": [
+     [
+      0,
+      0
+     ],
+     [
+      "@colossal",
+      0
+     ],
+     [
+      "@colossal+0.3",
+      18
+     ],
+     [
+      "@colossal+2.0",
+      0
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "class": "neutron",
+      "x": 0,
+      "y": -240,
+      "r": [
+       [
+        0,
+        40
+       ],
+       [
+        "@colossal",
+        40
+       ],
+       [
+        "@colossal+1.2",
+        520
+       ]
+      ],
+      "light": [
+       [
+        0,
+        1.0
+       ],
+       [
+        "@colossal",
+        1.0
+       ],
+       [
+        "@colossal+0.6",
+        2.0
+       ],
+       [
+        "@colossal+2.0",
+        0.6
+       ]
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@colossal",
+     "name": "impact",
+     "gain": -3
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "type": "cosmos",
+   "music_intensity": 0.75,
+   "transition": "dip",
+   "narration": "Here's the twist. When two neutron stars collide, they forge heavy elements like gold. Scientists think crashes like that made much of the gold around us.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       0,
+       0.9
+      ]
+     ],
+     [
+      9,
+      [
+       0,
+       0,
+       1.1
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "class": "neutron",
+      "r": 55,
+      "orbit": {
+       "cx": 0,
+       "cy": -240,
+       "r": 170,
+       "period": 3.0,
+       "phase": 0
+      }
+     },
+     {
+      "kind": "star",
+      "class": "neutron",
+      "r": 55,
+      "orbit": {
+       "cx": 0,
+       "cy": -240,
+       "r": 170,
+       "period": 3.0,
+       "phase": 3.14159
+      }
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@gold",
+     "dur": 2.4,
+     "text": "GOLD",
+     "style": "pop",
+     "y": 1250,
+     "size": 90,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@collide",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "transition": "dip",
+   "music_intensity": 0.8,
+   "tail": 0.7,
+   "narration": "So you'll never hold a teaspoon of neutron star. But the next gold ring you see might be the next best thing.",
+   "params": {
+    "lines": [
+     "WHAT IF",
+     "A TEASPOON OF",
+     "NEUTRON STAR",
+     "LANDED HERE?"
+    ],
+    "accent_line": 2,
+    "size": 76,
+    "backdrop": "none"
+   }
+  }
+ ]
+}

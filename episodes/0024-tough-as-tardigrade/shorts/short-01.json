@@ -1,0 +1,416 @@
+{
+ "title": "What If You Were as Tough as a Tardigrade?",
+ "palette": "verdant",
+ "music_mood": "warm",
+ "seed": 124,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0024-tough-as-tardigrade-short-01",
+ "sources": [
+  {
+   "title": "Jönsson et al. (2008), Current Biology: Tardigrades survive exposure to space in low Earth orbit",
+   "url": "https://www.sciencedaily.com/releases/2008/09/080908135906.htm"
+  },
+  {
+   "title": "SERC Carleton College, Microbial Life: Tardigrades (Water Bears)",
+   "url": "https://serc.carleton.edu/microbelife/topics/tardigrade/index.html"
+  },
+  {
+   "title": "Smithsonian Magazine: How Does the Tiny Waterbear Survive in Outer Space?",
+   "url": "https://www.smithsonianmag.com/science-nature/how-does-the-tiny-waterbear-survive-in-outer-space-30891298/"
+  },
+  {
+   "title": "Science News: Even hard-to-kill tardigrades can't always survive being shot out of a gun (Traspas & Burchell 2021, Astrobiology)",
+   "url": "https://www.sciencenews.org/article/tardigrade-survival-shot-gun-crash-landing-planet"
+  },
+  {
+   "title": "Hashimoto et al. (2016), Nature Communications: Extremotolerant tardigrade genome and improved radiotolerance of human cultured cells by tardigrade-unique protein",
+   "url": "https://www.nature.com/articles/ncomms12808"
+  },
+  {
+   "title": "Nature News: Tardigrade protein helps human DNA withstand radiation",
+   "url": "https://www.nature.com/news/tardigrade-protein-helps-human-dna-withstand-radiation-1.20648"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "In 2007, dried tardigrades flew on ESA's FOTON-M3 and were exposed to open space in low Earth orbit; many survived the vacuum and cosmic radiation, and some later reproduced",
+   "source": 0
+  },
+  {
+   "claim": "Most tardigrades are under 0.5 mm long and they commonly live in damp moss and lichen",
+   "source": 1
+  },
+  {
+   "claim": "When drying out they enter a 'tun' state, losing up to about 97% of their water, with metabolism dropping to as low as 0.01% of normal",
+   "source": 2
+  },
+  {
+   "claim": "Tardigrades fired from a light gas gun survived impacts up to roughly 900 m/s but not faster",
+   "source": 3
+  },
+  {
+   "claim": "Human cells given the tardigrade protein Dsup tolerated X-ray damage about 40% better",
+   "source": 4
+  },
+  {
+   "claim": "Dsup appears to shield DNA, protecting it from breaking under X-rays",
+   "source": 5
+  }
+ ],
+ "meta": {
+  "title": "What If You Were as Tough as a Tardigrade?",
+  "summary": "Tardigrades have survived open space and being fired from a gun, by drying themselves out almost completely. Scientists have already put one of their proteins into human cells.",
+  "tags": [
+   "what if",
+   "tardigrade",
+   "water bear",
+   "extremophile",
+   "space",
+   "dsup",
+   "radiation",
+   "animals",
+   "science shorts"
+  ],
+  "playlist": "What If: Life"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "narration": "Imagine surviving a trip into open space with no spacesuit at all. One tiny animal already has. Meet the tardigrade, also called the water bear.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "tardigrade",
+      "x": 540,
+      "y": 640,
+      "size": [
+       [
+        0,
+        560
+       ],
+       [
+        7,
+        640
+       ]
+      ],
+      "color": "accent",
+      "at": 0.3,
+      "bob": 10,
+      "glow": 0.25
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@space",
+     "dur": 2.0,
+     "text": "NO SPACESUIT",
+     "style": "label",
+     "y": 330,
+     "size": 60,
+     "color": "cool"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@tardigrade",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Comment the toughest animal you know.",
+   "params": {
+    "lines": [
+     "TOUGHEST",
+     "ANIMAL?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "size",
+   "type": "figures",
+   "music_intensity": 0.55,
+   "narration": "Most are smaller than half a millimeter, living in places like damp moss. Up close, they look like chubby little bears with eight legs.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "leaf",
+      "x": 330,
+      "y": 640,
+      "size": 520,
+      "color": "muted",
+      "at": 0.2,
+      "rot": -0.3
+     },
+     {
+      "shape": "tardigrade",
+      "x": [
+       [
+        0,
+        720
+       ],
+       [
+        "@chubby",
+        560
+       ]
+      ],
+      "y": [
+       [
+        0,
+        760
+       ],
+       [
+        "@chubby",
+        640
+       ]
+      ],
+      "size": [
+       [
+        0,
+        70
+       ],
+       [
+        "@chubby",
+        70
+       ],
+       [
+        "@chubby+1.2",
+        560
+       ]
+      ],
+      "color": "accent",
+      "at": 0.6,
+      "bob": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@half",
+     "dur": 2.2,
+     "text": "< 0.5 MM",
+     "style": "label",
+     "y": 300,
+     "size": 64,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "orbit",
+   "type": "cosmos",
+   "music_intensity": 0.65,
+   "transition": "flash",
+   "narration": "In 2007, scientists flew dried-out tardigrades into orbit and opened them to space. Many survived, and some even had babies afterwards.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.9
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -150,
+       1.0
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": 80,
+      "r": 330,
+      "light": 1.0,
+      "light_dir": [
+       -0.7,
+       -0.4,
+       0.6
+      ],
+      "spin": 0.03
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@2007",
+     "dur": 2.4,
+     "text": "2007 · LOW EARTH ORBIT",
+     "style": "label",
+     "y": 330,
+     "size": 54,
+     "color": "cool"
+    },
+    {
+     "at": "@survived",
+     "dur": 2.4,
+     "text": "MANY SURVIVED",
+     "style": "label",
+     "y": 330,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@space",
+     "name": "whoosh",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "tun",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "narration": "Their secret is drying out. They lose almost all their water, curl up into a ball called a tun, and their metabolism nearly stops.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "tardigrade",
+      "x": 540,
+      "y": 640,
+      "size": 560,
+      "color": "accent",
+      "at": 0.1,
+      "out": "@curl"
+     },
+     {
+      "shape": "tardigrade_tun",
+      "x": 540,
+      "y": 640,
+      "size": 520,
+      "color": "warn",
+      "at": "@curl+0.3"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@water",
+     "dur": 2.0,
+     "text": "UP TO 97% WATER LOST",
+     "style": "label",
+     "y": 330,
+     "size": 54,
+     "color": "cool"
+    },
+    {
+     "at": "@tun",
+     "dur": 2.0,
+     "text": "TUN",
+     "style": "pop",
+     "y": 330,
+     "size": 90,
+     "color": "warn"
+    }
+   ]
+  },
+  {
+   "id": "gun",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "Researchers have even fired them from a gun. They survived impacts up to about nine hundred meters per second.",
+   "params": {
+    "kicker": "SURVIVED IMPACTS UP TO",
+    "lines": [
+     "~900 M/S"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@fired",
+     "name": "impact",
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "human",
+   "type": "figures",
+   "music_intensity": 0.7,
+   "transition": "dip",
+   "narration": "Here's the twist. Scientists put one tardigrade protein, called Dsup, into human cells. Those cells handled X-ray damage about forty percent better.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 540,
+      "y": 660,
+      "size": 560,
+      "color": "text",
+      "at": 0.2,
+      "tint_at": "@cells",
+      "to_color": "accent",
+      "glow": 0.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@Dsup",
+     "dur": 2.2,
+     "text": "Dsup",
+     "style": "pop",
+     "x": 820,
+     "y": 400,
+     "size": 80,
+     "color": "accent"
+    },
+    {
+     "at": "@forty",
+     "dur": 2.4,
+     "text": "~40% MORE X-RAY TOLERANCE",
+     "style": "label",
+     "y": 1180,
+     "size": 50,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "transition": "dip",
+   "music_intensity": 0.8,
+   "tail": 0.7,
+   "narration": "So you'll never be a tardigrade. But a little piece of one has already been working inside human cells.",
+   "params": {
+    "lines": [
+     "WHAT IF",
+     "YOU WERE AS TOUGH",
+     "AS A TARDIGRADE?"
+    ],
+    "accent_line": 2,
+    "size": 76,
+    "backdrop": "none"
+   }
+  }
+ ]
+}

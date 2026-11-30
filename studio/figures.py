@@ -287,8 +287,50 @@ def sun(ctx, layer, t):
         poly(ctx, [(0.31 * c3, 0.31 * s3), (0.48 * ca, 0.48 * sa), (0.31 * c2, 0.31 * s2)])
 
 
+def tardigrade(ctx, layer, t):
+    """Tardigrade (water bear), side view facing right: plump segmented body, round head,
+    four pairs of stubby clawed legs that slowly paddle. detail = segment folds and eye."""
+    if layer == "detail":
+        for x in (-0.24, -0.06, 0.12):
+            capsule(ctx, x, -0.15, x + 0.01, 0.06, 0.010)
+        circle(ctx, 0.43, -0.07, 0.018)
+        return
+    ctx.new_sub_path()                                   # body + head as one smooth outline
+    ctx.move_to(-0.44, 0.02)
+    ctx.curve_to(-0.46, -0.12, -0.36, -0.20, -0.24, -0.20)
+    ctx.curve_to(-0.18, -0.23, -0.10, -0.23, -0.06, -0.21)
+    ctx.curve_to(0.00, -0.24, 0.08, -0.24, 0.12, -0.21)
+    ctx.curve_to(0.20, -0.22, 0.30, -0.19, 0.38, -0.13)
+    ctx.curve_to(0.48, -0.08, 0.52, 0.02, 0.47, 0.08)    # rounded snout
+    ctx.curve_to(0.40, 0.13, 0.30, 0.12, 0.20, 0.12)
+    ctx.curve_to(0.05, 0.14, -0.15, 0.14, -0.30, 0.12)
+    ctx.curve_to(-0.40, 0.11, -0.44, 0.08, -0.44, 0.02)
+    ctx.close_path()
+    for i, x in enumerate((-0.34, -0.14, 0.06, 0.26)):   # stubby legs with tiny claws
+        sw = 0.025 * math.sin(t * 2.4 + i * 1.3)
+        capsule(ctx, x, 0.08, x + sw, 0.22, 0.045)
+        fx, fy = x + sw, 0.25
+        poly(ctx, [(fx - 0.04, fy - 0.02), (fx + 0.05, fy + 0.03), (fx + 0.035, fy - 0.01)])
+        poly(ctx, [(fx - 0.04, fy - 0.02), (fx - 0.06, fy + 0.04), (fx - 0.005, fy)])
+
+
+def tardigrade_tun(ctx, layer, t):
+    """Dried, curled-up tardigrade ("tun"): a wrinkled barrel with legs pulled in. detail = folds."""
+    if layer == "detail":
+        for y in (-0.10, 0.0, 0.10):
+            capsule(ctx, -0.22, y, 0.22, y + 0.01, 0.010)
+        return
+    ctx.new_sub_path()
+    ctx.move_to(-0.30, 0.0)
+    ctx.curve_to(-0.30, -0.16, -0.18, -0.20, 0.0, -0.20)
+    ctx.curve_to(0.18, -0.20, 0.30, -0.16, 0.30, 0.0)
+    ctx.curve_to(0.30, 0.16, 0.18, 0.20, 0.0, 0.20)
+    ctx.curve_to(-0.18, 0.20, -0.30, 0.16, -0.30, 0.0)
+    ctx.close_path()
+
+
 SHAPES = {
     "person": person, "head": head, "bee": bee, "butterfly": butterfly, "beetle": beetle,
     "flower": flower, "leaf": leaf, "bird": bird, "dolphin": dolphin, "sea_slug": sea_slug,
-    "sun": sun, "bat": bat,
+    "sun": sun, "bat": bat, "tardigrade": tardigrade, "tardigrade_tun": tardigrade_tun,
 }

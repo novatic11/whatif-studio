@@ -1,0 +1,507 @@
+{
+ "title": "What If the Sun Disappeared?",
+ "palette": "ember",
+ "music_mood": "tense",
+ "seed": 122,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0022-sun-disappeared-short-01",
+ "sources": [
+  {
+   "title": "Astronomy magazine: If the Sun suddenly disappeared, how long would it take to feel the absence of its gravity?",
+   "url": "https://www.astronomy.com/science/if-the-sun-suddenly-disappeared-it-would-take-about-eight-minutes-for-earth-to-become-dark-due-to-the-speed-of-light-how-long-would-it-take-to-feel-the-absence-of-the-suns-gravity/"
+  },
+  {
+   "title": "LIGO/Virgo/Fermi/INTEGRAL (2017): Gravitational Waves and Gamma-rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A",
+   "url": "https://ligo.org/wp-content/uploads/2024/07/GW170817GRB.pdf"
+  },
+  {
+   "title": "EarthSky: If the Sun vanished, when would Earth's motion change?",
+   "url": "https://earthsky.org/space/sun-light-motion-change/"
+  },
+  {
+   "title": "Popular Science: What would happen if the Sun went out?",
+   "url": "https://www.popsci.com/science/article/2013-07/if-sun-went-out-how-long-could-life-earth-survive/"
+  },
+  {
+   "title": "Caltech: If the Sun ceased to exist right now, how long would mankind survive?",
+   "url": "https://experts.caltech.edu/news/caltech-question-month-if-sun-ceased-exist-right-now-how-long-would-mankind-survive-would"
+  },
+  {
+   "title": "NASA Saturn Fact Sheet (mean distance from the Sun, distance from Earth)",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Sunlight takes about 8 minutes 20 seconds to reach Earth, so the sky would stay bright for that long",
+   "source": 0
+  },
+  {
+   "claim": "Changes in gravity travel at the speed of light, so Earth would keep orbiting for the same ~8 minutes",
+   "source": 0
+  },
+  {
+   "claim": "In 2017 gravitational waves and gamma rays from a neutron star merger arrived about 1.7 s apart after 130 million light-years, confirming gravity's speed equals light's",
+   "source": 1
+  },
+  {
+   "claim": "Earth would then travel off in a roughly straight line at about 30 km/s",
+   "source": 2
+  },
+  {
+   "claim": "Within about a week the average surface temperature would fall below freezing; within a year to around -100 F (about -73 C)",
+   "source": 3
+  },
+  {
+   "claim": "The deep oceans would stay liquid under surface ice for a long time (Caltech: deepest water freezes after ~1,000 years); life near deep-sea vents might survive (phrased 'probably')",
+   "source": 4
+  },
+  {
+   "claim": "Saturn is ~1.43 billion km from the Sun (~80 light-minutes) and at least ~1.2 billion km from Earth (~67+ light-minutes), so its reflected light would keep arriving for over two hours after our sky darkened (calculation)",
+   "source": 5
+  }
+ ],
+ "meta": {
+  "title": "What If the Sun Suddenly Disappeared?",
+  "summary": "If the Sun vanished, nothing would change for eight minutes, not even gravity. Then Earth goes dark, flies off in a straight line and freezes, while Saturn keeps shining for hours.",
+  "tags": [
+   "what if",
+   "sun",
+   "sun disappeared",
+   "speed of light",
+   "gravity",
+   "gravitational waves",
+   "space",
+   "saturn",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "narration": "Imagine the Sun simply vanishes, right now. For the next eight minutes, you wouldn't notice a thing.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.9
+      ]
+     ],
+     [
+      6,
+      [
+       0,
+       -150,
+       1.0
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": 0,
+      "y": -380,
+      "r": [
+       [
+        0,
+        210
+       ],
+       [
+        "@vanishes",
+        210
+       ],
+       [
+        "@vanishes+0.7",
+        0
+       ]
+      ],
+      "light": [
+       [
+        0,
+        1.2
+       ],
+       [
+        "@vanishes",
+        1.6
+       ],
+       [
+        "@vanishes+0.7",
+        0
+       ]
+      ]
+     },
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 230,
+      "y": 200,
+      "r": 95,
+      "light": 0.9,
+      "spin": 0.05
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@vanishes",
+     "name": "drone_drop",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Subscribe, and keep an eye on the clock.",
+   "params": {
+    "lines": [
+     "WATCH",
+     "THE CLOCK"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   },
+   "sfx": [
+    {
+     "at": "@clock",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "type": "light_travel",
+   "music_intensity": 0.55,
+   "narration": "Sunlight takes about eight minutes and twenty seconds to reach us. So the sky stays bright, and Earth keeps circling nothing.",
+   "params": {
+    "start": 0.4,
+    "end": 7.0,
+    "counter_to": 500,
+    "from_label": "SUN",
+    "to_label": "EARTH",
+    "distance_label": "150 MILLION KM",
+    "source": "none",
+    "counter_label": "TIME SINCE THE SUN VANISHED"
+   }
+  },
+  {
+   "id": "gravity",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "flash",
+   "narration": "Gravity can't warn us early, either. Its changes travel at light speed. Astronomers confirmed it in 2017, catching gravitational waves and light from the same cosmic crash.",
+   "params": {
+    "kicker": "GRAVITY MOVES AT",
+    "lines": [
+     "LIGHT SPEED"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@light",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "dark",
+   "type": "cosmos",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "Then, all at once, the sky goes black, and Earth flies off in a straight line at thirty kilometers per second.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       1.0
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -200,
+       0.85
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": [
+       [
+        0,
+        -260
+       ],
+       [
+        "@flies",
+        -200
+       ],
+       [
+        7,
+        330
+       ]
+      ],
+      "y": [
+       [
+        0,
+        60
+       ],
+       [
+        "@flies",
+        20
+       ],
+       [
+        7,
+        -420
+       ]
+      ],
+      "r": 100,
+      "light": [
+       [
+        0,
+        0.9
+       ],
+       [
+        "@black",
+        0.9
+       ],
+       [
+        "@black+0.5",
+        0.12
+       ]
+      ],
+      "light_dir": [
+       -0.9,
+       -0.1,
+       0.4
+      ],
+      "spin": 0.05,
+      "trail": true
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@thirty",
+     "dur": 2.4,
+     "text": "30 KM/S",
+     "style": "label",
+     "y": 1250,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@black",
+     "name": "whoosh",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "cold",
+   "type": "cosmos",
+   "music_intensity": 0.65,
+   "narration": "Within a week, the average surface would drop below freezing. Within a year, one estimate puts it near minus seventy-three Celsius.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       0.9
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -200,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -200,
+      "r": 220,
+      "light": 0.3,
+      "light_dir": [
+       -0.8,
+       -0.3,
+       0.5
+      ],
+      "frozen": [
+       [
+        0,
+        0
+       ],
+       [
+        "@year",
+        0.95
+       ]
+      ],
+      "spin": 0.03
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@freezing",
+     "dur": 2.0,
+     "text": "BELOW 0 °C",
+     "style": "label",
+     "y": 1250,
+     "size": 60,
+     "color": "cool"
+    },
+    {
+     "at": "@Celsius",
+     "dur": 2.4,
+     "text": "≈ −73 °C",
+     "style": "label",
+     "y": 1250,
+     "size": 64,
+     "color": "cool"
+    }
+   ]
+  },
+  {
+   "id": "ocean",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "dip",
+   "narration": "But under the ice, the deep oceans would stay liquid for centuries. Life around deep-sea vents could probably hang on.",
+   "params": {
+    "kicker": "UNDER THE ICE",
+    "lines": [
+     "LIQUID FOR",
+     "CENTURIES"
+    ],
+    "accent_line": 1,
+    "backdrop": "stars"
+   }
+  },
+  {
+   "id": "saturn",
+   "type": "cosmos",
+   "music_intensity": 0.75,
+   "narration": "And the strangest part? Saturn would keep shining in our black sky for over two hours, lit by sunlight already on its way.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -220,
+       0.85
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -220,
+       1.0
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "gas",
+      "x": 0,
+      "y": -240,
+      "r": 150,
+      "seed": 4,
+      "light": 1.0,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "tilt": 0.4,
+      "rings": {
+       "inner": 1.3,
+       "outer": 2.2,
+       "squash": 0.3,
+       "angle": -0.4,
+       "alpha": 0.85
+      },
+      "label": "SATURN",
+      "label_alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@two",
+     "dur": 2.6,
+     "text": "2+ HOURS",
+     "style": "label",
+     "y": 1250,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@Saturn",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "transition": "dip",
+   "music_intensity": 0.8,
+   "tail": 0.7,
+   "narration": "The Sun would be gone. But its last light would keep racing outward, past the other stars, forever.",
+   "params": {
+    "lines": [
+     "WHAT IF",
+     "THE SUN",
+     "DISAPPEARED?"
+    ],
+    "accent_line": 2,
+    "size": 84,
+    "backdrop": "none"
+   }
+  }
+ ]
+}

@@ -42,20 +42,30 @@
      "subscribersGained": 2,
      "likes": 8,
      "shares": 0
+    },
+    {
+     "date": "2026-12-01",
+     "views": 361,
+     "estimatedMinutesWatched": 127,
+     "averageViewDuration": 37,
+     "averageViewPercentage": 59.82999999999999,
+     "subscribersGained": 2,
+     "likes": 8,
+     "shares": 0
     }
    ],
    "title": "What If the Sun Became a Black Hole?",
    "privacy": "public",
    "published": "2026-11-25T18:00:34Z",
-   "views": 361,
+   "views": 362,
    "likes": 8,
    "comments": 0,
    "analytics": {
     "video": "6F7MraHHZwg",
-    "views": 348,
-    "estimatedMinutesWatched": 125,
+    "views": 361,
+    "estimatedMinutesWatched": 127,
     "averageViewDuration": 37,
-    "averageViewPercentage": 60.73,
+    "averageViewPercentage": 59.82999999999999,
     "subscribersGained": 2,
     "likes": 8,
     "shares": 0
@@ -73,6 +83,16 @@
      "subscribersGained": 1,
      "likes": 10,
      "shares": 0
+    },
+    {
+     "date": "2026-12-01",
+     "views": 101,
+     "estimatedMinutesWatched": 40,
+     "averageViewDuration": 41,
+     "averageViewPercentage": 59.75,
+     "subscribersGained": 1,
+     "likes": 10,
+     "shares": 0
     }
    ],
    "title": "What If the Moon Vanished Tonight?",
@@ -83,10 +103,10 @@
    "comments": 1,
    "analytics": {
     "video": "tbu4xuPL4ME",
-    "views": 83,
-    "estimatedMinutesWatched": 33,
-    "averageViewDuration": 39,
-    "averageViewPercentage": 56.84,
+    "views": 101,
+    "estimatedMinutesWatched": 40,
+    "averageViewDuration": 41,
+    "averageViewPercentage": 59.75,
     "subscribersGained": 1,
     "likes": 10,
     "shares": 0
@@ -94,23 +114,65 @@
   },
   "x8qKCCr1DNE": {
    "item": "episodes/0003-earth-stopped-spinning/shorts/short-01.json",
-   "history": [],
+   "history": [
+    {
+     "date": "2026-12-01",
+     "views": 154,
+     "estimatedMinutesWatched": 58,
+     "averageViewDuration": 37,
+     "averageViewPercentage": 59.12,
+     "subscribersGained": 1,
+     "likes": 3,
+     "shares": 0
+    }
+   ],
    "title": "What If Earth Stopped Spinning?",
    "privacy": "public",
    "published": "2026-11-27T18:00:05Z",
    "views": 154,
    "likes": 3,
-   "comments": 0
+   "comments": 0,
+   "analytics": {
+    "video": "x8qKCCr1DNE",
+    "views": 154,
+    "estimatedMinutesWatched": 58,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 59.12,
+    "subscribersGained": 1,
+    "likes": 3,
+    "shares": 0
+   }
   },
   "NmKd5JqGlUg": {
    "item": "episodes/0004-betelgeuse-exploded/shorts/short-01.json",
-   "history": [],
+   "history": [
+    {
+     "date": "2026-12-01",
+     "views": 68,
+     "estimatedMinutesWatched": 16,
+     "averageViewDuration": 24,
+     "averageViewPercentage": 38.33,
+     "subscribersGained": 1,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
    "title": "What If Betelgeuse Exploded Tonight?",
    "privacy": "public",
    "published": "2026-11-28T18:00:04Z",
-   "views": 99,
+   "views": 121,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "analytics": {
+    "video": "NmKd5JqGlUg",
+    "views": 68,
+    "estimatedMinutesWatched": 16,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 38.33,
+    "subscribersGained": 1,
+    "likes": 0,
+    "shares": 0
+   }
   },
   "5JvPHps963I": {
    "item": "episodes/0005-insects-vanished/shorts/short-01.json",
@@ -144,20 +206,30 @@
      "subscribersGained": 0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "date": "2026-12-01",
+     "views": 68,
+     "estimatedMinutesWatched": 7,
+     "averageViewDuration": 15,
+     "averageViewPercentage": 25.009999999999998,
+     "subscribersGained": 0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "title": "What If Every Insect Vanished Overnight?",
    "privacy": "public",
    "published": "2026-11-26T01:00:14Z",
-   "views": 69,
+   "views": 72,
    "likes": 0,
    "comments": 0,
    "analytics": {
     "video": "5JvPHps963I",
-    "views": 48,
-    "estimatedMinutesWatched": 6,
+    "views": 68,
+    "estimatedMinutesWatched": 7,
     "averageViewDuration": 15,
-    "averageViewPercentage": 24.98,
+    "averageViewPercentage": 25.009999999999998,
     "subscribersGained": 0,
     "likes": 0,
     "shares": 0
@@ -175,22 +247,32 @@
      "subscribersGained": 4,
      "likes": 24,
      "shares": 0
+    },
+    {
+     "date": "2026-12-01",
+     "views": 1392,
+     "estimatedMinutesWatched": 379,
+     "averageViewDuration": 26,
+     "averageViewPercentage": 43.38,
+     "subscribersGained": 4,
+     "likes": 30,
+     "shares": 0
     }
    ],
    "title": "What If Humans Could Photosynthesize?",
    "privacy": "public",
    "published": "2026-11-27T01:00:30Z",
-   "views": 1394,
+   "views": 1395,
    "likes": 30,
    "comments": 2,
    "analytics": {
     "video": "ttWUJ90nyoI",
-    "views": 968,
-    "estimatedMinutesWatched": 274,
+    "views": 1392,
+    "estimatedMinutesWatched": 379,
     "averageViewDuration": 26,
-    "averageViewPercentage": 43.26,
+    "averageViewPercentage": 43.38,
     "subscribersGained": 4,
-    "likes": 24,
+    "likes": 30,
     "shares": 0
    }
   },
@@ -226,34 +308,65 @@
      "subscribersGained": 0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "date": "2026-12-01",
+     "views": 98,
+     "estimatedMinutesWatched": 22,
+     "averageViewDuration": 22,
+     "averageViewPercentage": 36.6,
+     "subscribersGained": 0,
+     "likes": 3,
+     "shares": 0
     }
    ],
    "title": "What If You Never Slept Again?",
    "privacy": "public",
    "published": "2026-11-28T01:00:06Z",
-   "views": 99,
+   "views": 103,
    "likes": 3,
    "comments": 0,
    "analytics": {
     "video": "O_EF_40E3BQ",
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 38,
-    "averageViewPercentage": 61.4,
+    "views": 98,
+    "estimatedMinutesWatched": 22,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 36.6,
     "subscribersGained": 0,
-    "likes": 0,
+    "likes": 3,
     "shares": 0
    }
   },
   "IO8Kwcde_Cs": {
    "item": "episodes/0009-fall-into-jupiter/shorts/short-01.json",
-   "history": [],
+   "history": [
+    {
+     "date": "2026-12-01",
+     "views": 66,
+     "estimatedMinutesWatched": 27,
+     "averageViewDuration": 46,
+     "averageViewPercentage": 65.22,
+     "subscribersGained": 1,
+     "likes": 5,
+     "shares": 1
+    }
+   ],
    "title": "What If You Fell Into Jupiter?",
    "privacy": "public",
    "published": "2026-11-29T01:00:36Z",
-   "views": 69,
-   "likes": 5,
-   "comments": 0
+   "views": 86,
+   "likes": 7,
+   "comments": 0,
+   "analytics": {
+    "video": "IO8Kwcde_Cs",
+    "views": 66,
+    "estimatedMinutesWatched": 27,
+    "averageViewDuration": 46,
+    "averageViewPercentage": 65.22,
+    "subscribersGained": 1,
+    "likes": 5,
+    "shares": 1
+   }
   },
   "zW-0kQktFhQ": {
    "item": "episodes/0010-hole-through-earth/shorts/short-01.json",
@@ -261,9 +374,9 @@
    "title": "What If You Fell Through a Hole in the Earth?",
    "privacy": "public",
    "published": "2026-11-29T18:00:24Z",
-   "views": 184,
-   "likes": 10,
-   "comments": 0
+   "views": 575,
+   "likes": 16,
+   "comments": 2
   },
   "u3ozmCwLQ4U": {
    "item": "episodes/0008-earth-rings/shorts/short-01.json",
@@ -297,13 +410,23 @@
      "subscribersGained": 0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "date": "2026-12-01",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 56,
+     "averageViewPercentage": 83.88,
+     "subscribersGained": 0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "title": "What If Earth Had Rings Like Saturn?",
-   "privacy": "private",
-   "published": "2026-11-25T17:41:38Z",
-   "views": 1,
-   "likes": 0,
+   "privacy": "public",
+   "published": "2026-11-30T01:00:17Z",
+   "views": 91,
+   "likes": 4,
    "comments": 0,
    "analytics": {
     "video": "u3ozmCwLQ4U",
@@ -320,10 +443,10 @@
    "item": "episodes/0011-apophis-hits/shorts/short-01.json",
    "history": [],
    "title": "What If Asteroid Apophis Hit Earth in 2029?",
-   "privacy": "private",
-   "published": "2026-11-26T08:00:34Z",
-   "views": 0,
-   "likes": 0,
+   "privacy": "public",
+   "published": "2026-11-30T18:00:36Z",
+   "views": 896,
+   "likes": 25,
    "comments": 0
   },
   "scQu-Cwl3eg": {
@@ -425,6 +548,26 @@
    "views": 0,
    "likes": 0,
    "comments": 0
+  },
+  "siU-BeU7Bng": {
+   "item": "episodes/0023-neutron-star-spoon/shorts/short-01.json",
+   "history": [],
+   "title": "What If a Teaspoon of Neutron Star Landed on Earth?",
+   "privacy": "private",
+   "published": "2026-11-30T08:11:52Z",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  "YMDY42EL68c": {
+   "item": "episodes/0024-tough-as-tardigrade/shorts/short-01.json",
+   "history": [],
+   "title": "What If You Were as Tough as a Tardigrade?",
+   "privacy": "private",
+   "published": "2026-11-30T08:13:37Z",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   }
  },
  "channel": [],
@@ -434,24 +577,28 @@
    "minutes": 0
   },
   "SUBSCRIBER": {
-   "views": 2,
+   "views": 3,
+   "minutes": 2
+  },
+  "YT_CHANNEL": {
+   "views": 19,
    "minutes": 1
   },
   "YT_SEARCH": {
-   "views": 73,
-   "minutes": 15
+   "views": 157,
+   "minutes": 41
   },
   "RELATED_VIDEO": {
    "views": 2,
    "minutes": 0
   },
   "YT_OTHER_PAGE": {
-   "views": 19,
+   "views": 22,
    "minutes": 5
   },
   "SHORTS": {
-   "views": 1346,
-   "minutes": 417
+   "views": 2105,
+   "minutes": 629
   }
  },
  "channel_daily_28d": [
@@ -471,11 +618,25 @@
   ],
   [
    "2026-11-26",
-   1129,
+   1120,
    5,
    0,
-   320
+   319
+  ],
+  [
+   "2026-11-27",
+   406,
+   1,
+   0,
+   110
+  ],
+  [
+   "2026-11-28",
+   469,
+   3,
+   0,
+   132
   ]
  ],
- "updated": "2026-11-29T19:32:12+00:00"
+ "updated": "2026-12-01T00:19:38+00:00"
 }

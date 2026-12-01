@@ -1,7 +1,55 @@
 {
- "sample_size": 5,
- "updated": "2026-11-29T19:32:12+00:00",
+ "sample_size": 9,
+ "updated": "2026-12-01T00:19:38+00:00",
  "lessons": [
-  "Only 5 public videos with analytics; need 8+ before drawing conclusions. Keep variety."
- ]
+  "Study what the top videos' hooks and first 3 seconds do differently from the bottom ones; apply it to hooks, not topics alone."
+ ],
+ "median_avg_view_pct": 59.1,
+ "top": [
+  {
+   "title": "What If Humans Could Photosynthesize?",
+   "avg_view_pct": 43.38,
+   "views": 1392
+  },
+  {
+   "title": "What If the Sun Became a Black Hole?",
+   "avg_view_pct": 59.82999999999999,
+   "views": 361
+  },
+  {
+   "title": "What If Earth Stopped Spinning?",
+   "avg_view_pct": 59.12,
+   "views": 154
+  },
+  {
+   "title": "What If the Moon Vanished Tonight?",
+   "avg_view_pct": 59.75,
+   "views": 101
+  },
+  {
+   "title": "What If You Fell Into Jupiter?",
+   "avg_view_pct": 65.22,
+   "views": 66
+  }
+ ],
+ "bottom": [
+  {
+   "title": "What If You Never Slept Again?",
+   "avg_view_pct": 36.6,
+   "views": 98
+  },
+  {
+   "title": "What If Betelgeuse Exploded Tonight?",
+   "avg_view_pct": 38.33,
+   "views": 68
+  },
+  {
+   "title": "What If Every Insect Vanished Overnight?",
+   "avg_view_pct": 25.009999999999998,
+   "views": 68
+  }
+ ],
+ "theme_avg_view_pct": {
+  "What If: Space": 61.8
+ }
 }

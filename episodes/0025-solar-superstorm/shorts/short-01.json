@@ -1,0 +1,573 @@
+{
+ "title": "What If a Solar Superstorm Hit Earth Today?",
+ "palette": "ember",
+ "music_mood": "tense",
+ "seed": 125,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0025-solar-superstorm-short-01",
+ "meta": {
+  "title": "What If a Solar Superstorm Hit Earth Today?",
+  "summary": "In 1859 a solar storm lit up skies as far south as the Caribbean and set telegraph paper on fire. Here's what a storm like that could do to a world that runs on power grids and satellites.",
+  "tags": [
+   "what if",
+   "solar storm",
+   "carrington event",
+   "space weather",
+   "northern lights",
+   "power grid",
+   "satellites",
+   "sun",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "sources": [
+  {
+   "title": "NOAA Research: Independent astronomer records massive solar storm in 1859",
+   "url": "https://research.noaa.gov/?p=22740"
+  },
+  {
+   "title": "History.com: A perfect solar superstorm, the 1859 Carrington Event",
+   "url": "https://www.history.com/articles/a-perfect-solar-superstorm-the-1859-carrington-event"
+  },
+  {
+   "title": "NOAA NESDIS: When solar storms attack, space weather and our infrastructure",
+   "url": "https://www.nesdis.noaa.gov/news/when-solar-storms-attack-space-weather-and-our-infrastructure"
+  },
+  {
+   "title": "NOAA National Weather Service: Space weather and the February 2022 Starlink satellite loss",
+   "url": "https://www.weather.gov/news/111522-starlink"
+  },
+  {
+   "title": "Insurance Journal: Lloyd's report highlights solar storm threat as emerging risk (2013)",
+   "url": "https://www.insurancejournal.com/news/international/2013/05/23/293060.htm"
+  },
+  {
+   "title": "NASA Science: Near miss, the solar superstorm of July 2012",
+   "url": "https://science.nasa.gov/science-news/science-at-nasa/2014/23jul_superstorm/"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The strongest solar storm on record, the Carrington Event, hit Earth in September 1859",
+   "source": 0
+  },
+  {
+   "claim": "The 1859 storm pushed visible auroras as far south as the Caribbean",
+   "source": 0
+  },
+  {
+   "claim": "Telegraph operators received electric shocks and sparks set paper near telegraphs on fire",
+   "source": 0
+  },
+  {
+   "claim": "Some operators disconnected their batteries and kept transmitting using only the auroral current",
+   "source": 1
+  },
+  {
+   "claim": "In March 1989 a geomagnetic storm collapsed the Quebec grid within about 90 seconds, leaving six million people without power",
+   "source": 2
+  },
+  {
+   "claim": "In February 2022, 38 of 49 newly launched Starlink satellites were lost after minor geomagnetic storm conditions increased atmospheric drag",
+   "source": 3
+  },
+  {
+   "claim": "A 2013 Lloyd's study estimated a Carrington-level storm could cost the US $0.6-2.6 trillion",
+   "source": 4
+  },
+  {
+   "claim": "In July 2012 a CME at least as strong as Carrington crossed Earth's orbit when Earth was elsewhere",
+   "source": 5
+  },
+  {
+   "claim": "One analysis (Riley) put the chance of a Carrington-class storm hitting Earth at about 12% per decade",
+   "source": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "narration": "Imagine the biggest solar storm ever recorded slamming into Earth tonight. It has happened before, back in eighteen fifty-nine.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.9
+      ]
+     ],
+     [
+      6,
+      [
+       0,
+       -150,
+       1.0
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": 0,
+      "y": -420,
+      "r": [
+       [
+        0,
+        200
+       ],
+       [
+        "@biggest",
+        200
+       ],
+       [
+        "@biggest+0.6",
+        240
+       ],
+       [
+        6,
+        225
+       ]
+      ],
+      "light": [
+       [
+        0,
+        1.1
+       ],
+       [
+        "@biggest",
+        1.1
+       ],
+       [
+        "@biggest+0.4",
+        1.8
+       ],
+       [
+        6,
+        1.4
+       ]
+      ]
+     },
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": 220,
+      "r": [
+       [
+        0,
+        120
+       ],
+       [
+        6,
+        170
+       ]
+      ],
+      "light": 1.0,
+      "spin": 0.05
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@eighteen",
+     "dur": 2.2,
+     "text": "SEPTEMBER 1859",
+     "style": "label",
+     "y": 1180,
+     "size": 56,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@slamming",
+     "name": "impact",
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Tap like if you'd stay up to watch.",
+   "params": {
+    "lines": [
+     "WOULD YOU",
+     "WATCH?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "aurora",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "transition": "crossfade",
+   "narration": "That night, auroras glowed as far south as the Caribbean.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       0.95
+      ]
+     ],
+     [
+      5,
+      [
+       0,
+       -200,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -180,
+      "r": 330,
+      "light": 0.9,
+      "light_dir": [
+       -0.6,
+       -0.5,
+       0.6
+      ],
+      "spin": 0.03
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@Caribbean",
+     "dur": 2.4,
+     "text": "AURORAS IN THE CARIBBEAN",
+     "style": "label",
+     "y": 330,
+     "size": 54,
+     "color": "cool"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@auroras",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "telegraph",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "flash",
+   "narration": "Telegraph operators got electric shocks, and sparks set paper on fire.",
+   "params": {
+    "kicker": "TELEGRAPH LINES",
+    "lines": [
+     "SHOCKS",
+     "AND SPARKS"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@sparks",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "battery",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "Some even unplugged their batteries and kept sending messages, powered by the storm itself.",
+   "params": {
+    "kicker": "BATTERIES UNPLUGGED",
+    "lines": [
+     "STILL",
+     "SENDING"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "quebec",
+   "type": "figures",
+   "music_intensity": 0.65,
+   "transition": "dip",
+   "narration": "Today we run on far more wires. In nineteen eighty-nine, a much weaker storm collapsed Quebec's power grid in about ninety seconds. Six million people lost power.",
+   "params": {
+    "backdrop": "pulse",
+    "kicker": "1989 · QUEBEC",
+    "grid": {
+     "shape": "person",
+     "cols": 6,
+     "rows": 4,
+     "x": 540,
+     "y": 700,
+     "cell": 130,
+     "size": 110,
+     "at": 0.3,
+     "stagger": 0.04,
+     "color": "text",
+     "hi": 0,
+     "hi_at": "@lost",
+     "rest": "dim"
+    }
+   },
+   "overlays": [
+    {
+     "at": "@ninety",
+     "dur": 2.0,
+     "text": "~90 SECONDS",
+     "style": "label",
+     "y": 330,
+     "size": 56,
+     "color": "warn"
+    },
+    {
+     "at": "@Six",
+     "dur": 2.4,
+     "text": "6 MILLION IN THE DARK",
+     "style": "label",
+     "y": 1150,
+     "size": 54,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@lost",
+     "name": "drone_drop",
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "starlink",
+   "type": "cosmos",
+   "music_intensity": 0.65,
+   "transition": "crossfade",
+   "narration": "In twenty twenty-two, even a minor storm puffed up the upper atmosphere and dragged thirty-eight brand-new Starlink satellites down.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       1.0
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -150,
+       0.92
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -60,
+      "r": 420,
+      "light": 1.0,
+      "light_dir": [
+       -0.7,
+       -0.4,
+       0.6
+      ],
+      "spin": 0.03
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@Starlink",
+     "dur": 2.6,
+     "text": "38 OF 49 SATELLITES LOST",
+     "style": "label",
+     "y": 330,
+     "size": 54,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@dragged",
+     "name": "whoosh",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "A Carrington-class hit on the US power grid? One insurance study put the damage at up to two point six trillion dollars.",
+   "params": {
+    "kicker": "ONE 2013 ESTIMATE",
+    "lines": [
+     "UP TO",
+     "$2.6 TRILLION"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@trillion",
+     "name": "impact",
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "miss",
+   "type": "cosmos",
+   "music_intensity": 0.75,
+   "transition": "dip",
+   "narration": "And here's the twist. In July twenty twelve, a storm just as strong blasted across Earth's orbit. Earth just happened to be somewhere else.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       0.85
+      ]
+     ],
+     [
+      9,
+      [
+       0,
+       -200,
+       0.95
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": -260,
+      "y": -520,
+      "r": 170,
+      "light": [
+       [
+        0,
+        1.1
+       ],
+       [
+        "@blasted",
+        1.8
+       ],
+       [
+        "@blasted+1.5",
+        1.2
+       ]
+      ]
+     },
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": [
+       [
+        0,
+        180
+       ],
+       [
+        9,
+        330
+       ]
+      ],
+      "y": [
+       [
+        0,
+        150
+       ],
+       [
+        9,
+        -40
+       ]
+      ],
+      "r": 120,
+      "light": 1.0,
+      "spin": 0.05,
+      "trail": true
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@July",
+     "dur": 2.4,
+     "text": "JULY 2012 · A NEAR MISS",
+     "style": "label",
+     "y": 1180,
+     "size": 54,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@blasted",
+     "name": "whoosh",
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "transition": "dip",
+   "music_intensity": 0.8,
+   "tail": 0.7,
+   "narration": "One study puts the odds of another one hitting us at about twelve percent per decade.",
+   "params": {
+    "lines": [
+     "WHAT IF",
+     "A SOLAR SUPERSTORM",
+     "HIT TODAY?"
+    ],
+    "accent_line": 1,
+    "size": 76,
+    "backdrop": "none"
+   },
+   "overlays": [
+    {
+     "at": "@twelve",
+     "dur": 2.6,
+     "text": "~12% PER DECADE",
+     "style": "label",
+     "y": 330,
+     "size": 56,
+     "color": "warn"
+    }
+   ]
+  }
+ ]
+}

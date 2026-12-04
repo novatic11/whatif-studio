@@ -191,34 +191,6 @@
   "added": "2026-11-29"
  },
  {
-  "idea": "What if a Carrington-class solar storm hit today?",
-  "premise": "A solar superstorm like the 1859 Carrington Event strikes modern Earth.",
-  "angle": "Auroras near the tropics, telegraph sparks in 1859 vs power grids and satellites now; NOAA/NASA sources",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 4,
-   "evidence": 5,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-30"
- },
- {
-  "idea": "What if humans could regrow limbs like an axolotl?",
-  "premise": "You lose a finger and it simply grows back.",
-  "angle": "Axolotl blastema regeneration, why mammals scar instead, kids' fingertip regrowth",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 4
-  },
-  "added": "2026-11-30"
- },
- {
   "idea": "What if you spent a year on Mars?",
   "premise": "You live on Mars for a full Earth year.",
   "angle": "38% gravity, radiation dose vs Earth (Curiosity RAD), bone loss, 24h37m sol",
@@ -231,5 +203,35 @@
    "advertiser_friendly": 5
   },
   "added": "2026-11-30"
+ },
+ {
+  "idea": "What if you could see ultraviolet like a bee?",
+  "premise": "Human eyes gain UV vision",
+  "angle": "Hidden flower nectar guides, aphakia patients who see near-UV after cataract lens removal",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 5,
+   "freshness": 4,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-04",
+  "theme": "human body"
+ },
+ {
+  "idea": "What if Earth's oxygen doubled?",
+  "premise": "Atmospheric O2 rises from 21% to ~40%",
+  "angle": "Carboniferous high-oxygen era, bigger insects, wildfires burning far more easily",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 4,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-04",
+  "theme": "Earth"
  }
 ]

@@ -658,7 +658,7 @@ def _life(t, at, out, fade=0.5):
 def figures(ctx, t, dur, p, env):
     """Clean vector silhouettes of living things (see studio/figures.py SHAPES:
     person, head, bee, butterfly, beetle, flower, leaf, bird, bat, dolphin, sea_slug, sun,
-  tardigrade, tardigrade_tun).
+  tardigrade, tardigrade_tun, axolotl, axolotl_stub).
     params:
       backdrop: stars (default) | pulse | none
       title, kicker: optional heading near the top (y ~ 230)

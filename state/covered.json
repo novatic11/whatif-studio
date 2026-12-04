@@ -136,5 +136,17 @@
   "title": "What If You Were as Tough as a Tardigrade?",
   "premise": "Tardigrades survive space and gun impacts by drying out; their Dsup protein already protects human cells.",
   "date": "2026-11-30"
+ },
+ {
+  "slug": "0025-solar-superstorm-short-01",
+  "title": "What If a Solar Superstorm Hit Earth Today?",
+  "premise": "A Carrington-class solar storm hits today's grid- and satellite-dependent world",
+  "date": "2026-12-04"
+ },
+ {
+  "slug": "0026-regrow-limbs-short-01",
+  "title": "What If Humans Could Regrow Limbs Like an Axolotl?",
+  "premise": "Humans gain the axolotl's ability to regrow lost limbs",
+  "date": "2026-12-04"
  }
 ]

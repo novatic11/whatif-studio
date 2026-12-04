@@ -1,0 +1,392 @@
+{
+ "title": "What If Humans Could Regrow Limbs Like an Axolotl?",
+ "palette": "verdant",
+ "music_mood": "warm",
+ "seed": 126,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0026-regrow-limbs-short-01",
+ "meta": {
+  "title": "What If Humans Could Regrow Limbs Like an Axolotl?",
+  "summary": "Axolotls can regrow whole legs, and even parts of their spinal cord and brain. Here's how they do it, why we scar instead, and the one body part kids can sometimes regrow.",
+  "tags": [
+   "what if",
+   "axolotl",
+   "regeneration",
+   "regrow limbs",
+   "salamander",
+   "blastema",
+   "biology",
+   "animals",
+   "human body",
+   "science shorts"
+  ],
+  "playlist": "What If: Life"
+ },
+ "sources": [
+  {
+   "title": "University of Kentucky Ambystoma Genetic Stock Center: How long does it take for a salamander to regenerate a limb?",
+   "url": "https://ambystoma.uky.edu/about/19-fun-facts-cat/71-how-long-does-it-take-for-a-salamander-to-regenerate-a-limb"
+  },
+  {
+   "title": "Smithsonian Magazine: Complete axolotl genome could reveal the secret of regenerating tissues",
+   "url": "https://www.smithsonianmag.com/science-nature/complete-axolotl-genome-could-reveal-secret-regenerating-tissues-180971335/"
+  },
+  {
+   "title": "Max Planck Society: Decoding the axolotl genome (Nowoshilow et al. 2018, Nature)",
+   "url": "https://www.mpg.de/11886639/decoding-the-axolotl-genome"
+  },
+  {
+   "title": "Advances in decoding axolotl limb regeneration (review, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5534018/"
+  },
+  {
+   "title": "Skeletal callus formation is a nerve-independent regenerative response to limb amputation in mice and Xenopus (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4857730/"
+  },
+  {
+   "title": "National Geographic: Why fingertips might grow back but entire limbs won't",
+   "url": "https://www.nationalgeographic.com/science/article/why-fingertips-might-grow-back-but-entire-limbs-wont"
+  },
+  {
+   "title": "National Geographic: Axolotls can regrow limbs. Could they one day help us do the same?",
+   "url": "https://www.nationalgeographic.com/health/article/axolotl-regrow-limbs-retinoic-acid-human-medicine"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A juvenile axolotl can regenerate a limb in approximately 40-50 days",
+   "source": 0
+  },
+  {
+   "claim": "Axolotls can regrow their tail, limbs, spinal cord and even parts of their brains",
+   "source": 1
+  },
+  {
+   "claim": "After amputation, axolotls form a blastema of progenitor cells that rebuilds the missing limb",
+   "source": 3
+  },
+  {
+   "claim": "In mice, the amputation plane heals and forms a scar instead of a blastema",
+   "source": 4
+  },
+  {
+   "claim": "Children can sometimes regrow the tip of an amputated finger when enough nail remains",
+   "source": 5
+  },
+  {
+   "claim": "The axolotl genome is about 32 billion base pairs, more than ten times the human genome (about 3 billion)",
+   "source": 2
+  },
+  {
+   "claim": "Researchers expect the genome to help study the molecular basis of regrowing limbs",
+   "source": 2
+  },
+  {
+   "claim": "An axolotl's lost limb regrows over weeks, good as new",
+   "source": 6
+  },
+  {
+   "claim": "Why mammals cannot regenerate full limbs remains unclear (open research question)",
+   "source": 3
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "narration": "Imagine losing an arm, and simply growing a new one. Bones, muscles, nerves, all of it. This little salamander does exactly that.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "axolotl_stub",
+      "x": 540,
+      "y": 640,
+      "size": [
+       [
+        0,
+        560
+       ],
+       [
+        8,
+        620
+       ]
+      ],
+      "color": "accent",
+      "at": 0.2,
+      "out": "@growing+0.6"
+     },
+     {
+      "shape": "axolotl",
+      "x": 540,
+      "y": 640,
+      "size": [
+       [
+        0,
+        560
+       ],
+       [
+        8,
+        620
+       ]
+      ],
+      "color": "accent",
+      "at": "@growing+0.4",
+      "glow": 0.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@Bones",
+     "dur": 2.4,
+     "text": "BONE · MUSCLE · NERVE",
+     "style": "label",
+     "y": 330,
+     "size": 54,
+     "color": "cool"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@growing",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Comment your guess: could humans ever do this?",
+   "params": {
+    "lines": [
+     "COULD WE",
+     "EVER?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "meet",
+   "type": "figures",
+   "music_intensity": 0.55,
+   "transition": "crossfade",
+   "narration": "It's the axolotl. Cut off a young one's leg, and it can grow back in about forty to fifty days.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "axolotl",
+      "x": 540,
+      "y": 640,
+      "size": 600,
+      "color": "accent",
+      "at": 0.2,
+      "bob": 8,
+      "label": "AXOLOTL",
+      "label_color": "text"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@forty",
+     "dur": 2.6,
+     "text": "~40-50 DAYS",
+     "style": "label",
+     "y": 330,
+     "size": 60,
+     "color": "warn"
+    }
+   ]
+  },
+  {
+   "id": "blastema",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "flash",
+   "narration": "At the wound, cells gather into a bud called a blastema, and it rebuilds the missing limb, good as new.",
+   "params": {
+    "kicker": "AT THE WOUND",
+    "lines": [
+     "A BLASTEMA",
+     "FORMS"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@blastema",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "more",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "It can regrow its tail, parts of its spinal cord, even parts of its brain.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "axolotl",
+      "x": 540,
+      "y": 640,
+      "size": 620,
+      "color": "text",
+      "at": 0.1,
+      "tint_at": "@spinal",
+      "to_color": "accent",
+      "glow": 0.25
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@tail",
+     "dur": 1.4,
+     "text": "TAIL",
+     "style": "pop",
+     "y": 330,
+     "size": 70,
+     "color": "cool"
+    },
+    {
+     "at": "@spinal",
+     "dur": 1.4,
+     "text": "SPINAL CORD",
+     "style": "pop",
+     "y": 330,
+     "size": 70,
+     "color": "cool"
+    },
+    {
+     "at": "@brain",
+     "dur": 1.6,
+     "text": "BRAIN",
+     "style": "pop",
+     "y": 330,
+     "size": 70,
+     "color": "warn"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "dip",
+   "narration": "So why can't we? In mammals, an amputation usually heals over with scar tissue instead of a blastema. Exactly why is still an open question.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 540,
+      "y": 660,
+      "size": 600,
+      "color": "text",
+      "at": 0.2,
+      "tint_at": "@scar",
+      "to_color": "muted"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@scar",
+     "dur": 2.4,
+     "text": "SCAR, NOT REGROWTH",
+     "style": "label",
+     "y": 330,
+     "size": 56,
+     "color": "warn"
+    }
+   ]
+  },
+  {
+   "id": "finger",
+   "type": "statement",
+   "music_intensity": 0.65,
+   "transition": "cut",
+   "narration": "But not always. Young children can sometimes regrow a lost fingertip, if enough of the nail is left.",
+   "params": {
+    "kicker": "KIDS CAN SOMETIMES REGROW",
+    "lines": [
+     "A FINGERTIP"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   },
+   "sfx": [
+    {
+     "at": "@fingertip",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "genome",
+   "type": "compare",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "And the strangest part? The axolotl's genome is more than ten times bigger than ours. Thirty-two billion DNA letters, against our three billion.",
+   "params": {
+    "title": "GENOME SIZE",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "HUMAN",
+      "value": 3,
+      "display": "~3 BILLION",
+      "color": "text"
+     },
+     {
+      "label": "AXOLOTL",
+      "value": 32,
+      "display": "~32 BILLION",
+      "color": "accent"
+     }
+    ],
+    "source": "Max Planck Society / Nature 2018"
+   },
+   "sfx": [
+    {
+     "at": "@ten",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "transition": "dip",
+   "music_intensity": 0.8,
+   "tail": 0.7,
+   "narration": "Somewhere in all that DNA is a recipe for growing back a leg. Scientists are still reading it.",
+   "params": {
+    "lines": [
+     "WHAT IF",
+     "WE COULD REGROW",
+     "LIMBS?"
+    ],
+    "accent_line": 2,
+    "size": 80,
+    "backdrop": "none"
+   }
+  }
+ ]
+}

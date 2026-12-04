@@ -329,8 +329,60 @@ def tardigrade_tun(ctx, layer, t):
     ctx.close_path()
 
 
+
+def _axolotl(ctx, layer, t, stub=None):
+    """Axolotl seen from above, head up: broad head, three feathery gill stalks per side,
+    slim body, four splayed legs with fingers, long finned tail that sways.
+    stub = index of a leg (0 front-left, 1 front-right, 2 hind-left, 3 hind-right) drawn
+    as a short stump, for regeneration stories."""
+    sway = 0.035 * math.sin(t * 1.6)
+    legs = [(-1, -0.13), (1, -0.13), (-1, 0.10), (1, 0.10)]
+    if layer == "detail":
+        circle(ctx, -0.075, -0.36, 0.016)
+        circle(ctx, 0.075, -0.36, 0.016)
+        for sgn in (-1, 1):                       # gill fringes
+            for k, ang in enumerate((-0.9, -0.35, 0.2)):
+                g = 0.04 * math.sin(t * 2.0 + k)
+                bx, by = sgn * 0.12, -0.30
+                ex, ey = bx + sgn * 0.17 * math.cos(ang), by + 0.17 * math.sin(ang) + g
+                for f in (0.35, 0.6, 0.85):
+                    fx, fy = bx + (ex - bx) * f, by + (ey - by) * f
+                    capsule(ctx, fx, fy, fx + sgn * 0.03, fy - 0.035, 0.007)
+        return
+    ellipse(ctx, 0, -0.31, 0.135, 0.105)          # head
+    ellipse(ctx, 0, -0.04, 0.085, 0.23)            # body
+    for sgn in (-1, 1):                            # gill stalks
+        for k, ang in enumerate((-0.9, -0.35, 0.2)):
+            g = 0.04 * math.sin(t * 2.0 + k)
+            bx, by = sgn * 0.12, -0.30
+            capsule(ctx, bx, by, bx + sgn * 0.17 * math.cos(ang), by + 0.17 * math.sin(ang) + g, 0.018)
+    ctx.new_sub_path()                             # tail with fin, tapering to a point
+    ctx.move_to(-0.06, 0.12)
+    ctx.curve_to(-0.09, 0.26, -0.05 + sway, 0.40, sway * 1.6, 0.52)
+    ctx.curve_to(0.05 + sway, 0.40, 0.09, 0.26, 0.06, 0.12)
+    ctx.close_path()
+    for i, (sgn, y) in enumerate(legs):
+        dy = 0.06 if y > 0 else -0.02
+        if i == stub:
+            capsule(ctx, sgn * 0.06, y, sgn * 0.11, y + dy * 0.4, 0.03)
+            continue
+        kx, ky = sgn * 0.19, y + dy
+        capsule(ctx, sgn * 0.06, y, kx, ky, 0.026)
+        for j, a in enumerate((-0.7, -0.2, 0.3, 0.8)):
+            capsule(ctx, kx, ky, kx + sgn * 0.05 * math.cos(a), ky + 0.05 * math.sin(a), 0.011)
+
+
+def axolotl(ctx, layer, t):
+    """Axolotl, top view, head up (see _axolotl)."""
+    _axolotl(ctx, layer, t)
+
+
+def axolotl_stub(ctx, layer, t):
+    """Axolotl with its front-right leg missing (a short stump), for regrowth scenes."""
+    _axolotl(ctx, layer, t, stub=1)
+
 SHAPES = {
     "person": person, "head": head, "bee": bee, "butterfly": butterfly, "beetle": beetle,
     "flower": flower, "leaf": leaf, "bird": bird, "dolphin": dolphin, "sea_slug": sea_slug,
-    "sun": sun, "bat": bat, "tardigrade": tardigrade, "tardigrade_tun": tardigrade_tun,
+    "sun": sun, "axolotl": axolotl, "axolotl_stub": axolotl_stub, "bat": bat, "tardigrade": tardigrade, "tardigrade_tun": tardigrade_tun,
 }

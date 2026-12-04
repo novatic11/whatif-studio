@@ -282,5 +282,32 @@
  {
   "at": "2026-12-03T16:47:25+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-12-04T03:14:05+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0022-sun-disappeared/shorts/short-01.json",
+  "video_id": "Zggn15HbiDI",
+  "publish_at": "2026-12-07T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-04T03:16:16+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0025-solar-superstorm/shorts/short-01.json",
+  "video_id": "rJkgi-9QwwU",
+  "publish_at": "2026-12-07T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-04T03:17:35+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0026-regrow-limbs/shorts/short-01.json",
+  "video_id": "McAoYJHmJCk",
+  "publish_at": "2026-12-08T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
  }
 ]

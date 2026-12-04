@@ -321,5 +321,47 @@
   "uploaded_at": "2026-11-30T08:13:39+00:00",
   "plan_hash": "4a7617b89c0b6f2d",
   "warnings": []
+ },
+ "episodes/0022-sun-disappeared/shorts/short-01.json": {
+  "video_id": "Zggn15HbiDI",
+  "title": "What If the Sun Suddenly Disappeared?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-07T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 62.6,
+  "uploaded_at": "2026-12-04T03:14:04+00:00",
+  "plan_hash": "f731f2762c645ba7",
+  "warnings": []
+ },
+ "episodes/0025-solar-superstorm/shorts/short-01.json": {
+  "video_id": "rJkgi-9QwwU",
+  "title": "What If a Solar Superstorm Hit Earth Today?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-07T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 64.0,
+  "uploaded_at": "2026-12-04T03:16:16+00:00",
+  "plan_hash": "bb1ec909f15903ff",
+  "warnings": []
+ },
+ "episodes/0026-regrow-limbs/shorts/short-01.json": {
+  "video_id": "McAoYJHmJCk",
+  "title": "What If Humans Could Regrow Limbs Like an Axolotl?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-08T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Life",
+  "duration": 61.9,
+  "uploaded_at": "2026-12-04T03:17:35+00:00",
+  "plan_hash": "1328c17645d95dd1",
+  "warnings": []
  }
 }

@@ -1,0 +1,442 @@
+{
+ "title": "What If Earth's Gravity Suddenly Doubled?",
+ "palette": "ember",
+ "music_mood": "tense",
+ "seed": 129,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0029-double-gravity-short-01",
+ "meta": {
+  "title": "What If Earth's Gravity Suddenly Doubled?",
+  "summary": "Double Earth's gravity and you'd weigh twice as much, your heart would fight to get blood to your head, and even the tallest trees would feel it. Here's what space medicine and tree science suggest.",
+  "tags": [
+   "what if",
+   "gravity",
+   "double gravity",
+   "human body",
+   "g-force",
+   "astronauts",
+   "redwoods",
+   "physics",
+   "science shorts"
+  ],
+  "playlist": "What If: Humans"
+ },
+ "sources": [
+  {
+   "title": "NASA Glenn Research Center: The Weight Equation",
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/weight-equation"
+  },
+  {
+   "title": "FAA: Sustained Acceleration Exposure (Fundamentals of Aerospace Medicine excerpt)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/about/office_org/headquarters_offices/avs/II.2.7_Sustained_Acceleration_Exposure.doc"
+  },
+  {
+   "title": "Nature News (2004): Tallest trees have limits (Koch et al., The limits to tree height)",
+   "url": "https://www.nature.com/news/2004/040419/full/news040419-5.html"
+  },
+  {
+   "title": "NASA: Risk of Spaceflight-Induced Bone Changes",
+   "url": "https://www.nasa.gov/reference/risk-of-spaceflight-induced-bone-changes/"
+  },
+  {
+   "title": "Scientific American: Strange but True, Astronauts Get Taller in Space",
+   "url": "https://scientificamerican.com/article/astronauts-get-taller-in-space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Weight equals mass times gravitational acceleration (W = m g), so doubling g doubles weight",
+   "source": 0
+  },
+  {
+   "claim": "Each additional G reduces eye-level blood pressure by about 20 mmHg, and the heart must push harder to perfuse the head",
+   "source": 1
+  },
+  {
+   "claim": "Koch et al. estimate the maximum height of redwoods at about 122-130 m, limited by lifting water against gravity and friction",
+   "source": 2
+  },
+  {
+   "claim": "That forests would grow shorter under double gravity is speculation, phrased as 'probably'",
+   "source": 2
+  },
+  {
+   "claim": "Astronauts lose about 1 to 1.5 percent of bone density per month on long missions",
+   "source": 3
+  },
+  {
+   "claim": "Astronauts grow up to about 3 percent taller in microgravity because less gravity compresses the spine",
+   "source": 4
+  },
+  {
+   "claim": "Being compressed shorter and denser bones under double gravity are speculation, phrased as 'probably'/'likely'",
+   "source": 4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "figures",
+   "music_intensity": 0.65,
+   "narration": "You wake up, and Earth's gravity has doubled. Just sitting up in bed feels like lifting a second you.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 540,
+      "y": [
+       [
+        0,
+        600
+       ],
+       [
+        "@doubled",
+        600
+       ],
+       [
+        "@doubled+0.6",
+        650,
+        "in_out"
+       ]
+      ],
+      "size": [
+       [
+        0,
+        640
+       ],
+       [
+        "@doubled",
+        640
+       ],
+       [
+        "@doubled+0.6",
+        590,
+        "in_out"
+       ]
+      ],
+      "color": "accent",
+      "at": 0.2,
+      "glow": 0.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@doubled",
+     "dur": 2.6,
+     "text": "2 G",
+     "style": "label",
+     "y": 220,
+     "size": 80,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@doubled",
+     "name": "impact",
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Subscribe if you think you'd make it to breakfast.",
+   "params": {
+    "lines": [
+     "COULD YOU",
+     "GET UP?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "weight",
+   "type": "compare",
+   "music_intensity": 0.55,
+   "transition": "crossfade",
+   "narration": "Weight is just mass times gravity. So a seventy kilogram person would suddenly weigh what a hundred and forty kilogram person weighs today.",
+   "params": {
+    "title": "WHAT YOU'D WEIGH",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Today",
+      "value": 70,
+      "display": "70 KG",
+      "color": "cool"
+     },
+     {
+      "label": "At 2 G",
+      "value": 140,
+      "display": "140 KG",
+      "color": "warn"
+     }
+    ],
+    "source": "NASA Glenn (W = m g)"
+   },
+   "sfx": [
+    {
+     "at": "@hundred",
+     "name": "impact",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "Your heart gets it worst. Aviation medicine finds that each extra g drops blood pressure at eye level by about twenty millimeters of mercury.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "head",
+      "x": 540,
+      "y": 620,
+      "size": 560,
+      "color": "accent",
+      "at": 0.2,
+      "glow": 0.25
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@twenty",
+     "dur": 2.6,
+     "text": "-20 mmHg PER G",
+     "style": "label",
+     "y": 260,
+     "size": 60,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@worst",
+     "name": "drone_drop",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "dizzy",
+   "type": "statement",
+   "music_intensity": 0.65,
+   "transition": "flash",
+   "narration": "So standing up too fast could probably leave you dizzy, all day, every day.",
+   "params": {
+    "lines": [
+     "STAND UP",
+     "SLOWLY"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "trees",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "Trees feel it too. Scientists estimate redwoods top out around a hundred and twenty to a hundred and thirty meters, partly because lifting water against gravity gets hard.",
+   "params": {
+    "kicker": "REDWOOD HEIGHT LIMIT",
+    "lines": [
+     "~122-130 M",
+     "TODAY"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   }
+  },
+  {
+   "id": "forests",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "Double gravity, and forests would probably grow shorter.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "leaf",
+      "x": 360,
+      "y": 620,
+      "size": [
+       [
+        0,
+        420
+       ],
+       [
+        "@shorter",
+        420
+       ],
+       [
+        "@shorter+0.8",
+        260,
+        "in_out"
+       ]
+      ],
+      "color": "accent",
+      "at": 0.1,
+      "glow": 0.2
+     },
+     {
+      "shape": "leaf",
+      "x": 720,
+      "y": 620,
+      "size": [
+       [
+        0,
+        420
+       ],
+       [
+        "@shorter",
+        420
+       ],
+       [
+        "@shorter+0.8",
+        260,
+        "in_out"
+       ]
+      ],
+      "color": "accent",
+      "at": 0.25,
+      "glow": 0.2,
+      "flip": true
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@shorter",
+     "name": "whoosh",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "bones",
+   "type": "statement",
+   "music_intensity": 0.65,
+   "transition": "cut",
+   "narration": "In space, astronauts lose about one to one and a half percent of their bone density every month. Under double gravity, your bones would likely thicken instead.",
+   "params": {
+    "kicker": "BONE LOSS IN ORBIT",
+    "lines": [
+     "-1 TO 1.5%",
+     "PER MONTH"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "spine",
+   "type": "figures",
+   "music_intensity": 0.8,
+   "transition": "dip",
+   "narration": "And here's the twist. Astronauts grow up to three percent taller in orbit as their spines stretch. At two g, you'd probably end up a little shorter.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 330,
+      "y": 620,
+      "size": 560,
+      "color": "muted",
+      "at": 0.2,
+      "label": "TODAY",
+      "label_color": "text"
+     },
+     {
+      "shape": "person",
+      "x": 750,
+      "y": [
+       [
+        0,
+        620
+       ],
+       [
+        "@shorter",
+        620
+       ],
+       [
+        "@shorter+0.8",
+        640,
+        "in_out"
+       ]
+      ],
+      "size": [
+       [
+        0,
+        560
+       ],
+       [
+        "@shorter",
+        560
+       ],
+       [
+        "@shorter+0.8",
+        525,
+        "in_out"
+       ]
+      ],
+      "color": "accent",
+      "at": 0.2,
+      "label": "AT 2 G",
+      "label_color": "warn"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@three",
+     "dur": 2.4,
+     "text": "UP TO +3% IN SPACE",
+     "style": "label",
+     "y": 220,
+     "size": 56,
+     "color": "cool"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@twist",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "Heavier, shorter, and very tired.",
+   "params": {
+    "lines": [
+     "HEAVIER.",
+     "SHORTER.",
+     "TIRED."
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ]
+}

@@ -148,5 +148,23 @@
   "title": "What If Humans Could Regrow Limbs Like an Axolotl?",
   "premise": "Humans gain the axolotl's ability to regrow lost limbs",
   "date": "2026-12-04"
+ },
+ {
+  "slug": "0027-moon-iss-close-short-01",
+  "title": "What If the Moon Were as Close as the Space Station?",
+  "premise": "Moon at 400 km altitude",
+  "date": "2026-12-04"
+ },
+ {
+  "slug": "0028-oceans-vanished-short-01",
+  "title": "What If Every Ocean on Earth Disappeared?",
+  "premise": "All seawater vanishes",
+  "date": "2026-12-04"
+ },
+ {
+  "slug": "0029-double-gravity-short-01",
+  "title": "What If Earth's Gravity Suddenly Doubled?",
+  "premise": "Double g on Earth's surface",
+  "date": "2026-12-04"
  }
 ]

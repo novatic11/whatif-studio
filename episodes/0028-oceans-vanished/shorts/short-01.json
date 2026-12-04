@@ -1,0 +1,383 @@
+{
+ "title": "What If Every Ocean on Earth Disappeared?",
+ "palette": "abyss",
+ "music_mood": "mystery",
+ "seed": 128,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0028-oceans-vanished-short-01",
+ "meta": {
+  "title": "What If Every Ocean on Earth Disappeared?",
+  "summary": "Drain every ocean and you'd expose a seafloor kilometers below today's beaches, a trench deeper than Everest is tall, and a planet that loses its biggest heat sponge and oxygen maker.",
+  "tags": [
+   "what if",
+   "ocean",
+   "seafloor",
+   "challenger deep",
+   "mariana trench",
+   "earth science",
+   "climate",
+   "phytoplankton",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "USGS Water Science School: How much water is there on Earth?",
+   "url": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth"
+  },
+  {
+   "title": "NOAA Ocean Exploration: How deep is the ocean?",
+   "url": "https://oceanexplorer.noaa.gov/facts/ocean-depth.html"
+  },
+  {
+   "title": "Live Science: How deep is the Mariana Trench? (NOAA estimate for Challenger Deep)",
+   "url": "https://www.livescience.com/how-deep-is-the-mariana-trench"
+  },
+  {
+   "title": "NASA Science: Ocean Warming, Earth Indicator",
+   "url": "https://science.nasa.gov/earth/explore/earth-indicators/ocean-warming/"
+  },
+  {
+   "title": "NOAA Ocean Service: How much oxygen comes from the ocean?",
+   "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "About 71 percent of Earth's surface is covered by water",
+   "source": 0
+  },
+  {
+   "claim": "The oceans hold about 96.5 percent of all Earth's water (NOAA: about 97 percent)",
+   "source": 0
+  },
+  {
+   "claim": "The average depth of the ocean is 3,682 meters",
+   "source": 1
+  },
+  {
+   "claim": "Challenger Deep is about 10,935 m deep, roughly 2,100 m deeper than Everest is tall",
+   "source": 2
+  },
+  {
+   "claim": "The ocean has absorbed about 90 percent of the excess heat from recent warming",
+   "source": 3
+  },
+  {
+   "claim": "Roughly half of the oxygen production on Earth comes from the ocean, mostly from plankton",
+   "source": 4
+  },
+  {
+   "claim": "Climate and planet colour outcomes are phrased as speculation ('probably')",
+   "source": 3
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "narration": "In one blink, every ocean on Earth is gone. No waves, no tides, no water at all. Seventy-one percent of the planet's surface, suddenly bone dry.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       0.95
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -200,
+       1.08
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -220,
+      "r": [
+       [
+        0,
+        360
+       ],
+       [
+        "@gone",
+        360
+       ],
+       [
+        "@gone+0.08",
+        0
+       ]
+      ],
+      "spin": 0.05,
+      "rot0": 2.2,
+      "light_dir": [
+       -0.6,
+       -0.3,
+       0.6
+      ]
+     },
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "x": 0,
+      "y": -220,
+      "r": [
+       [
+        0,
+        0
+       ],
+       [
+        "@gone",
+        0
+       ],
+       [
+        "@gone+0.08",
+        360
+       ]
+      ],
+      "spin": 0.05,
+      "rot0": 2.2,
+      "light_dir": [
+       -0.6,
+       -0.3,
+       0.6
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@percent",
+     "dur": 2.4,
+     "text": "71% OF THE SURFACE",
+     "style": "label",
+     "y": 300,
+     "size": 58,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@gone",
+     "name": "drone_drop",
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Comment where you'd go exploring first.",
+   "params": {
+    "lines": [
+     "WHERE WOULD",
+     "YOU GO?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "water",
+   "type": "statement",
+   "music_intensity": 0.55,
+   "transition": "flash",
+   "narration": "That's about ninety-seven percent of all the water on Earth, lost at once.",
+   "params": {
+    "kicker": "OF ALL EARTH'S WATER",
+    "lines": [
+     "~97%",
+     "GONE"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@percent",
+     "name": "impact",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "depth",
+   "type": "compare",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "On average, the seafloor sits about three point seven kilometers below today's beaches. Every coastal city would perch on the rim of a gigantic basin.",
+   "params": {
+    "title": "HOW FAR DOWN",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Average seafloor",
+      "value": 3682,
+      "display": "3.7 KM",
+      "color": "cool"
+     },
+     {
+      "label": "Challenger Deep",
+      "value": 10935,
+      "display": "10.9 KM",
+      "color": "warn"
+     }
+    ],
+    "source": "NOAA"
+   }
+  },
+  {
+   "id": "trench",
+   "type": "compare",
+   "music_intensity": 0.65,
+   "transition": "cut",
+   "narration": "And its deepest point, the Challenger Deep, would be a canyon almost eleven kilometers deep. That's over two kilometers deeper than Everest is tall.",
+   "params": {
+    "title": "DEEPER THAN EVEREST IS TALL",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Everest height",
+      "value": 8849,
+      "display": "8.8 KM",
+      "color": "cool"
+     },
+     {
+      "label": "Challenger Deep",
+      "value": 10935,
+      "display": "10.9 KM",
+      "color": "warn"
+     }
+    ],
+    "source": "NOAA via Live Science"
+   },
+   "sfx": [
+    {
+     "at": "@Everest",
+     "name": "whoosh",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "heat",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "flash",
+   "narration": "Then the climate loses its shock absorber. The oceans have soaked up about ninety percent of the extra heat from recent warming.",
+   "params": {
+    "kicker": "EXTRA HEAT SOAKED UP",
+    "lines": [
+     "~90%",
+     "BY THE OCEAN"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   },
+   "sfx": [
+    {
+     "at": "@ninety",
+     "name": "impact",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "oxygen",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "And roughly half of the oxygen made on Earth comes from the sea, mostly from tiny plankton. That factory would shut down.",
+   "params": {
+    "kicker": "OXYGEN PRODUCTION",
+    "lines": [
+     "~HALF",
+     "FROM THE SEA"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@shut",
+     "name": "drone_drop",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "brown",
+   "type": "cosmos",
+   "music_intensity": 0.75,
+   "transition": "dip",
+   "narration": "From space, the blue marble would fade into a dusty brown ball, scarred by empty basins, and it would probably stay that way.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       1.1
+      ]
+     ],
+     [
+      6,
+      [
+       0,
+       -200,
+       0.85
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "x": 0,
+      "y": -220,
+      "r": 300,
+      "spin": 0.06,
+      "rot0": 0.6,
+      "light_dir": [
+       -0.6,
+       -0.3,
+       0.6
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "The blue planet, just not blue anymore.",
+   "params": {
+    "lines": [
+     "THE BLUE PLANET,",
+     "NOT BLUE"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 90
+   }
+  }
+ ]
+}

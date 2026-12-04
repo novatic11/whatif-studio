@@ -1,0 +1,440 @@
+{
+ "title": "What If the Moon Were as Close as the Space Station?",
+ "palette": "deep_space",
+ "music_mood": "tense",
+ "seed": 127,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0027-moon-iss-close-short-01",
+ "meta": {
+  "title": "What If the Moon Were as Close as the Space Station?",
+  "summary": "Pull the Moon in from 384,400 km to the Space Station's altitude and Earth's tides would grow tens of thousands of times stronger. Then the Moon itself would be in trouble.",
+  "tags": [
+   "what if",
+   "moon",
+   "space station",
+   "tides",
+   "roche limit",
+   "planetary rings",
+   "astronomy",
+   "space",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "sources": [
+  {
+   "title": "Live Science: Will Earth ever lose its moon? (mean distance 384,400 km)",
+   "url": "https://www.livescience.com/space/the-moon/will-earth-ever-lose-its-moon"
+  },
+  {
+   "title": "NASA Scientific Visualization Studio: HD Earth Views from Space (ISS orbit)",
+   "url": "https://svs.gsfc.nasa.gov/cgi-bin/details.cgi?aid=10766"
+  },
+  {
+   "title": "NOAA Ocean Service: Tides and Water Levels, What Causes Tides?",
+   "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+  },
+  {
+   "title": "LibreTexts: Extreme Tidal Effects (Earth-Moon Roche limit)",
+   "url": "https://eng.libretexts.org/Bookshelves/Environmental_Engineering_(Sustainability_and_Conservation)/Energy_Alternatives/02%3A_General_Remarks/2.02%3A_Forms_of_Energy-_Physicists_View_./2.2.04%3A_Free_Fall_Satellite_Motion_and_the_Mechanism_of_Tides/2.2.4.06%3A_Extreme_Tidal_Effects"
+  },
+  {
+   "title": "Encyclopaedia Britannica: Roche limit",
+   "url": "https://britannica.com/EBchecked/topic/505908/Roche-limit"
+  },
+  {
+   "title": "ScienceABC: Can Earth's gravity break the Moon apart?",
+   "url": "https://www.scienceabc.com/nature/universe/can-earths-gravity-break-the-moon-apart"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The Moon's mean distance from Earth is about 384,400 km",
+   "source": 0
+  },
+  {
+   "claim": "The ISS orbits a few hundred kilometres up (roughly 400 km) at about 28,000 km/h",
+   "source": 1
+  },
+  {
+   "claim": "Tide-generating force varies inversely with the cube of distance",
+   "source": 2
+  },
+  {
+   "claim": "Centre-to-centre distance falls from ~384,400 km to ~8,500 km (6,371 + 400 + 1,737), about 45x closer; 45^3 is roughly 90,000 (derived from the inverse-cube law)",
+   "source": 2
+  },
+  {
+   "claim": "The Earth-Moon Roche limit is roughly 9,500 km (rigid) to ~18,000 km (fluid estimate) from Earth's centre",
+   "source": 5
+  },
+  {
+   "claim": "Inside the Roche limit a body held together by its own gravity is pulled apart by tidal forces",
+   "source": 4
+  },
+  {
+   "claim": "The Moon today sits about 40 times farther out than the Roche limit",
+   "source": 3
+  },
+  {
+   "claim": "Debris from a satellite disrupted inside the Roche limit can spread into a ring (speculative outcome, phrased as 'probably')",
+   "source": 4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.65,
+   "narration": "Tonight, the Moon drops from four hundred thousand kilometers away to just four hundred. As close as the Space Station. Here's what happens next.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.9
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -150,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": 260,
+      "r": 420,
+      "spin": 0.04,
+      "rot0": 1.2,
+      "light_dir": [
+       -0.6,
+       -0.4,
+       0.6
+      ]
+     },
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "x": 180,
+      "y": [
+       [
+        0,
+        -640
+       ],
+       [
+        "@drops",
+        -640
+       ],
+       [
+        "@Station",
+        -430,
+        "in_out"
+       ]
+      ],
+      "r": [
+       [
+        0,
+        40
+       ],
+       [
+        "@drops",
+        40
+       ],
+       [
+        "@Station",
+        200,
+        "in_out"
+       ]
+      ],
+      "spin": 0.02,
+      "light_dir": [
+       -0.6,
+       -0.4,
+       0.6
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@four",
+     "dur": 1.8,
+     "text": "384,400 KM",
+     "style": "label",
+     "y": 260,
+     "size": 64,
+     "color": "cool"
+    },
+    {
+     "at": "@just",
+     "dur": 2.4,
+     "text": "400 KM",
+     "style": "label",
+     "y": 260,
+     "size": 72,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@drops",
+     "name": "whoosh",
+     "gain": -5
+    },
+    {
+     "at": "@Station",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Quick pause: hit like if you'd run outside to see it.",
+   "params": {
+    "lines": [
+     "WOULD YOU",
+     "LOOK UP?"
+    ],
+    "accent_line": 1,
+    "backdrop": "stars"
+   }
+  },
+  {
+   "id": "sky",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "transition": "crossfade",
+   "narration": "It wouldn't be a disc anymore. It would be a wall of grey rock filling most of the sky, racing overhead. You could see its craters with your bare eyes, sliding past like scenery from a train.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       1.0
+      ]
+     ],
+     [
+      7,
+      [
+       120,
+       -250,
+       1.12
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "x": [
+       [
+        0,
+        -200
+       ],
+       [
+        7,
+        260
+       ]
+      ],
+      "y": -250,
+      "r": 520,
+      "spin": 0.03,
+      "light_dir": [
+       -0.5,
+       -0.3,
+       0.7
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@wall",
+     "name": "drone_drop",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "tides",
+   "type": "compare",
+   "music_intensity": 0.65,
+   "transition": "flash",
+   "narration": "Tidal pull grows with the cube of closeness. So a Moon forty-five times closer means roughly ninety thousand times stronger tides.",
+   "params": {
+    "title": "MOON'S TIDAL PULL",
+    "mode": "bars",
+    "log": true,
+    "items": [
+     {
+      "label": "Today",
+      "value": 1,
+      "display": "1x",
+      "color": "cool"
+     },
+     {
+      "label": "At 400 km",
+      "value": 90000,
+      "display": "~90,000x",
+      "color": "warn"
+     }
+    ],
+    "source": "NOAA (inverse-cube law)"
+   },
+   "sfx": [
+    {
+     "at": "@ninety",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "surge",
+   "type": "statement",
+   "music_intensity": 0.75,
+   "transition": "cut",
+   "narration": "Oceans would probably surge across whole coastlines, and even the solid rock under your feet would heave up and down.",
+   "params": {
+    "lines": [
+     "OCEANS",
+     "ON THE MOVE"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   }
+  },
+  {
+   "id": "roche",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "But the Moon gets it worse. Today it orbits about forty times farther out than the Roche limit, where Earth's tides beat the Moon's own gravity. Now it's deep inside.",
+   "params": {
+    "kicker": "ROCHE LIMIT",
+    "lines": [
+     "~9,500 TO",
+     "18,000 KM"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   },
+   "sfx": [
+    {
+     "at": "@Roche",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "ring",
+   "type": "cosmos",
+   "music_intensity": 0.8,
+   "transition": "dip",
+   "narration": "Its crust would crack, the whole Moon would be torn apart, and the pieces would probably spread into a glittering ring around Earth.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       0.95
+      ]
+     ],
+     [
+      6,
+      [
+       0,
+       -200,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -220,
+      "r": 200,
+      "spin": 0.04,
+      "rot0": 1.5,
+      "light_dir": [
+       -0.8,
+       -0.3,
+       0.5
+      ],
+      "rings": {
+       "inner": 1.45,
+       "outer": 2.4,
+       "squash": 0.26,
+       "angle": -14,
+       "grow": [
+        [
+         0,
+         0.0
+        ],
+        [
+         "@pieces",
+         0.0
+        ],
+        [
+         "@ring+0.6",
+         1.0
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@torn",
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": "@ring",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "We'd lose the Moon forever, and wake up under rings like Saturn's.",
+   "params": {
+    "lines": [
+     "NO MOON.",
+     "JUST RINGS."
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ]
+}

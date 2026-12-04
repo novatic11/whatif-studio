@@ -232,6 +232,8 @@ def cosmos(ctx, t, dur, p, env):
             _draw_black_hole(ctx, sx, sy, r, t, disk=kf(b.get("disk", 1.0), t))
             light_pos = light_pos or None
         elif kind == "planet":
+            if r < 0.5:  # radius keyframed to zero: planet hidden (avoids a singular scale)
+                continue
             light = kf(b.get("light", 1.0), t)
             if b.get("rings"):
                 _draw_rings(ctx, sx, sy, r, b["rings"], t, env, back=True)

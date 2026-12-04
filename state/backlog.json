@@ -30,36 +30,6 @@
   "added": "2026-11-25"
  },
  {
-  "idea": "What if the oceans disappeared?",
-  "premise": "All seawater vanishes",
-  "angle": "Climate, oxygen and the hidden mountain ranges revealed",
-  "theme": "earth",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 3,
-   "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-25"
- },
- {
-  "idea": "What if the Moon were as close as the ISS?",
-  "premise": "Moon at 400 km",
-  "angle": "Roche limit: tides rip it into a ring",
-  "theme": "space",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 5,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-25"
- },
- {
   "idea": "What if light were much slower?",
   "premise": "Speed of light at highway speeds",
   "angle": "Relativity effects you could see every day",
@@ -84,21 +54,6 @@
    "payoff": 4,
    "evidence": 4,
    "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-25"
- },
- {
-  "idea": "What if gravity were twice as strong?",
-  "premise": "Double g on Earth's surface",
-  "angle": "Bodies, buildings, rockets and the atmosphere under 2g",
-  "theme": "physics",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 3,
    "freshness": 5,
    "advertiser_friendly": 5
   },
@@ -233,5 +188,47 @@
   },
   "added": "2026-12-04",
   "theme": "Earth"
+ },
+ {
+  "idea": "What if you dove to the bottom of the Mariana Trench?",
+  "premise": "A human descends to Challenger Deep",
+  "angle": "Pressure, darkness and life at 11 km",
+  "scores": {
+   "curiosity": 5,
+   "payoff": 4,
+   "evidence": 5,
+   "visual_fit": 3,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-04"
+ },
+ {
+  "idea": "What if you could hold your breath like a sperm whale?",
+  "premise": "Human diving physiology matches a sperm whale",
+  "angle": "Oxygen storage tricks of deep divers",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-04"
+ },
+ {
+  "idea": "What if it rained for a whole year?",
+  "premise": "Nonstop global rain for a year",
+  "angle": "Where the water comes from and what floods",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 3,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-04"
  }
 ]

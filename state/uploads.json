@@ -363,5 +363,47 @@
   "uploaded_at": "2026-12-04T03:17:35+00:00",
   "plan_hash": "1328c17645d95dd1",
   "warnings": []
+ },
+ "episodes/0027-moon-iss-close/shorts/short-01.json": {
+  "video_id": "36tFkg4TT6k",
+  "title": "What If the Moon Were as Close as the Space Station?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-08T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 60.9,
+  "uploaded_at": "2026-12-04T08:04:41+00:00",
+  "plan_hash": "445ad7b3abe028a8",
+  "warnings": []
+ },
+ "episodes/0028-oceans-vanished/shorts/short-01.json": {
+  "video_id": "7Skqg4XUaWc",
+  "title": "What If Every Ocean on Earth Disappeared?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-09T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 61.4,
+  "uploaded_at": "2026-12-04T08:06:37+00:00",
+  "plan_hash": "49f96dbbc763f094",
+  "warnings": []
+ },
+ "episodes/0029-double-gravity/shorts/short-01.json": {
+  "video_id": "aeYCrw95k54",
+  "title": "What If Earth's Gravity Suddenly Doubled?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-09T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Humans",
+  "duration": 68.9,
+  "uploaded_at": "2026-12-04T08:08:19+00:00",
+  "plan_hash": "6bb6bffba2da7f79",
+  "warnings": []
  }
 }

@@ -340,5 +340,32 @@
  {
   "at": "2026-12-04T22:05:17+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-12-05T08:02:47+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0030-mariana-trench-dive/shorts/short-01.json",
+  "video_id": "fxL46WKZuSc",
+  "publish_at": "2026-12-10T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-05T08:04:22+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0031-year-on-mars/shorts/short-01.json",
+  "video_id": "lEaHSJ2-mR4",
+  "publish_at": "2026-12-10T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-05T08:05:39+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0032-see-like-a-bee/shorts/short-01.json",
+  "video_id": "avD9pdQ2VpM",
+  "publish_at": "2026-12-11T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
  }
 ]

@@ -405,5 +405,47 @@
   "uploaded_at": "2026-12-04T08:08:19+00:00",
   "plan_hash": "6bb6bffba2da7f79",
   "warnings": []
+ },
+ "episodes/0030-mariana-trench-dive/shorts/short-01.json": {
+  "video_id": "fxL46WKZuSc",
+  "title": "What If You Dove to the Bottom of the Mariana Trench?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-10T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 61.2,
+  "uploaded_at": "2026-12-05T08:02:46+00:00",
+  "plan_hash": "b0aa83fa90bd1be9",
+  "warnings": []
+ },
+ "episodes/0031-year-on-mars/shorts/short-01.json": {
+  "video_id": "lEaHSJ2-mR4",
+  "title": "What If You Spent a Year on Mars?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-10T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 65.4,
+  "uploaded_at": "2026-12-05T08:04:21+00:00",
+  "plan_hash": "82bfa8d65f93668b",
+  "warnings": []
+ },
+ "episodes/0032-see-like-a-bee/shorts/short-01.json": {
+  "video_id": "avD9pdQ2VpM",
+  "title": "What If You Could See Ultraviolet Like a Bee?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-11T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Life",
+  "duration": 61.3,
+  "uploaded_at": "2026-12-05T08:05:39+00:00",
+  "plan_hash": "89b21587b80e6849",
+  "warnings": []
  }
 }

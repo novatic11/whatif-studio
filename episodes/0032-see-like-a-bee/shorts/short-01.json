@@ -1,0 +1,448 @@
+{
+ "title": "What If You Could See Ultraviolet Like a Bee?",
+ "palette": "violet",
+ "music_mood": "warm",
+ "seed": 132,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0032-see-like-a-bee-short-01",
+ "meta": {
+  "title": "What If You Could See Ultraviolet Like a Bee?",
+  "summary": "Bees see ultraviolet but not red, and many flowers hide UV patterns that guide them to nectar. Here's what pollination research says you'd notice with a bee's eyes.",
+  "tags": [
+   "what if",
+   "bees",
+   "ultraviolet",
+   "uv vision",
+   "bee vision",
+   "flowers",
+   "nectar guides",
+   "pollinators",
+   "animal senses",
+   "science shorts"
+  ],
+  "playlist": "What If: Life"
+ },
+ "sources": [
+  {
+   "title": "Scientific American guest blog: Well, I'll BEE... Bees see UV",
+   "url": "https://www.scientificamerican.com/blog/guest-blog/well-ill-bee-bees-see-uv/"
+  },
+  {
+   "title": "Koski & Ashman (2014), Wild bees preferentially visit Rudbeckia flower heads with exaggerated ultraviolet absorbing floral guides, Biology Open",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4001241/"
+  },
+  {
+   "title": "NC State News (2024): What bees see",
+   "url": "https://news.ncsu.edu/2024/07/wms-what-bees-see"
+  },
+  {
+   "title": "Bees, flowers and UV (2025 review), PMC",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12477309/"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Bees are trichromatic with photoreceptors sensitive to UV, blue and green, and lack a red receptor",
+   "source": 0
+  },
+  {
+   "claim": "Bees have difficulty detecting red targets; red flowers would 'probably' look dark (speculative phrasing)",
+   "source": 1
+  },
+  {
+   "claim": "Many flowers have UV markings invisible to humans; sunflowers show a darker UV-absorbing center",
+   "source": 2
+  },
+  {
+   "claim": "UV patterns often outline landing zones that point bees toward nectar and pollen",
+   "source": 2
+  },
+  {
+   "claim": "In Rudbeckia (black-eyed Susan), flower heads with exaggerated UV guides received more wild bee visits",
+   "source": 1
+  },
+  {
+   "claim": "Reflected UV is a component of bee colour vision rather than a separately processed UV signal",
+   "source": 3
+  },
+  {
+   "claim": "That a human with bee vision would see unnamed colors is speculation, phrased as 'probably'",
+   "source": 3
+  },
+  {
+   "claim": "'You'd see exactly where the food is' restates the landing-zone function of UV nectar guides",
+   "source": 2
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "narration": "You wake up with a bee's eyes. And every flower in your garden suddenly has a secret pattern painted on it.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "flower",
+      "x": 540,
+      "y": 640,
+      "size": 620,
+      "color": [
+       0.98,
+       0.8,
+       0.2
+      ],
+      "at": 0.1,
+      "to_color": "accent",
+      "tint_at": "@secret",
+      "detail_color": [
+       0.18,
+       0.08,
+       0.3
+      ],
+      "glow": 0.25
+     },
+     {
+      "shape": "bee",
+      "x": [
+       [
+        0,
+        180
+       ],
+       [
+        6,
+        380,
+        "in_out"
+       ]
+      ],
+      "y": [
+       [
+        0,
+        330
+       ],
+       [
+        6,
+        400,
+        "in_out"
+       ]
+      ],
+      "size": 170,
+      "color": "warn",
+      "at": 0.4
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@secret",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Comment which flower you'd check first.",
+   "params": {
+    "lines": [
+     "WHICH FLOWER",
+     "FIRST?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "receptors",
+   "type": "statement",
+   "music_intensity": 0.55,
+   "transition": "crossfade",
+   "narration": "Like us, bees have three kinds of color receptors. But theirs are tuned to ultraviolet, blue and green.",
+   "params": {
+    "kicker": "A BEE'S COLOR RECEPTORS",
+    "lines": [
+     "ULTRAVIOLET",
+     "BLUE",
+     "GREEN"
+    ],
+    "accent_line": 0,
+    "backdrop": "stars",
+    "size": 76
+   },
+   "sfx": [
+    {
+     "at": "@ultraviolet",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "red",
+   "type": "figures",
+   "music_intensity": 0.55,
+   "transition": "cut",
+   "narration": "There's no red receptor. So a bright red flower would probably look dark and dull to you.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "flower",
+      "x": 540,
+      "y": 640,
+      "size": 600,
+      "color": [
+       0.86,
+       0.12,
+       0.14
+      ],
+      "at": 0.1,
+      "to_color": [
+       0.22,
+       0.18,
+       0.2
+      ],
+      "tint_at": "@dull",
+      "tint_dur": 1.0
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@red",
+     "dur": 2.4,
+     "text": "NO RED",
+     "style": "label",
+     "y": 220,
+     "size": 72,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@dull",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "patterns",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "But you'd gain a hidden world. Many flowers carry ultraviolet markings we can't see, like the dark center of a sunflower.",
+   "params": {
+    "backdrop": "none",
+    "figures": [
+     {
+      "shape": "flower",
+      "x": 300,
+      "y": 620,
+      "size": 560,
+      "color": [
+       0.98,
+       0.8,
+       0.2
+      ],
+      "at": 0.1,
+      "label": "OUR VIEW",
+      "label_color": "text",
+      "detail_color": [
+       0.95,
+       0.62,
+       0.15
+      ]
+     },
+     {
+      "shape": "flower",
+      "x": 780,
+      "y": 620,
+      "size": 560,
+      "color": [
+       0.98,
+       0.8,
+       0.2
+      ],
+      "to_color": "accent",
+      "tint_at": "@markings",
+      "detail_color": [
+       0.18,
+       0.08,
+       0.3
+      ],
+      "at": 0.3,
+      "glow": 0.3,
+      "label": "UV (FALSE COLOR)",
+      "label_color": "accent"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@hidden",
+     "name": "shimmer",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "landing",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "These patterns often work like landing strips, guiding bees straight to the nectar and pollen. You'd see exactly where the food is.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "flower",
+      "x": 540,
+      "y": 680,
+      "size": 560,
+      "color": "accent",
+      "detail_color": [
+       0.18,
+       0.08,
+       0.3
+      ],
+      "at": 0.1,
+      "glow": 0.25
+     },
+     {
+      "shape": "bee",
+      "x": [
+       [
+        0,
+        160
+       ],
+       [
+        "@nectar",
+        520,
+        "in_out"
+       ]
+      ],
+      "y": [
+       [
+        0,
+        250
+       ],
+       [
+        "@nectar",
+        470,
+        "in_out"
+       ]
+      ],
+      "size": 160,
+      "color": "warn",
+      "at": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@landing",
+     "name": "whoosh",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "study",
+   "type": "statement",
+   "music_intensity": 0.65,
+   "transition": "crossfade",
+   "narration": "In one study of black-eyed Susans, flower heads with bigger ultraviolet bullseyes got more visits from wild bees.",
+   "params": {
+    "kicker": "BLACK-EYED SUSAN STUDY",
+    "lines": [
+     "BIGGER BULLSEYE",
+     "MORE BEES"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid",
+    "size": 72
+   },
+   "sfx": [
+    {
+     "at": "@more",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "type": "figures",
+   "music_intensity": 0.75,
+   "transition": "dip",
+   "narration": "And here's the twist. Researchers think bees don't see ultraviolet as a special signal at all. To a bee, it's just part of ordinary color.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "bee",
+      "x": 540,
+      "y": 600,
+      "size": 460,
+      "color": "accent",
+      "at": 0.2,
+      "glow": 0.3
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@twist",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "colors",
+   "type": "statement",
+   "music_intensity": 0.8,
+   "transition": "cut",
+   "narration": "So you wouldn't see glowing secret ink. You'd probably see colors that no human has a name for.",
+   "params": {
+    "lines": [
+     "COLORS WITH",
+     "NO NAME"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@colors",
+     "name": "shimmer",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "Same garden. A completely different world.",
+   "params": {
+    "lines": [
+     "SAME GARDEN.",
+     "NEW WORLD."
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 96
+   }
+  }
+ ]
+}

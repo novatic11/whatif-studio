@@ -876,3 +876,143 @@ def cutaway(ctx, t, dur, p, env):
         draw.text(ctx, ro.get("fmt", "{:,.0f}").format(val), brand.W / 2, ro.get("y", 210), 92, brand.FONT_MONO,
                   env.pal.get(ro.get("color", "accent"), env.pal["accent"]), u)
     draw.vignette(ctx)
+
+
+# ------------------------------------------------------------ ocean depth (descent through a water column)
+def _water_col(z):
+    """Water colour at depth z (m): sunlit blue near the surface, fading to near-black by ~1,000 m."""
+    stops = [(0, (0.10, 0.45, 0.62)), (60, (0.05, 0.30, 0.48)), (200, (0.02, 0.14, 0.26)),
+             (1000, (0.012, 0.045, 0.08)), (4000, (0.008, 0.028, 0.05))]
+    if z <= 0:
+        return stops[0][1]
+    for (z0, c0), (z1, c1) in zip(stops, stops[1:]):
+        if z <= z1:
+            return draw.mix(c0, c1, (z - z0) / (z1 - z0))
+    return stops[-1][1]
+
+
+@scene("ocean_depth")
+def ocean_depth(ctx, t, dur, p, env):
+    """Descent through the ocean: water darkens with depth, a depth ruler scrolls past on the left,
+    labelled depth markers slide by, and a glowing probe (or figure) sinks at the focus point.
+    params: depth (m, kf: depth shown at the focus line), scale (px per metre, kf; default fits ~1,100 px
+      to 'view_m' metres), view_m (default 1000), focus_y (screen y of the current depth, default 0.36*H),
+      markers [{z (m), label, color, side: right|left}], tick (m between ruler ticks, default auto),
+      probe {shape (figure shape or 'light'), size, color, flip} (default glowing light),
+      readout {kicker, fmt ('{:,.0f} M'), color, y} shows the current depth (or 'value' kf if given),
+      floor (m: draws a seabed at this depth), snow (0..1 marine snow amount, default 0.6)."""
+    W, H = brand.W, brand.H
+    d = kf(p.get("depth", 0.0), t)
+    view_m = p.get("view_m", 1000.0)
+    sc = kf(p.get("scale", (H * 0.58) / view_m), t)
+    fy = p.get("focus_y", H * 0.36)
+    zy = lambda z: fy + (z - d) * sc
+    # water column painted in bands, coloured by absolute depth
+    band = 6
+    for y in range(0, H, band):
+        z = d + (y + band / 2 - fy) / sc
+        if z < 0:
+            c = env.pal["bg_top"]
+        else:
+            c = _water_col(z)
+        ctx.set_source_rgb(*c)
+        ctx.rectangle(0, y, W, band + 1); ctx.fill()
+    # surface line + sunbeams
+    sy = zy(0)
+    if 0 <= sy <= H:
+        ctx.set_source_rgba(0.75, 0.92, 1.0, 0.8); ctx.set_line_width(3)
+        ctx.move_to(0, sy)
+        for x in range(0, W + 20, 20):
+            ctx.line_to(x, sy + 6 * math.sin(x * 0.02 + t * 2))
+        ctx.stroke()
+    if d < 400:
+        a = 0.10 * (1 - d / 400)
+        for k in range(5):
+            x0 = W * (0.15 + 0.18 * k) + 40 * math.sin(t * 0.4 + k)
+            g = cairo.LinearGradient(0, max(sy, 0), 0, max(sy, 0) + H * 0.7)
+            g.add_color_stop_rgba(0, 0.8, 0.95, 1.0, a); g.add_color_stop_rgba(1, 0.8, 0.95, 1.0, 0)
+            ctx.set_source(g)
+            ctx.move_to(x0 - 30, max(sy, 0)); ctx.line_to(x0 + 30, max(sy, 0))
+            ctx.line_to(x0 + 160, max(sy, 0) + H * 0.7); ctx.line_to(x0 + 40, max(sy, 0) + H * 0.7)
+            ctx.close_path(); ctx.fill()
+    # seabed
+    if p.get("floor") is not None:
+        fz = zy(p["floor"])
+        if fz < H:
+            g = cairo.LinearGradient(0, fz - 20, 0, fz + 400)
+            g.add_color_stop_rgb(0, 0.20, 0.18, 0.15); g.add_color_stop_rgb(1, 0.05, 0.045, 0.04)
+            ctx.set_source(g)
+            ctx.move_to(0, H)
+            for x in range(0, W + 30, 30):
+                ctx.line_to(x, fz + 18 * math.sin(x * 0.011) + 10 * math.sin(x * 0.037 + 1.3))
+            ctx.line_to(W, H); ctx.close_path(); ctx.fill()
+            # pool of light where the probe's lamp hits the floor
+            near = clamp(1 - (fz - fy) / 600, 0, 1)
+            if near > 0:
+                ctx.save(); ctx.translate(W / 2, fz + 8); ctx.scale(1, 0.22)
+                rg = cairo.RadialGradient(0, 0, 0, 0, 0, 300)
+                rg.add_color_stop_rgba(0, 0.85, 0.95, 0.9, 0.45 * near); rg.add_color_stop_rgba(1, 0.85, 0.95, 0.9, 0)
+                ctx.set_source(rg); ctx.arc(0, 0, 300, 0, 2 * math.pi); ctx.fill(); ctx.restore()
+    # marine snow: particles fixed in world depth so they drift up as we descend
+    snow = p.get("snow", 0.6)
+    if snow > 0:
+        rng = np.random.default_rng(env.seed + 7)
+        n = int(220 * snow)
+        xs = rng.uniform(0, W, n); zs = rng.uniform(0, 1, n); ss = rng.uniform(1.2, 3.2, n)
+        span = H / sc
+        for x, zf, s in zip(xs, zs, ss):
+            z = (zf * span - (d % span) - t * 4 / sc) % span
+            yy = z * sc
+            if p.get("floor") is not None and yy > zy(p["floor"]) - 10:
+                continue
+            ctx.set_source_rgba(0.85, 0.92, 0.95, 0.5)
+            ctx.new_path(); ctx.arc(x + 6 * math.sin(t * 0.5 + x), yy, s, 0, 2 * math.pi); ctx.fill()
+    # depth ruler (left)
+    tick = p.get("tick") or next(s for s in (10, 50, 100, 200, 500, 1000, 2000, 5000) if s * sc >= 140)
+    z0 = max(0, (d - fy / sc) // tick * tick)
+    z = z0
+    zmax = p.get("floor", 1e9)
+    while zy(z) < H + 20 and z <= zmax:
+        yy = zy(z)
+        if yy > -20 and z >= 0:
+            ctx.set_source_rgba(*env.pal["text"], 0.55); ctx.set_line_width(2)
+            ctx.move_to(40, yy); ctx.line_to(90, yy); ctx.stroke()
+            draw.text(ctx, f"{z:,.0f} m", 104, yy + 12, 34, brand.FONT, env.pal["text"], 0.6, align="left")
+        z += tick
+    # markers (right side by default)
+    for mk in p.get("markers", []):
+        yy = zy(mk["z"])
+        if -40 < yy < H + 40:
+            col = _color(env, mk.get("color"), "accent")
+            left = mk.get("side", "right") == "left"
+            x1, x2 = (240, W / 2 - 110) if left else (W / 2 + 110, W - 60)
+            ctx.set_source_rgba(*col, 0.85); ctx.set_line_width(3)
+            ctx.set_dash([14, 10]); ctx.move_to(x1, yy); ctx.line_to(x2, yy); ctx.stroke(); ctx.set_dash([])
+            draw.text(ctx, mk["label"], x2 if not left else x1, yy - 18, mk.get("size", 44), brand.FONT_HEAVY, col, 0.95,
+                      align="right" if not left else "left")
+    # probe at the focus line
+    pr = p.get("probe", {})
+    px, py = W / 2, fy + 6 * math.sin(t * 1.3)
+    shp = pr.get("shape", "light")
+    if shp == "light":
+        draw.glow(ctx, px, py, pr.get("size", 90), _color(env, pr.get("color"), "accent"), 0.9)
+        ctx.set_source_rgb(0.95, 1.0, 1.0); ctx.new_path(); ctx.arc(px, py, 12, 0, 2 * math.pi); ctx.fill()
+        # headlight cone pointing down
+        g = cairo.LinearGradient(0, py, 0, py + 420)
+        g.add_color_stop_rgba(0, 0.8, 1.0, 1.0, 0.22); g.add_color_stop_rgba(1, 0.8, 1.0, 1.0, 0)
+        ctx.set_source(g); ctx.move_to(px - 10, py); ctx.line_to(px + 10, py)
+        ctx.line_to(px + 170, py + 420); ctx.line_to(px - 170, py + 420); ctx.close_path(); ctx.fill()
+    else:
+        draw_figure(ctx, shp, px, py, pr.get("size", 300), _color(env, pr.get("color"), "accent"), 1.0, t, env,
+                    flip=pr.get("flip", False))
+    # readout
+    ro = p.get("readout")
+    if ro:
+        u = smooth(window(t, ro.get("at", 0.1), 0.5))
+        val = kf(ro["value"], t) if "value" in ro else d
+        y = ro.get("y", 230)
+        if ro.get("kicker"):
+            draw.text(ctx, ro["kicker"], W / 2, y - 92, 30, brand.FONT, env.pal["muted"], u, tracking=0.2)
+        draw.text(ctx, ro.get("fmt", "{:,.0f} M").format(val), W / 2, y, 88, brand.FONT_MONO,
+                  _color(env, ro.get("color"), "accent"), u)
+    draw.vignette(ctx)

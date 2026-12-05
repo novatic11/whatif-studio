@@ -1,0 +1,382 @@
+{
+ "title": "What If You Dove to the Bottom of the Mariana Trench?",
+ "palette": "abyss",
+ "music_mood": "mystery",
+ "seed": 130,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0030-mariana-trench-dive-short-01",
+ "meta": {
+  "title": "What If You Dove to the Bottom of the Mariana Trench?",
+  "summary": "Sink almost eleven kilometers to Challenger Deep: past the last sunlight, past the Titanic, past the deepest fish ever filmed. Here's what NOAA and deep-sea researchers have measured on the way down.",
+  "tags": [
+   "what if",
+   "mariana trench",
+   "challenger deep",
+   "deep sea",
+   "ocean",
+   "snailfish",
+   "titanic",
+   "ocean pressure",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "NOAA Ocean Service: How far does light travel in the ocean?",
+   "url": "https://oceanservice.noaa.gov/facts/light_travel.html"
+  },
+  {
+   "title": "NOAA Ocean Exploration: Titanic (depth 3,800 m)",
+   "url": "https://sanctuaries.noaa.gov/maritime/titanic/2010_expedition.html"
+  },
+  {
+   "title": "Natural History Museum (2023): Deepest ever fish filmed at a depth of 8,336 metres",
+   "url": "https://nhm.ac.uk/discover/news/2023/april/deepest-ever-fish-filmed-depth-8336-metres.html"
+  },
+  {
+   "title": "NOAA Institutional Repository: Greenaway et al. (2021), revised depth of Challenger Deep",
+   "url": "https://repository.library.noaa.gov/view/noaa/33477"
+  },
+  {
+   "title": "NPR (2020): Everest gets a growth spurt as China, Nepal revise official elevation",
+   "url": "https://www.npr.org/2020/12/08/944152693/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward"
+  },
+  {
+   "title": "Live Science: How deep is the Mariana Trench?",
+   "url": "https://www.livescience.com/how-deep-is-the-mariana-trench"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Challenger Deep is about 10,935 m deep (Greenaway et al. 2021)",
+   "source": 3
+  },
+  {
+   "claim": "There is rarely significant light beyond 200 m; light may be detected to about 1,000 m and none below",
+   "source": 0
+  },
+  {
+   "claim": "The Titanic wreck lies at about 3,800 m",
+   "source": 1
+  },
+  {
+   "claim": "The deepest fish ever filmed was a snailfish at 8,336 m; researchers think this is about as deep as fish can go",
+   "source": 2
+  },
+  {
+   "claim": "Pressure at Challenger Deep is more than 1,000 times sea-level atmospheric pressure",
+   "source": 5
+  },
+  {
+   "claim": "Everest's official height is 8,848.86 m, so its peak would sit about 2 km below the surface at Challenger Deep",
+   "source": 4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "ocean_depth",
+   "music_intensity": 0.6,
+   "narration": "You climb into a steel sphere and start sinking. Your destination is the deepest spot on Earth, almost eleven kilometers down.",
+   "params": {
+    "depth": [
+     [
+      0,
+      -60
+     ],
+     [
+      7.5,
+      260
+     ]
+    ],
+    "view_m": 500,
+    "probe": {
+     "shape": "light",
+     "size": 80
+    }
+   },
+   "overlays": [
+    {
+     "at": "@eleven",
+     "dur": 2.6,
+     "text": "~11 KM DOWN",
+     "style": "label",
+     "y": 200,
+     "size": 72,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@sinking",
+     "name": "whoosh",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Drop a like if you'd actually climb in.",
+   "params": {
+    "lines": [
+     "WOULD YOU",
+     "GET IN?"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   }
+  },
+  {
+   "id": "light",
+   "type": "ocean_depth",
+   "music_intensity": 0.55,
+   "transition": "crossfade",
+   "narration": "By two hundred meters, almost all the sunlight is gone. Below a thousand meters, none of it reaches you at all. From here on down, it's night forever.",
+   "params": {
+    "depth": [
+     [
+      0,
+      120
+     ],
+     [
+      "@thousand",
+      900
+     ],
+     [
+      "@all",
+      1150,
+      "in_out"
+     ]
+    ],
+    "markers": [
+     {
+      "z": 200,
+      "label": "SUNLIGHT FADES",
+      "color": "cool"
+     },
+     {
+      "z": 1000,
+      "label": "NO SUNLIGHT",
+      "color": "warn"
+     }
+    ],
+    "readout": {
+     "kicker": "DEPTH"
+    }
+   },
+   "sfx": [
+    {
+     "at": "@none",
+     "name": "drone_drop",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "titanic",
+   "type": "ocean_depth",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "At three thousand eight hundred meters, you drift past the depth where the Titanic rests. And you're barely a third of the way down.",
+   "params": {
+    "depth": [
+     [
+      0,
+      1200
+     ],
+     [
+      "@Titanic",
+      3800,
+      "in_out"
+     ]
+    ],
+    "scale": 0.25,
+    "markers": [
+     {
+      "z": 3800,
+      "label": "TITANIC",
+      "color": "accent"
+     }
+    ],
+    "readout": {
+     "kicker": "DEPTH"
+    },
+    "floor": 10935
+   },
+   "overlays": [
+    {
+     "at": "@third",
+     "dur": 2.2,
+     "text": "1/3 OF THE WAY",
+     "style": "label",
+     "y": 1020,
+     "size": 60,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@Titanic",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "fish",
+   "type": "ocean_depth",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "Near eight thousand three hundred meters, scientists filmed the deepest fish ever recorded, a small snailfish. They think fish can't live much deeper. Below that, you're on your own.",
+   "params": {
+    "depth": [
+     [
+      0,
+      6500
+     ],
+     [
+      "@snailfish",
+      8336,
+      "in_out"
+     ]
+    ],
+    "scale": 0.25,
+    "markers": [
+     {
+      "z": 8336,
+      "label": "DEEPEST FISH",
+      "color": "cool"
+     }
+    ],
+    "readout": {
+     "kicker": "DEPTH"
+    },
+    "floor": 10935
+   },
+   "sfx": [
+    {
+     "at": "@snailfish",
+     "name": "shimmer",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "pressure",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "flash",
+   "narration": "And the pressure out there is more than a thousand times what you feel at the surface.",
+   "params": {
+    "kicker": "PRESSURE AT THE BOTTOM",
+    "lines": [
+     "1,000×",
+     "SEA LEVEL"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   },
+   "sfx": [
+    {
+     "at": "@thousand",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "everest",
+   "type": "compare",
+   "music_intensity": 0.65,
+   "transition": "crossfade",
+   "narration": "Here's how deep that really is. Drop Mount Everest in here, and its peak would still sit about two kilometers underwater.",
+   "params": {
+    "title": "HEIGHT VS DEPTH",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Everest",
+      "value": 8849,
+      "display": "8,849 M",
+      "color": "cool"
+     },
+     {
+      "label": "Challenger Deep",
+      "value": 10935,
+      "display": "10,935 M",
+      "color": "warn"
+     }
+    ],
+    "source": "Nepal/China 2020; NOAA 2021"
+   }
+  },
+  {
+   "id": "bottom",
+   "type": "ocean_depth",
+   "music_intensity": 0.8,
+   "transition": "dip",
+   "narration": "Then, at last, at ten thousand nine hundred and thirty five meters, your lights finally hit the bottom. You made it.",
+   "params": {
+    "depth": [
+     [
+      0,
+      10500
+     ],
+     [
+      "@bottom",
+      10880,
+      "in_out"
+     ]
+    ],
+    "scale": 0.9,
+    "floor": 10935,
+    "snow": 0.8,
+    "readout": {
+     "kicker": "DEPTH",
+     "value": [
+      [
+       0,
+       10500
+      ],
+      [
+       "@bottom",
+       10935,
+       "in_out"
+      ]
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "at": "@bottom",
+     "name": "drone_drop",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "Eleven kilometers of pitch-black water, sitting right on top of you.",
+   "params": {
+    "lines": [
+     "11 KM",
+     "OF OCEAN",
+     "ABOVE YOU."
+    ],
+    "accent_line": 0,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ]
+}

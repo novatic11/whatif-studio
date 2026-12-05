@@ -1,0 +1,480 @@
+{
+ "title": "What If You Spent a Year on Mars?",
+ "palette": "ember",
+ "music_mood": "awe",
+ "seed": 131,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0031-year-on-mars-short-01",
+ "meta": {
+  "title": "What If You Spent a Year on Mars?",
+  "summary": "Low gravity, almost no air, longer days and a steady dose of radiation measured by NASA's Curiosity rover. And a year on Mars turns out to be much longer than you'd think.",
+  "tags": [
+   "what if",
+   "mars",
+   "living on mars",
+   "mars gravity",
+   "space radiation",
+   "curiosity rover",
+   "martian year",
+   "space",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "sources": [
+  {
+   "title": "NASA NSSDCA: Mars Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+  },
+  {
+   "title": "NASA JPL: Mars at a Glance (InSight press kit)",
+   "url": "https://www.jpl.nasa.gov/news/press_kits/insight/launch/facts/mars-at-a-glance"
+  },
+  {
+   "title": "Hassler et al. (2014), Mars' Surface Radiation Environment Measured with the Mars Science Laboratory's Curiosity Rover, Science",
+   "url": "https://doi.org/10.1126/science.1244797"
+  },
+  {
+   "title": "Christian Science Monitor (2013): Curiosity measures radiation at Martian surface",
+   "url": "https://www.csmonitor.com/Science/2013/1209/Curiosity-measures-radiation-at-Martian-surface"
+  },
+  {
+   "title": "NASA JPL (2013): Data from NASA rover's voyage to Mars aids planning",
+   "url": "https://www.jpl.nasa.gov/news/data-from-nasa-rovers-voyage-to-mars-aids-planning/"
+  },
+  {
+   "title": "NASA Science: Mars Facts",
+   "url": "https://science.nasa.gov/mars/facts/"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Mars surface gravity is 0.38 of Earth's (3.73 m/s^2); 70 kg x 0.38 = about 27 kg-equivalent weight",
+   "source": 0
+  },
+  {
+   "claim": "Mars surface pressure is less than 1/100th of Earth's",
+   "source": 1
+  },
+  {
+   "claim": "A Martian day (sol) lasts 24 hours 39 minutes 35 seconds",
+   "source": 1
+  },
+  {
+   "claim": "Curiosity's RAD measured about 0.64 mSv per day on the Martian surface",
+   "source": 2
+  },
+  {
+   "claim": "Surface dose figure of 0.64 mSv/day as reported in press coverage of Hassler et al.",
+   "source": 3
+  },
+  {
+   "claim": "During the cruise to Mars, RAD measured about 1.8 mSv per day",
+   "source": 4
+  },
+  {
+   "claim": "A Martian year lasts 687 Earth days, so after 365 days Mars is roughly halfway around its orbit",
+   "source": 5
+  },
+  {
+   "claim": "'Every step would feel like a bounce' is a qualitative description of 38% gravity",
+   "source": 0
+  },
+  {
+   "claim": "Over 365 days at 0.64 mSv/day the surface dose adds up to about 234 mSv ('more than two hundred')",
+   "source": 2
+  },
+  {
+   "claim": "Mars air pressure is far too low for an unprotected human ('wouldn't last long', qualitative)",
+   "source": 1
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.65,
+   "narration": "You've just landed on Mars, and you're staying for a full year. Step outside, and the first thing you notice is how light you feel.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.7
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -150,
+       1.15
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "x": 0,
+      "y": -150,
+      "r": 360,
+      "spin": 0.03,
+      "light_dir": [
+       -0.6,
+       -0.4,
+       0.6
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@Mars",
+     "dur": 2.4,
+     "text": "MARS",
+     "style": "label",
+     "y": 220,
+     "size": 72,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@landed",
+     "name": "whoosh",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Subscribe if you'd sign up for the trip.",
+   "params": {
+    "lines": [
+     "WOULD YOU",
+     "GO?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "gravity",
+   "type": "compare",
+   "music_intensity": 0.55,
+   "transition": "crossfade",
+   "narration": "Mars has only thirty eight percent of Earth's gravity. A seventy kilogram person would weigh what about twenty seven kilograms weighs at home.",
+   "params": {
+    "title": "WHAT YOU'D WEIGH",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Earth",
+      "value": 70,
+      "display": "70 KG",
+      "color": "cool"
+     },
+     {
+      "label": "Mars",
+      "value": 26.6,
+      "display": "~27 KG",
+      "color": "warn"
+     }
+    ],
+    "source": "NASA Mars Fact Sheet (0.38 g)"
+   },
+   "sfx": [
+    {
+     "at": "@twenty",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "jump",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "Every step would feel like a bounce.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 540,
+      "y": [
+       [
+        0,
+        640
+       ],
+       [
+        0.6,
+        640
+       ],
+       [
+        1.3,
+        520,
+        "out"
+       ],
+       [
+        2.0,
+        640,
+        "in"
+       ]
+      ],
+      "size": 560,
+      "color": "accent",
+      "at": 0.1,
+      "glow": 0.25
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@bounce",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "But keep your helmet on. The air pressure on Mars is less than one percent of Earth's. Without a suit, you wouldn't last long.",
+   "params": {
+    "kicker": "AIR PRESSURE ON MARS",
+    "lines": [
+     "< 1%",
+     "OF EARTH'S"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@one",
+     "name": "drone_drop",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "sol",
+   "type": "figures",
+   "music_intensity": 0.55,
+   "transition": "cut",
+   "narration": "Your days get a little longer, too. A Martian day lasts about twenty four hours and thirty nine minutes.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "sun",
+      "x": 540,
+      "y": [
+       [
+        0,
+        780
+       ],
+       [
+        6,
+        560,
+        "in_out"
+       ]
+      ],
+      "size": 300,
+      "color": "warn",
+      "at": 0.1,
+      "glow": 0.35
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@twenty",
+     "dur": 3.0,
+     "text": "24 H 39 M",
+     "style": "label",
+     "y": 240,
+     "size": 80,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "radiation",
+   "type": "compare",
+   "music_intensity": 0.7,
+   "transition": "flash",
+   "narration": "The real danger is radiation. NASA's Curiosity rover measured about zero point six four millisieverts a day on the surface, and nearly three times that on the trip there.",
+   "params": {
+    "title": "RADIATION DOSE PER DAY",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Mars surface",
+      "value": 0.64,
+      "display": "0.64 mSv",
+      "color": "warn"
+     },
+     {
+      "label": "Trip to Mars",
+      "value": 1.8,
+      "display": "~1.8 mSv",
+      "color": "accent"
+     }
+    ],
+    "source": "Curiosity RAD (Hassler et al. 2014; NASA JPL 2013)"
+   },
+   "sfx": [
+    {
+     "at": "@radiation",
+     "name": "impact",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "yeardose",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "Spend a year on the surface, and that adds up to more than two hundred millisieverts.",
+   "params": {
+    "kicker": "ONE YEAR ON THE SURFACE",
+    "lines": [
+     "200+ mSv"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@hundred",
+     "name": "impact",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "catch",
+   "type": "statement",
+   "music_intensity": 0.75,
+   "transition": "cut",
+   "narration": "And here's the catch. You've survived one Earth year. But a Martian year lasts six hundred and eighty seven Earth days.",
+   "params": {
+    "kicker": "ONE MARTIAN YEAR",
+    "lines": [
+     "687",
+     "EARTH DAYS"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   },
+   "sfx": [
+    {
+     "at": "@catch",
+     "name": "riser",
+     "gain": -8
+    },
+    {
+     "at": "@six",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "orbit",
+   "type": "cosmos",
+   "music_intensity": 0.8,
+   "transition": "dip",
+   "narration": "Mars is still only about halfway around the Sun.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.85
+      ]
+     ],
+     [
+      4,
+      [
+       0,
+       -150,
+       0.9
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": 0,
+      "y": -150,
+      "r": 70
+     },
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "r": 36,
+      "orbit": {
+       "cx": 0,
+       "cy": -150,
+       "r": 400,
+       "period": 6,
+       "phase": 0
+      },
+      "ghost_orbit": true,
+      "trail": true,
+      "light_dir": [
+       -0.6,
+       -0.4,
+       0.6
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@halfway",
+     "dur": 2.2,
+     "text": "~HALFWAY",
+     "style": "label",
+     "y": 220,
+     "size": 72,
+     "color": "warn"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "Three hundred sixty five days down. Three hundred twenty two to go.",
+   "params": {
+    "lines": [
+     "365 DOWN.",
+     "322 TO GO."
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ]
+}

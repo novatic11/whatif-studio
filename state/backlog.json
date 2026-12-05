@@ -146,35 +146,6 @@
   "added": "2026-11-29"
  },
  {
-  "idea": "What if you spent a year on Mars?",
-  "premise": "You live on Mars for a full Earth year.",
-  "angle": "38% gravity, radiation dose vs Earth (Curiosity RAD), bone loss, 24h37m sol",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 4,
-   "evidence": 5,
-   "visual_fit": 4,
-   "freshness": 4,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-30"
- },
- {
-  "idea": "What if you could see ultraviolet like a bee?",
-  "premise": "Human eyes gain UV vision",
-  "angle": "Hidden flower nectar guides, aphakia patients who see near-UV after cataract lens removal",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 5,
-   "freshness": 4,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-04",
-  "theme": "human body"
- },
- {
   "idea": "What if Earth's oxygen doubled?",
   "premise": "Atmospheric O2 rises from 21% to ~40%",
   "angle": "Carboniferous high-oxygen era, bigger insects, wildfires burning far more easily",
@@ -188,20 +159,6 @@
   },
   "added": "2026-12-04",
   "theme": "Earth"
- },
- {
-  "idea": "What if you dove to the bottom of the Mariana Trench?",
-  "premise": "A human descends to Challenger Deep",
-  "angle": "Pressure, darkness and life at 11 km",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 4,
-   "evidence": 5,
-   "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-04"
  },
  {
   "idea": "What if you could hold your breath like a sperm whale?",
@@ -230,5 +187,47 @@
    "advertiser_friendly": 5
   },
   "added": "2026-12-04"
+ },
+ {
+  "idea": "What if you stood on Titan?",
+  "premise": "Saturn's moon Titan has a thick nitrogen atmosphere and low gravity.",
+  "angle": "Air ~1.5x Earth's pressure and 14% gravity: you could fly with strapped-on wings; methane lakes and rain (NASA/ESA Huygens, Dragonfly).",
+  "scores": {
+   "curiosity": 5,
+   "payoff": 5,
+   "evidence": 5,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-05"
+ },
+ {
+  "idea": "What if you could hear infrasound like an elephant?",
+  "premise": "Elephants communicate with rumbles below human hearing.",
+  "angle": "Rumbles carrying kilometers, feeling sound through feet, storms and volcanoes you'd 'hear' coming.",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-05"
+ },
+ {
+  "idea": "What if you lived on the ISS for a year?",
+  "premise": "A year in orbit, based on NASA's Twins Study and long-duration missions.",
+  "angle": "16 sunrises a day, growing taller, bone loss, eyesight changes, coming home.",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 5,
+   "visual_fit": 4,
+   "freshness": 4,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-05"
  }
 ]

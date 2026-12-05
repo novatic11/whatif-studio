@@ -166,5 +166,23 @@
   "title": "What If Earth's Gravity Suddenly Doubled?",
   "premise": "Double g on Earth's surface",
   "date": "2026-12-04"
+ },
+ {
+  "slug": "0030-mariana-trench-dive-short-01",
+  "title": "What If You Dove to the Bottom of the Mariana Trench?",
+  "premise": "Sink almost eleven kilometers to Challenger Deep: past the last sunlight, past the Titanic, past the deepest fish ever filmed. Here's what NOAA and deep-sea researchers have measured on the way down.",
+  "date": "2026-12-05"
+ },
+ {
+  "slug": "0031-year-on-mars-short-01",
+  "title": "What If You Spent a Year on Mars?",
+  "premise": "Low gravity, almost no air, longer days and a steady dose of radiation measured by NASA's Curiosity rover. And a year on Mars turns out to be much longer than you'd think.",
+  "date": "2026-12-05"
+ },
+ {
+  "slug": "0032-see-like-a-bee-short-01",
+  "title": "What If You Could See Ultraviolet Like a Bee?",
+  "premise": "Bees see ultraviolet but not red, and many flowers hide UV patterns that guide them to nectar. Here's what pollination research says you'd notice with a bee's eyes.",
+  "date": "2026-12-05"
  }
 ]

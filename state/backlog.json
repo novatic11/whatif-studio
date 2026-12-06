@@ -131,21 +131,6 @@
   "added": "2026-11-29"
  },
  {
-  "idea": "What if the Moon had a thick atmosphere?",
-  "premise": "Give the Moon an Earth-like sky.",
-  "angle": "How long it could hold one, and evidence the Moon briefly had a volcanic atmosphere billions of years ago.",
-  "theme": "space",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-29"
- },
- {
   "idea": "What if Earth's oxygen doubled?",
   "premise": "Atmospheric O2 rises from 21% to ~40%",
   "angle": "Carboniferous high-oxygen era, bigger insects, wildfires burning far more easily",
@@ -189,20 +174,6 @@
   "added": "2026-12-04"
  },
  {
-  "idea": "What if you stood on Titan?",
-  "premise": "Saturn's moon Titan has a thick nitrogen atmosphere and low gravity.",
-  "angle": "Air ~1.5x Earth's pressure and 14% gravity: you could fly with strapped-on wings; methane lakes and rain (NASA/ESA Huygens, Dragonfly).",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 5,
-   "evidence": 5,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-05"
- },
- {
   "idea": "What if you could hear infrasound like an elephant?",
   "premise": "Elephants communicate with rumbles below human hearing.",
   "angle": "Rumbles carrying kilometers, feeling sound through feet, storms and volcanoes you'd 'hear' coming.",
@@ -217,17 +188,45 @@
   "added": "2026-12-05"
  },
  {
-  "idea": "What if you lived on the ISS for a year?",
-  "premise": "A year in orbit, based on NASA's Twins Study and long-duration missions.",
-  "angle": "16 sunrises a day, growing taller, bone loss, eyesight changes, coming home.",
+  "idea": "What if the Sahara turned green again?",
+  "premise": "North Africa was a land of lakes and grassland during the African Humid Period, ~11,000-5,000 years ago.",
+  "angle": "Hippos and lakes in the Sahara; orbital wobble as the switch; what dust loss would mean for the Amazon.",
+  "scores": {
+   "curiosity": 5,
+   "payoff": 5,
+   "evidence": 5,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-06"
+ },
+ {
+  "idea": "What if you could hibernate like a bear?",
+  "premise": "Bears go months without eating, drinking or losing much bone or muscle.",
+  "angle": "Heart rate drop, recycling urea, why space agencies study hibernation for long missions.",
   "scores": {
    "curiosity": 4,
    "payoff": 4,
-   "evidence": 5,
+   "evidence": 4,
    "visual_fit": 4,
-   "freshness": 4,
+   "freshness": 5,
    "advertiser_friendly": 5
   },
-  "added": "2026-12-05"
+  "added": "2026-12-06"
+ },
+ {
+  "idea": "What if you shrank to the size of an ant?",
+  "premise": "Scaling laws: falls become harmless, water surface tension becomes a trap, you'd lose heat fast.",
+  "angle": "Square-cube law, surface tension, why ants can carry many times their weight.",
+  "scores": {
+   "curiosity": 5,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 3,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-06"
  }
 ]

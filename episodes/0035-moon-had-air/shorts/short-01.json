@@ -1,0 +1,436 @@
+{
+ "title": "What If the Moon Had Air? It Once Did",
+ "palette": "violet",
+ "music_mood": "mystery",
+ "seed": 135,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0035-moon-had-air-short-01",
+ "meta": {
+  "title": "What If the Moon Had Air? It Once Did",
+  "summary": "Billions of years ago, volcanic eruptions may have given the Moon a real atmosphere, thicker than Mars has today. Here's what NASA-funded research says it was made of, and where it went.",
+  "tags": [
+   "what if",
+   "moon",
+   "lunar atmosphere",
+   "ancient moon",
+   "volcanoes",
+   "lunar water",
+   "space",
+   "planetary science",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "sources": [
+  {
+   "title": "NASA: An Atmosphere Around the Moon? NASA research suggests significant atmosphere in lunar past",
+   "url": "https://www.nasa.gov/solar-system/an-atmosphere-around-the-moon-nasa-research-suggests-significant-atmosphere-in-lunar-past-and-possible-source-of-lunar-water/"
+  },
+  {
+   "title": "ScienceDaily (2017): Ancient volcanic eruptions gave the Moon an atmosphere (Needham & Kring, EPSL)",
+   "url": "https://www.sciencedaily.com/releases/2017/10/171009091908.htm"
+  },
+  {
+   "title": "NASA Science: Earth's Moon Facts",
+   "url": "https://science.nasa.gov/moon/facts/"
+  },
+  {
+   "title": "NASA Science: Mars Facts",
+   "url": "https://science.nasa.gov/mars/facts/"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Today the Moon has only an extremely thin exosphere, not a breathable atmosphere",
+   "source": 2
+  },
+  {
+   "claim": "The Moon's surface gravity is about one sixth of Earth's",
+   "source": 2
+  },
+  {
+   "claim": "About 3.5 billion years ago, peak lunar volcanism released enough gas to form an atmosphere",
+   "source": 0
+  },
+  {
+   "claim": "At its thickest it reached about 1 kPa, around 1% of Earth's sea-level pressure",
+   "source": 1
+  },
+  {
+   "claim": "That is about 1.5 times the pressure of Mars' atmosphere today",
+   "source": 0
+  },
+  {
+   "claim": "Mars' surface pressure is under 1% of Earth's",
+   "source": 3
+  },
+  {
+   "claim": "The volcanic gases were mainly carbon monoxide, sulfur and water",
+   "source": 1
+  },
+  {
+   "claim": "The atmosphere persisted about 70 million years before being lost to space",
+   "source": 0
+  },
+  {
+   "claim": "Some of the water may have reached cold permanently shadowed polar regions as ice ('may')",
+   "source": 0
+  },
+  {
+   "claim": "Future astronauts possibly using that ice is phrased as speculation ('could')",
+   "source": 0
+  },
+  {
+   "claim": "The Moon's weak gravity cannot hold gas for long, so the atmosphere escaped to space",
+   "source": 0
+  },
+  {
+   "claim": "The Moon's dark patches (maria) are ancient volcanic lava plains",
+   "source": 2
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "narration": "Look up, and the Moon is wrapped in a hazy glowing sky of its own. Sounds impossible? Billions of years ago, it really happened.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       0.9
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -200,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "x": 0,
+      "y": -200,
+      "r": 330,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "atmo_color": [
+       0.95,
+       0.72,
+       0.5
+      ],
+      "atmo": [
+       [
+        0,
+        0.02
+       ],
+       [
+        "@hazy",
+        0.02
+       ],
+       [
+        "@sky+0.6",
+        1.0,
+        "in_out"
+       ]
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@hazy",
+     "name": "shimmer",
+     "gain": -6
+    },
+    {
+     "at": "@happened",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Comment your guess: how long did it last?",
+   "params": {
+    "lines": [
+     "HOW LONG",
+     "DID IT LAST?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "today",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "transition": "crossfade",
+   "narration": "Today the Moon has almost no air. Walk there, and you need a spacesuit just to stay alive. Its gravity is only one sixth of ours, too weak to hold on to gas for long.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       1.05
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -200,
+       0.95
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "x": 0,
+      "y": -200,
+      "r": 300,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "atmo": 0.0
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@one",
+     "dur": 2.4,
+     "text": "1/6 GRAVITY",
+     "style": "label",
+     "y": 1260,
+     "size": 72,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "volcanoes",
+   "type": "timeline",
+   "music_intensity": 0.65,
+   "transition": "cut",
+   "narration": "But about three and a half billion years ago, huge eruptions flooded it with lava, making the dark patches you still see today. They poured out so much gas that the Moon built a real atmosphere.",
+   "params": {
+    "title": "THE MOON'S LOST SKY",
+    "fit": true,
+    "spacing": 330,
+    "span": [
+     "3.5 BILLION YRS AGO",
+     "TODAY"
+    ],
+    "events": [
+     {
+      "at": 1.0,
+      "label": "Volcanoes erupt",
+      "when": "~3.5 bn yrs",
+      "color": "warn"
+     },
+     {
+      "at": "@built",
+      "label": "Atmosphere forms",
+      "when": "~1 kPa",
+      "color": "accent"
+     },
+     {
+      "at": "@atmosphere+0.4",
+      "label": "Airless today",
+      "when": "now",
+      "color": "cool"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@eruptions",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "pressure",
+   "type": "compare",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "At its thickest, it reached about one percent of Earth's air pressure. Thin for us, but one and a half times thicker than the air on Mars today.",
+   "params": {
+    "title": "SURFACE AIR PRESSURE",
+    "mode": "bars",
+    "log": true,
+    "items": [
+     {
+      "label": "EARTH",
+      "value": 100,
+      "display": "100 kPa",
+      "color": "cool"
+     },
+     {
+      "label": "ANCIENT MOON",
+      "value": 1.0,
+      "display": "~1 kPa",
+      "color": "accent"
+     },
+     {
+      "label": "MARS TODAY",
+      "value": 0.6,
+      "display": "~0.6 kPa",
+      "color": "warn"
+     }
+    ],
+    "source": "NASA / Needham & Kring 2017"
+   },
+   "sfx": [
+    {
+     "at": "@Mars",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "gases",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "You couldn't breathe it, though. It was mostly carbon monoxide, sulfur and water, blasted out from deep inside the Moon.",
+   "params": {
+    "kicker": "MADE OF",
+    "lines": [
+     "CARBON MONOXIDE",
+     "SULFUR",
+     "WATER"
+    ],
+    "accent_line": 2,
+    "backdrop": "pulse",
+    "size": 72
+   }
+  },
+  {
+   "id": "fade",
+   "type": "cosmos",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "And it didn't last. In roughly seventy million years, it leaked away into space.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       0.95
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -200,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "x": 0,
+      "y": -200,
+      "r": 320,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "atmo_color": [
+       0.95,
+       0.72,
+       0.5
+      ],
+      "atmo": [
+       [
+        0,
+        1.0
+       ],
+       [
+        "@leaked",
+        1.0
+       ],
+       [
+        "@space+0.4",
+        0.02,
+        "in_out"
+       ]
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@seventy",
+     "dur": 2.6,
+     "text": "~70 MILLION YEARS",
+     "style": "label",
+     "y": 1300,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@leaked",
+     "name": "drone_drop",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "But some of that water may still be frozen in dark craters at the poles. Future astronauts could drink the last breath of the Moon's ancient sky.",
+   "params": {
+    "lines": [
+     "THE MOON'S",
+     "LAST BREATH"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ]
+}

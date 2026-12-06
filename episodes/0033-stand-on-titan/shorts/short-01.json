@@ -1,0 +1,604 @@
+{
+ "title": "What If You Stood on Titan, Saturn's Biggest Moon?",
+ "palette": "ember",
+ "music_mood": "awe",
+ "seed": 133,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0033-stand-on-titan-short-01",
+ "meta": {
+  "title": "What If You Stood on Titan, Saturn's Biggest Moon?",
+  "summary": "Titan has thick nitrogen air, weak gravity and lakes of liquid methane. Here's what NASA and planetary scientists say you'd experience standing there, including why you could probably fly.",
+  "tags": [
+   "what if",
+   "titan",
+   "saturn",
+   "moons",
+   "methane lakes",
+   "dragonfly mission",
+   "space",
+   "planetary science",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "sources": [
+  {
+   "title": "NASA Science: Titan Facts",
+   "url": "https://science.nasa.gov/saturn/moons/titan/facts/"
+  },
+  {
+   "title": "The Planetary Society: What would it be like to stand on the surface of Titan?",
+   "url": "https://www.planetary.org/articles/what-would-it-be-like-to-stand-on-the-surface-of-titan"
+  },
+  {
+   "title": "NASA Science: Dragonfly mission",
+   "url": "https://science.nasa.gov/mission/dragonfly/"
+  },
+  {
+   "title": "NASA Science: Mercury Facts",
+   "url": "https://science.nasa.gov/mercury/facts/"
+  },
+  {
+   "title": "NASA Science: Saturn Facts",
+   "url": "https://science.nasa.gov/saturn/facts/"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Titan is Saturn's largest moon; surface temperature about -179 C (-290 F)",
+   "source": 0
+  },
+  {
+   "claim": "Titan's haze gives it an orange appearance",
+   "source": 0
+  },
+  {
+   "claim": "Titan (about 5,150 km across) is bigger than Mercury (about 4,880 km)",
+   "source": 0
+  },
+  {
+   "claim": "Mercury's diameter is about 4,880 km",
+   "source": 3
+  },
+  {
+   "claim": "Titan is the only moon with a dense atmosphere, mostly nitrogen like Earth's",
+   "source": 0
+  },
+  {
+   "claim": "Surface pressure is like being about 15 m underwater on Earth",
+   "source": 0
+  },
+  {
+   "claim": "Titan's surface gravity is about 14% of Earth's",
+   "source": 1
+  },
+  {
+   "claim": "With strapped-on wings a human could possibly fly (phrased 'probably' as speculation)",
+   "source": 1
+  },
+  {
+   "claim": "Titan has lakes and seas of liquid methane and ethane, fed by methane rain",
+   "source": 0
+  },
+  {
+   "claim": "NASA's Dragonfly rotorcraft is planned to launch in 2028 to explore Titan",
+   "source": 2
+  },
+  {
+   "claim": "Saturn orbits about 9.5 times farther from the Sun than Earth ('about ten times')",
+   "source": 4
+  },
+  {
+   "claim": "Titan is tidally locked and orbits Saturn every ~16 Earth days, so one Titan day is ~16 Earth days (night over a week)",
+   "source": 0
+  },
+  {
+   "claim": "Thanks to Earth-like pressure you probably wouldn't need a pressure suit, only insulation and oxygen (phrased 'probably')",
+   "source": 1
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "narration": "You step out onto Titan, Saturn's biggest moon. The sky is a hazy orange, and the ground is frozen at minus one hundred seventy-nine degrees Celsius.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.85
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -150,
+       1.0
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "gas",
+      "x": -260,
+      "y": -520,
+      "r": 150,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.35,
+       0.6
+      ],
+      "rings": {
+       "inner": 1.4,
+       "outer": 2.3,
+       "squash": 0.28,
+       "angle": -12
+      }
+     },
+     {
+      "kind": "planet",
+      "planet": "venus",
+      "x": 120,
+      "y": 60,
+      "r": 320,
+      "spin": 0.02,
+      "atmo": 0.9,
+      "atmo_color": [
+       1.0,
+       0.55,
+       0.2
+      ],
+      "light_dir": [
+       -0.7,
+       -0.35,
+       0.6
+      ],
+      "label": "TITAN",
+      "label_alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        1.5,
+        1
+       ]
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@minus",
+     "dur": 2.6,
+     "text": "−179 °C",
+     "style": "label",
+     "y": 1320,
+     "size": 72,
+     "color": "cool"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@orange",
+     "name": "shimmer",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Hit like if you'd take this trip.",
+   "params": {
+    "lines": [
+     "WOULD YOU",
+     "GO?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "size",
+   "type": "compare",
+   "music_intensity": 0.55,
+   "transition": "crossfade",
+   "narration": "Titan is bigger than the planet Mercury. And it's the only moon with thick air, mostly nitrogen, just like ours.",
+   "params": {
+    "title": "DIAMETER",
+    "mode": "circles",
+    "items": [
+     {
+      "label": "TITAN",
+      "value": 5150,
+      "display": "5,150 KM",
+      "color": "accent"
+     },
+     {
+      "label": "MERCURY",
+      "value": 4880,
+      "display": "4,880 KM",
+      "color": "muted"
+     }
+    ],
+    "source": "NASA"
+   },
+   "sfx": [
+    {
+     "at": "@Mercury",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "pressure",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "That air presses on you like being fifteen meters underwater. So you probably wouldn't need a pressure suit, just heavy insulation and an oxygen mask.",
+   "params": {
+    "kicker": "AIR PRESSURE",
+    "lines": [
+     "LIKE 15 M",
+     "UNDERWATER"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   }
+  },
+  {
+   "id": "gravity",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "But gravity is only about fourteen percent of Earth's. Every step would turn into a long, slow bounce.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 540,
+      "y": [
+       [
+        0,
+        720
+       ],
+       [
+        "@step",
+        720
+       ],
+       [
+        "@bounce",
+        520,
+        "out"
+       ],
+       [
+        "@bounce+1.6",
+        720,
+        "in"
+       ]
+      ],
+      "size": 520,
+      "color": "text",
+      "at": 0.1
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@fourteen",
+     "dur": 2.6,
+     "text": "14% GRAVITY",
+     "style": "label",
+     "y": 240,
+     "size": 72,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@bounce",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "fly",
+   "type": "figures",
+   "music_intensity": 0.75,
+   "transition": "cut",
+   "narration": "Thick air plus weak gravity is a strange combo. Strap big wings to your suit, flap hard, and you could probably fly.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "person",
+      "x": [
+       [
+        0,
+        540
+       ],
+       [
+        "@flap",
+        540
+       ],
+       [
+        "@fly+0.8",
+        620,
+        "in_out"
+       ]
+      ],
+      "y": [
+       [
+        0,
+        780
+       ],
+       [
+        "@flap",
+        780
+       ],
+       [
+        "@fly+0.8",
+        480,
+        "in_out"
+       ]
+      ],
+      "size": 480,
+      "color": "text",
+      "at": 0.1,
+      "rot": [
+       [
+        0,
+        0
+       ],
+       [
+        "@flap",
+        0
+       ],
+       [
+        "@fly+0.8",
+        0.35,
+        "in_out"
+       ]
+      ],
+      "glow": 0.3
+     },
+     {
+      "shape": "bird",
+      "x": 220,
+      "y": [
+       [
+        0,
+        360
+       ],
+       [
+        8,
+        300
+       ]
+      ],
+      "size": 140,
+      "color": "accent",
+      "at": "@fly",
+      "flip": true
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@fly",
+     "dur": 2.0,
+     "text": "HUMAN FLIGHT",
+     "style": "label",
+     "y": 240,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@fly",
+     "name": "riser",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "lakes",
+   "type": "statement",
+   "music_intensity": 0.65,
+   "transition": "crossfade",
+   "narration": "Fly over the lakes, and they aren't water. They're liquid methane and ethane, topped up by methane rain.",
+   "params": {
+    "kicker": "TITAN'S LAKES",
+    "lines": [
+     "LIQUID",
+     "METHANE"
+    ],
+    "accent_line": 1,
+    "backdrop": "stars"
+   },
+   "sfx": [
+    {
+     "at": "@methane",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "day",
+   "type": "cosmos",
+   "music_intensity": 0.65,
+   "transition": "cut",
+   "narration": "And one day here lasts about sixteen Earth days, so each night would drag on for over a week.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       0.9
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -200,
+       1.0
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "gas",
+      "x": 0,
+      "y": -200,
+      "r": 170,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.35,
+       0.6
+      ],
+      "rings": {
+       "inner": 1.4,
+       "outer": 2.3,
+       "squash": 0.28,
+       "angle": -12
+      }
+     },
+     {
+      "kind": "planet",
+      "planet": "venus",
+      "r": 42,
+      "atmo": 0.9,
+      "atmo_color": [
+       1.0,
+       0.55,
+       0.2
+      ],
+      "light_dir": [
+       -0.7,
+       -0.35,
+       0.6
+      ],
+      "orbit": {
+       "cx": 0,
+       "cy": -200,
+       "r": 470,
+       "period": 5,
+       "phase": 0.5
+      },
+      "ghost_orbit": true,
+      "label": "TITAN"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@sixteen",
+     "dur": 2.6,
+     "text": "1 DAY ≈ 16 EARTH DAYS",
+     "style": "label",
+     "y": 1300,
+     "size": 60,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "dragonfly",
+   "type": "cosmos",
+   "music_intensity": 0.7,
+   "transition": "dip",
+   "narration": "NASA is planning to send a flying drone called Dragonfly there, with launch set for twenty twenty-eight.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.8
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -150,
+       1.15
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "venus",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": 0.03,
+      "atmo": 0.9,
+      "atmo_color": [
+       1.0,
+       0.55,
+       0.2
+      ],
+      "light_dir": [
+       -0.7,
+       -0.35,
+       0.6
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@Dragonfly",
+     "dur": 2.6,
+     "text": "DRAGONFLY · 2028",
+     "style": "label",
+     "y": 1320,
+     "size": 64,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "So the first person to fly like a bird might do it ten times farther from the Sun than home.",
+   "params": {
+    "lines": [
+     "FLY LIKE",
+     "A BIRD",
+     "ON TITAN"
+    ],
+    "accent_line": 2,
+    "backdrop": "none",
+    "size": 96
+   }
+  }
+ ]
+}

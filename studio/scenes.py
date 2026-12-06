@@ -92,8 +92,9 @@ def _draw_planet(ctx, b, sx, sy, rpx, t, light_pos, light):
                                   light_dir=ld, light=light, seed=b.get("seed", 3), cloud_rot=t * 0.012,
                                   frozen=kf(b.get("frozen", 0.0), t),
                                   tilt=kf(b.get("tilt", 0.35), t),
-                                  atmosphere=(1.0, 0.85, 0.55) if b.get("planet") == "venus" else (0.35, 0.65, 1.0),
-                                  atmo_strength=b.get("atmo", 0.9 if b.get("planet", "earth") == "earth" else 0.35))
+                                  atmosphere=tuple(b["atmo_color"]) if b.get("atmo_color") else
+                                  ((1.0, 0.85, 0.55) if b.get("planet") == "venus" else (0.35, 0.65, 1.0)),
+                                  atmo_strength=kf(b.get("atmo", 0.9 if b.get("planet", "earth") == "earth" else 0.35), t))
     draw.paint_array(ctx, rgb, a, sx, sy, rpx / rq)
 
 
@@ -183,7 +184,8 @@ def cosmos(ctx, t, dur, p, env):
     """Free camera over a 2D world of stars, planets and black holes.
     bodies: [{kind: star|planet|black_hole, x, y, r, ...}]
     stars may set class: sun (default) | red_dwarf | neutron. planet kinds: earth|rocky|moon|gas|venus.
-    planets may set tilt (radians, keyframable; default 0.35). planets may add rings: {inner, outer, squash, angle, alpha, grow, color, shadow} (see _draw_rings)."""
+    planets may set tilt (radians, keyframable; default 0.35), atmo (haze strength, keyframable) and
+    atmo_color [r,g,b] (haze tint, e.g. orange for Titan). planets may add rings: {inner, outer, squash, angle, alpha, grow, color, shadow} (see _draw_rings)."""
     cam = _camera(p, t)
     draw.background(ctx, env.pal)
     env.stars.draw(ctx, (cam.x, cam.y, cam.zoom), t, kf(p.get("star_alpha", 1.0), t))

@@ -1,0 +1,432 @@
+{
+ "title": "What If You Lived on the Space Station for a Year?",
+ "palette": "deep_space",
+ "music_mood": "warm",
+ "seed": 134,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0034-year-on-iss-short-01",
+ "meta": {
+  "title": "What If You Lived on the Space Station for a Year?",
+  "summary": "Sixteen sunrises a day, a taller spine and weaker bones. Here's what NASA research says a year on the International Space Station does to you.",
+  "tags": [
+   "what if",
+   "space station",
+   "iss",
+   "astronaut",
+   "year in space",
+   "nasa twins study",
+   "microgravity",
+   "bone loss",
+   "human body",
+   "science shorts"
+  ],
+  "playlist": "What If: Humans"
+ },
+ "sources": [
+  {
+   "title": "NASA Earth Observatory: An Orbital Tour (Ed Lu)",
+   "url": "https://earthobservatory.nasa.gov/Features/EdLu/ed_lu2.php"
+  },
+  {
+   "title": "NASA: International Space Station Facts and Figures",
+   "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+  },
+  {
+   "title": "NASA: Risk of Spaceflight-Induced Bone Changes",
+   "url": "https://www.nasa.gov/reference/risk-of-spaceflight-induced-bone-changes/"
+  },
+  {
+   "title": "NASA: NASA's Twins Study Results Published",
+   "url": "https://www.nasa.gov/humans-in-space/nasas-twins-study-results-published-in-science-journal/"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The station orbits Earth about 16 times a day, so crews see about 16 sunrises and sunsets daily",
+   "source": 0
+  },
+  {
+   "claim": "The ISS orbits Earth about every 90 minutes at about 17,500 mph (~28,000 km/h)",
+   "source": 1
+  },
+  {
+   "claim": "In space the spine straightens and lengthens; crew height can increase up to about 3%",
+   "source": 2
+  },
+  {
+   "claim": "Bones lose on average 1-1.5% of their density per month in space",
+   "source": 2
+  },
+  {
+   "claim": "Exercise is used to reduce bone loss in space",
+   "source": 2
+  },
+  {
+   "claim": "NASA's Twins Study compared Scott Kelly during his year-long mission with his identical twin on Earth",
+   "source": 3
+  },
+  {
+   "claim": "Most changes measured in the Twins Study returned to near preflight levels after his return",
+   "source": 3
+  },
+  {
+   "claim": "16 sunrises x 365 days is about 5,800 ('nearly six thousand'), arithmetic from claim 0",
+   "source": 0
+  },
+  {
+   "claim": "The ISS orbits about 250 miles (~400 km) above Earth",
+   "source": 1
+  },
+  {
+   "claim": "At ~28,000 km/h, crossing the ~4,500 km-wide contiguous US takes ~10 minutes (arithmetic)",
+   "source": 1
+  },
+  {
+   "claim": "3% of a ~170 cm adult is ~5 cm (arithmetic)",
+   "source": 2
+  },
+  {
+   "claim": "Crews use treadmill and resistive (weight-lifting) exercise to counter bone loss",
+   "source": 2
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "narration": "You blast off to live on the International Space Station for a whole year, four hundred kilometers up. First surprise? The Sun rises sixteen times a day.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.9
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -150,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": -280,
+      "y": [
+       [
+        0,
+        200
+       ],
+       [
+        "@Sun",
+        200
+       ],
+       [
+        "@sixteen+0.6",
+        -560,
+        "out"
+       ]
+      ],
+      "r": 70,
+      "light": 1.1
+     },
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": 300,
+      "r": 460,
+      "spin": 0.06,
+      "rot0": 0.8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@sixteen",
+     "dur": 2.6,
+     "text": "16 SUNRISES A DAY",
+     "style": "label",
+     "y": 260,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@rises",
+     "name": "shimmer",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Subscribe and come along for the ride.",
+   "params": {
+    "lines": [
+     "365 DAYS",
+     "IN ORBIT"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "orbit",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "That's because you're circling Earth about every ninety minutes, at roughly twenty-eight thousand kilometers an hour. Fast enough to cross the United States in about ten minutes.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       0.95
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -200,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -200,
+      "r": 260,
+      "spin": 0.05
+     },
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "r": 14,
+      "seed": 4,
+      "orbit": {
+       "cx": 0,
+       "cy": -200,
+       "r": 330,
+       "period": 3.5,
+       "phase": 0
+      },
+      "trail": true,
+      "ghost_orbit": true
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@ninety",
+     "dur": 2.0,
+     "text": "~90 MIN / ORBIT",
+     "style": "label",
+     "y": 1260,
+     "size": 60,
+     "color": "cool"
+    },
+    {
+     "at": "@roughly+0.3",
+     "dur": 2.6,
+     "text": "28,000 KM/H",
+     "style": "label",
+     "y": 1260,
+     "size": 72,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@circling",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "taller",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "Without gravity squeezing your spine, it stretches out. Astronauts can grow up to about three percent taller. On a typical adult, that's around five centimeters.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 540,
+      "y": 680,
+      "size": [
+       [
+        0,
+        560
+       ],
+       [
+        "@stretches",
+        560
+       ],
+       [
+        "@taller",
+        620,
+        "in_out"
+       ]
+      ],
+      "color": "text",
+      "at": 0.1,
+      "tint_at": "@stretches",
+      "to_color": "accent",
+      "glow": 0.25
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@three",
+     "dur": 2.4,
+     "text": "UP TO +3%",
+     "style": "label",
+     "y": 240,
+     "size": 72,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "bones",
+   "type": "statement",
+   "music_intensity": 0.65,
+   "transition": "crossfade",
+   "narration": "But your bones quietly weaken. On average, they lose one to one and a half percent of their density every month.",
+   "params": {
+    "kicker": "BONE DENSITY",
+    "lines": [
+     "−1 TO 1.5%",
+     "EVERY MONTH"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@weaken",
+     "name": "drone_drop",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "gym",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "So every single day, you'd run on a treadmill and lift weights, just to slow the loss.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 540,
+      "y": [
+       [
+        0,
+        680
+       ],
+       [
+        1,
+        660
+       ],
+       [
+        2,
+        680
+       ],
+       [
+        3,
+        660
+       ],
+       [
+        4,
+        680
+       ]
+      ],
+      "size": 560,
+      "color": "accent",
+      "at": 0.1,
+      "bob": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@treadmill",
+     "dur": 2.0,
+     "text": "DAILY WORKOUTS",
+     "style": "label",
+     "y": 240,
+     "size": 64,
+     "color": "cool"
+    }
+   ]
+  },
+  {
+   "id": "twins",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "NASA tested this on astronaut Scott Kelly during his year in orbit, comparing him with his identical twin on the ground. Most changes faded after he came home.",
+   "params": {
+    "kicker": "NASA TWINS STUDY",
+    "lines": [
+     "ONE IN ORBIT",
+     "ONE ON EARTH"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   },
+   "sfx": [
+    {
+     "at": "@twin",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "When you land, gravity squeezes your spine back down. But you'd keep the memory of nearly six thousand sunrises.",
+   "params": {
+    "lines": [
+     "~5,800",
+     "SUNRISES",
+     "IN ONE YEAR"
+    ],
+    "accent_line": 0,
+    "backdrop": "none",
+    "size": 96
+   }
+  }
+ ]
+}

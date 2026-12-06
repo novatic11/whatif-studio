@@ -447,5 +447,47 @@
   "uploaded_at": "2026-12-05T08:05:39+00:00",
   "plan_hash": "89b21587b80e6849",
   "warnings": []
+ },
+ "episodes/0033-stand-on-titan/shorts/short-01.json": {
+  "video_id": "awZjnlaFxa4",
+  "title": "What If You Stood on Titan, Saturn's Biggest Moon?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-11T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 65.5,
+  "uploaded_at": "2026-12-06T08:02:16+00:00",
+  "plan_hash": "e9a6be1d4f254f18",
+  "warnings": []
+ },
+ "episodes/0034-year-on-iss/shorts/short-01.json": {
+  "video_id": "XVF6sCAaZ6I",
+  "title": "What If You Lived on the Space Station for a Year?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-12T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Humans",
+  "duration": 61.7,
+  "uploaded_at": "2026-12-06T08:04:24+00:00",
+  "plan_hash": "5b3906ec557830b5",
+  "warnings": []
+ },
+ "episodes/0035-moon-had-air/shorts/short-01.json": {
+  "video_id": "OW3nolywio0",
+  "title": "What If the Moon Had Air? It Once Did",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-12T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 62.0,
+  "uploaded_at": "2026-12-06T08:06:14+00:00",
+  "plan_hash": "80b15693381282fc",
+  "warnings": []
  }
 }

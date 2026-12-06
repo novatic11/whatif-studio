@@ -371,5 +371,32 @@
  {
   "at": "2026-12-05T21:58:17+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-12-06T08:02:17+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0033-stand-on-titan/shorts/short-01.json",
+  "video_id": "awZjnlaFxa4",
+  "publish_at": "2026-12-11T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-06T08:04:24+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0034-year-on-iss/shorts/short-01.json",
+  "video_id": "XVF6sCAaZ6I",
+  "publish_at": "2026-12-12T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-06T08:06:14+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0035-moon-had-air/shorts/short-01.json",
+  "video_id": "OW3nolywio0",
+  "publish_at": "2026-12-12T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
  }
 ]

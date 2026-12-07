@@ -1,0 +1,405 @@
+{
+ "title": "What If the Sahara Turned Green Again? It Has Before",
+ "palette": "verdant",
+ "music_mood": "warm",
+ "seed": 136,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0036-green-sahara-short-01",
+ "meta": {
+  "title": "What If the Sahara Turned Green Again? It Has Before",
+  "summary": "Between about 11,000 and 5,000 years ago, the Sahara was grassland with lakes, hippos and elephants. Here's the orbital wobble that flips the switch, and why a green Sahara could be bad news for the Amazon.",
+  "tags": [
+   "what if",
+   "sahara",
+   "green sahara",
+   "african humid period",
+   "climate",
+   "earth science",
+   "precession",
+   "amazon rainforest",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "UC Irvine Earth System Science: Could the Sahara ever be green again?",
+   "url": "https://ess.uci.edu/news/858"
+  },
+  {
+   "title": "University of Bristol (2023): New research reveals why and when the Sahara Desert was green",
+   "url": "https://www.bristol.ac.uk/cabot/news/2023/green-sahara.html"
+  },
+  {
+   "title": "Live Science: Could the Sahara ever be green again?",
+   "url": "https://www.livescience.com/amp/will-sahara-desert-turn-green.html"
+  },
+  {
+   "title": "Max Planck Society: Recurring cases of Saharan and Sahelian greening over the past 800,000 years",
+   "url": "https://www.mpg.de/24879459/recurring-cases-of-saharan-and-sahelian-greening-over-the-past-800-000-years"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "About 11,000 to 5,000 years ago, roughly 9 million square kilometers of North Africa turned green",
+   "source": 0
+  },
+  {
+   "claim": "Hippos, antelopes and elephants lived in the green Sahara",
+   "source": 0
+  },
+  {
+   "claim": "North African humid periods recurred about every 21,000 years, set by Earth's orbital precession",
+   "source": 1
+  },
+  {
+   "claim": "The African monsoon responds to these orbital changes, bringing rain further north",
+   "source": 0
+  },
+  {
+   "claim": "Humid periods did not occur during ice ages because large ice sheets suppressed the monsoon",
+   "source": 1
+  },
+  {
+   "claim": "The Sahara greened repeatedly over hundreds of thousands of years",
+   "source": 3
+  },
+  {
+   "claim": "Today the Sahara emits about five times more dust than during the African Humid Period",
+   "source": 0
+  },
+  {
+   "claim": "Saharan dust blown over the Atlantic fertilizes the Amazon rainforest",
+   "source": 2
+  },
+  {
+   "claim": "A green Sahara meaning less dust for the Amazon is phrased as speculation ('could')",
+   "source": 2
+  },
+  {
+   "claim": "The next northern summer insolation maximum, when the Sahara could green again, is about 10,000 years away",
+   "source": 2
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "narration": "Picture hippos wallowing in a lake in the middle of the Sahara, with elephants grazing on the grass nearby. It sounds impossible. It really happened.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "sun",
+      "x": 800,
+      "y": 330,
+      "size": 220,
+      "color": "warn",
+      "at": 0.1,
+      "glow": 0.4
+     },
+     {
+      "shape": "hippo",
+      "x": [
+       [
+        0,
+        460
+       ],
+       [
+        8,
+        520
+       ]
+      ],
+      "y": 700,
+      "size": 620,
+      "color": "accent",
+      "at": "@hippos",
+      "bob": 6
+     },
+     {
+      "shape": "leaf",
+      "x": 170,
+      "y": 560,
+      "size": 240,
+      "color": "cool",
+      "at": "@grass",
+      "rot": -0.4
+     },
+     {
+      "shape": "leaf",
+      "x": 900,
+      "y": 600,
+      "size": 200,
+      "color": "cool",
+      "at": "@grass+0.2",
+      "rot": 0.5
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@hippos",
+     "name": "shimmer",
+     "gain": -7
+    },
+    {
+     "at": "@happened",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "How long ago, do you think? Comment your guess.",
+   "params": {
+    "lines": [
+     "HOW LONG",
+     "AGO?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "when",
+   "type": "timeline",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "Between about eleven thousand and five thousand years ago, roughly nine million square kilometers of North Africa turned green.",
+   "params": {
+    "title": "THE GREEN SAHARA",
+    "fit": true,
+    "spacing": 330,
+    "span": [
+     "11,000 YRS AGO",
+     "TODAY"
+    ],
+    "events": [
+     {
+      "at": "@eleven",
+      "label": "Rains arrive",
+      "when": "~11,000 yrs",
+      "color": "cool"
+     },
+     {
+      "at": "@five",
+      "label": "Desert returns",
+      "when": "~5,000 yrs",
+      "color": "warn"
+     },
+     {
+      "at": "@green",
+      "label": "Sand today",
+      "when": "now",
+      "color": "accent"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@nine",
+     "dur": 2.6,
+     "text": "~9 MILLION KM²",
+     "style": "label",
+     "y": 1250,
+     "size": 64,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "wobble",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "The switch is a wobble. Earth's axis slowly circles like a spinning top, and roughly every twenty one thousand years, it pumps the African monsoon deep into the desert.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.95
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -150,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": 0.05,
+      "tilt": [
+       [
+        0,
+        0.41
+       ],
+       [
+        "@top",
+        -0.41,
+        "in_out"
+       ],
+       [
+        "@years",
+        0.41,
+        "in_out"
+       ]
+      ],
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@twenty",
+     "dur": 2.6,
+     "text": "~21,000-YEAR CYCLE",
+     "style": "label",
+     "y": 1260,
+     "size": 60,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@wobble",
+     "name": "whoosh",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "ice",
+   "type": "statement",
+   "music_intensity": 0.55,
+   "transition": "crossfade",
+   "narration": "It has happened again and again over hundreds of thousands of years, except during ice ages, when giant ice sheets kept the monsoon locked out.",
+   "params": {
+    "kicker": "EXCEPT",
+    "lines": [
+     "DURING",
+     "ICE AGES"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   }
+  },
+  {
+   "id": "dust",
+   "type": "compare",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "But here's the catch. Today the Sahara blows out about five times more dust than it did back then.",
+   "params": {
+    "title": "SAHARAN DUST",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "GREEN SAHARA",
+      "value": 1,
+      "display": "1x",
+      "color": "cool"
+     },
+     {
+      "label": "TODAY",
+      "value": 5,
+      "display": "~5x",
+      "color": "warn"
+     }
+    ],
+    "source": "UC Irvine"
+   },
+   "sfx": [
+    {
+     "at": "@five",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "amazon",
+   "type": "figures",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "And that dust crosses the Atlantic and fertilizes the Amazon rainforest. A green Sahara could mean a hungrier Amazon.",
+   "params": {
+    "backdrop": "stars",
+    "swarm": {
+     "shapes": [
+      "leaf"
+     ],
+     "count": 26,
+     "seed": 7,
+     "area": [
+      120,
+      320,
+      960,
+      860
+     ],
+     "size": 70,
+     "color": "accent",
+     "at": 0.3,
+     "out": "@hungrier"
+    },
+    "figures": [
+     {
+      "shape": "leaf",
+      "x": 540,
+      "y": 600,
+      "size": 380,
+      "color": "cool",
+      "at": "@Amazon",
+      "rot": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@hungrier",
+     "name": "drone_drop",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "The next chance for green? Roughly ten thousand years from now. The world's biggest hot desert is just waiting for rain.",
+   "params": {
+    "lines": [
+     "THE SAHARA",
+     "IS WAITING"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ]
+}

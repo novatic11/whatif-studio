@@ -381,8 +381,79 @@ def axolotl_stub(ctx, layer, t):
     """Axolotl with its front-right leg missing (a short stump), for regrowth scenes."""
     _axolotl(ctx, layer, t, stub=1)
 
+def sperm_whale(ctx, layer, t):
+    """Sperm whale, side view: huge blunt box-shaped head, narrow underslung jaw, flukes."""
+    if layer != "base":
+        return
+    ctx.new_sub_path()
+    ctx.move_to(0.47, -0.10)                                    # top front of the head
+    ctx.curve_to(0.50, -0.08, 0.50, 0.00, 0.47, 0.03)           # blunt square snout
+    ctx.curve_to(0.40, 0.05, 0.30, 0.06, 0.18, 0.08)            # underside of the head
+    ctx.curve_to(0.02, 0.10, -0.16, 0.08, -0.30, 0.03)          # belly -> tail stock
+    ctx.line_to(-0.36, 0.015)
+    ctx.line_to(-0.36, -0.015)
+    ctx.curve_to(-0.26, -0.03, -0.18, -0.05, -0.12, -0.07)      # knuckles toward the hump
+    ctx.curve_to(-0.10, -0.10, -0.07, -0.10, -0.05, -0.085)     # low dorsal hump
+    ctx.curve_to(0.10, -0.11, 0.30, -0.12, 0.47, -0.10)         # long flat back of the head
+    ctx.close_path()
+    capsule(ctx, 0.43, 0.045, 0.14, 0.075, 0.012)               # narrow lower jaw
+    ctx.new_sub_path()                                          # small paddle flipper
+    ctx.move_to(0.20, 0.07)
+    ctx.curve_to(0.17, 0.11, 0.13, 0.13, 0.10, 0.13)
+    ctx.curve_to(0.12, 0.10, 0.14, 0.08, 0.15, 0.075)
+    ctx.close_path()
+    k = 0.03 * math.sin(t * 1.4)
+    poly(ctx, [(-0.34, -0.012), (-0.45, -0.07 + k), (-0.49, -0.06 + k), (-0.44, 0.0 + k),
+               (-0.49, 0.06 + k), (-0.45, 0.07 + k), (-0.34, 0.012)])  # tail flukes
+
+
+def bear(ctx, layer, t):
+    """Brown bear, side view, standing on all fours with a shoulder hump."""
+    if layer != "base":
+        return
+    ctx.new_sub_path()
+    ctx.move_to(-0.40, 0.02)                                    # rump
+    ctx.curve_to(-0.42, -0.12, -0.32, -0.20, -0.16, -0.20)      # back
+    ctx.curve_to(-0.02, -0.21, 0.08, -0.26, 0.16, -0.22)        # shoulder hump
+    ctx.curve_to(0.22, -0.20, 0.26, -0.16, 0.30, -0.14)         # neck to forehead
+    ctx.curve_to(0.34, -0.15, 0.38, -0.13, 0.41, -0.10)         # brow
+    ctx.curve_to(0.45, -0.09, 0.49, -0.08, 0.50, -0.05)         # snout top
+    ctx.curve_to(0.50, -0.02, 0.46, -0.01, 0.42, -0.01)         # nose and mouth
+    ctx.curve_to(0.36, 0.00, 0.30, 0.02, 0.24, 0.06)            # jaw -> chest
+    ctx.curve_to(0.10, 0.12, -0.20, 0.12, -0.40, 0.02)          # belly
+    ctx.close_path()
+    circle(ctx, 0.31, -0.155, 0.03)                             # round ear
+    s = 0.012 * math.sin(t * 1.2)
+    capsule(ctx, 0.17, 0.02, 0.19 + s, 0.25, 0.055)             # front legs
+    capsule(ctx, 0.07, 0.04, 0.06 - s, 0.25, 0.05)
+    capsule(ctx, -0.27, 0.0, -0.25 - s, 0.25, 0.06)             # hind legs
+    capsule(ctx, -0.36, 0.0, -0.36 + s, 0.25, 0.055)
+
+
+def hippo(ctx, layer, t):
+    """Hippopotamus, side view: barrel body, broad muzzle, short legs."""
+    if layer != "base":
+        return
+    ctx.new_sub_path()
+    ctx.move_to(-0.44, 0.02)                                    # rump
+    ctx.curve_to(-0.46, -0.12, -0.34, -0.17, -0.18, -0.17)      # back
+    ctx.curve_to(0.00, -0.17, 0.14, -0.15, 0.22, -0.12)         # withers to neck
+    ctx.curve_to(0.28, -0.16, 0.33, -0.17, 0.37, -0.15)         # top of the head
+    ctx.curve_to(0.42, -0.13, 0.48, -0.12, 0.50, -0.08)         # nose
+    ctx.curve_to(0.52, -0.02, 0.50, 0.04, 0.44, 0.05)           # broad muzzle
+    ctx.curve_to(0.36, 0.07, 0.28, 0.06, 0.22, 0.08)            # jaw -> chest
+    ctx.curve_to(0.05, 0.15, -0.25, 0.15, -0.44, 0.02)          # heavy belly
+    ctx.close_path()
+    circle(ctx, 0.30, -0.165, 0.022)                            # small ear
+    capsule(ctx, 0.12, 0.06, 0.12, 0.22, 0.05)                  # stubby legs
+    capsule(ctx, 0.00, 0.08, 0.00, 0.22, 0.05)
+    capsule(ctx, -0.26, 0.06, -0.26, 0.22, 0.055)
+    capsule(ctx, -0.37, 0.04, -0.37, 0.22, 0.05)
+
+
 SHAPES = {
     "person": person, "head": head, "bee": bee, "butterfly": butterfly, "beetle": beetle,
     "flower": flower, "leaf": leaf, "bird": bird, "dolphin": dolphin, "sea_slug": sea_slug,
     "sun": sun, "axolotl": axolotl, "axolotl_stub": axolotl_stub, "bat": bat, "tardigrade": tardigrade, "tardigrade_tun": tardigrade_tun,
+    "sperm_whale": sperm_whale, "bear": bear, "hippo": hippo,
 }

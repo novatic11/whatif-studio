@@ -1,0 +1,345 @@
+{
+ "title": "What If You Could Hold Your Breath Like a Sperm Whale?",
+ "palette": "abyss",
+ "music_mood": "mystery",
+ "seed": 137,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0037-whale-breath-hold-short-01",
+ "meta": {
+  "title": "What If You Could Hold Your Breath Like a Sperm Whale?",
+  "summary": "Sperm whales routinely hunt 2,000 feet down on dives lasting about 45 minutes. Here's the oxygen trick that makes it possible, and the weak version of it already built into you.",
+  "tags": [
+   "what if",
+   "sperm whale",
+   "breath hold",
+   "diving",
+   "myoglobin",
+   "dive reflex",
+   "ocean",
+   "animals",
+   "science shorts"
+  ],
+  "playlist": "What If: Life"
+ },
+ "sources": [
+  {
+   "title": "NOAA Fisheries: Sperm Whale species profile",
+   "url": "https://www.fisheries.noaa.gov/species/sperm-whale"
+  },
+  {
+   "title": "NOAA Fisheries science blog: Diving deep with sperm whale clicks",
+   "url": "https://www.fisheries.noaa.gov/science-blog/diving-deep-sperm-whale-clicks"
+  },
+  {
+   "title": "National Geographic: How diving mammals store oxygen (myoglobin)",
+   "url": "https://www.nationalgeographic.com/adventure/article/130614-diving-mammal-myoglobin-oxygen-ocean-science"
+  },
+  {
+   "title": "The Open University: Features of the diving response",
+   "url": "https://www.open.edu/openlearn/nature-environment/aquatic-mammals/content-section-5.1"
+  },
+  {
+   "title": "Physiological responses to breath-hold diving (PMC review)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10028099"
+  },
+  {
+   "title": "The mammalian diving response: an enigmatic reflex to preserve life? (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23997188/"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Sperm whale hunting dives routinely reach about 2,000 feet and last about 45 minutes",
+   "source": 0
+  },
+  {
+   "claim": "After deep dives they rest at the surface for several minutes before diving again",
+   "source": 0
+  },
+  {
+   "claim": "Tagged whales typically attempted about 17 prey captures per deep dive",
+   "source": 1
+  },
+  {
+   "claim": "Most people can hold their breath for one to two minutes",
+   "source": 3
+  },
+  {
+   "claim": "Myoglobin is a muscle protein that stores oxygen; marine mammals have very high concentrations",
+   "source": 2
+  },
+  {
+   "claim": "In humans, breath-holding with the face in water slows the heart, shifts blood to the core and contracts the spleen to release red blood cells",
+   "source": 4
+  },
+  {
+   "claim": "The diving response is shared by mammals, including diving mammals like seals and whales",
+   "source": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "ocean_depth",
+   "music_intensity": 0.6,
+   "narration": "Take one breath. Now dive two thousand feet into the dark ocean and stay down there for forty five minutes. A sperm whale does that routinely, as part of a normal day of hunting.",
+   "params": {
+    "depth": [
+     [
+      0,
+      -40
+     ],
+     [
+      8,
+      260
+     ]
+    ],
+    "view_m": 500,
+    "probe": {
+     "shape": "sperm_whale",
+     "size": 420
+    }
+   },
+   "overlays": [
+    {
+     "at": "@forty",
+     "dur": 2.6,
+     "text": "~45 MINUTES",
+     "style": "label",
+     "y": 320,
+     "size": 72,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@dive",
+     "name": "whoosh",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Could you? Tap like and let's find out.",
+   "params": {
+    "lines": [
+     "COULD",
+     "YOU?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "compare",
+   "type": "compare",
+   "music_intensity": 0.55,
+   "transition": "crossfade",
+   "narration": "Most people can hold their breath for one or two minutes. A sperm whale's hunting dives last around forty five.",
+   "params": {
+    "title": "ONE BREATH LASTS",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "YOU",
+      "value": 1.5,
+      "display": "1-2 MIN",
+      "color": "cool"
+     },
+     {
+      "label": "SPERM WHALE",
+      "value": 45,
+      "display": "~45 MIN",
+      "color": "accent"
+     }
+    ],
+    "source": "Open University / NOAA"
+   },
+   "sfx": [
+    {
+     "at": "@whale's",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "hunt",
+   "type": "ocean_depth",
+   "music_intensity": 0.65,
+   "transition": "cut",
+   "narration": "With whale powers, you'd glide down to around six hundred meters. Tagged whales try for about seventeen catches on a single dive.",
+   "params": {
+    "depth": [
+     [
+      0,
+      250
+     ],
+     [
+      "@meters",
+      610,
+      "in_out"
+     ]
+    ],
+    "markers": [
+     {
+      "z": 610,
+      "label": "~2,000 FT",
+      "color": "accent"
+     }
+    ],
+    "probe": {
+     "shape": "sperm_whale",
+     "size": 380
+    },
+    "readout": {
+     "kicker": "DEPTH"
+    }
+   },
+   "overlays": [
+    {
+     "at": "@seventeen",
+     "dur": 2.4,
+     "text": "~17 CATCHES PER DIVE",
+     "style": "label",
+     "y": 1000,
+     "size": 58,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@seventeen",
+     "name": "shimmer",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "secret",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "The secret isn't giant lungs. It's the muscle. Whale muscle is packed with myoglobin, a protein that stores oxygen right where it's burned, so the whole body becomes an oxygen tank.",
+   "params": {
+    "kicker": "THE SECRET",
+    "lines": [
+     "MYOGLOBIN",
+     "OXYGEN IN MUSCLE"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse",
+    "size": 76
+   }
+  },
+  {
+   "id": "rest",
+   "type": "figures",
+   "music_intensity": 0.55,
+   "transition": "crossfade",
+   "narration": "Even whales pay for it. After a deep dive, they rest at the surface for several minutes, breathing, before they go back down.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "sperm_whale",
+      "x": 540,
+      "y": [
+       [
+        0,
+        700
+       ],
+       [
+        "@surface",
+        560,
+        "in_out"
+       ]
+      ],
+      "size": 760,
+      "color": "accent",
+      "at": 0.2,
+      "bob": 8,
+      "glow": 0.25
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@several",
+     "dur": 2.4,
+     "text": "SURFACE RECOVERY",
+     "style": "label",
+     "y": 1000,
+     "size": 60,
+     "color": "cool"
+    }
+   ]
+  },
+  {
+   "id": "reflex",
+   "type": "figures",
+   "music_intensity": 0.65,
+   "transition": "cut",
+   "narration": "And here's the twist. Hold your breath with your face underwater, and your heart slows, blood rushes to your core, and your spleen squeezes out extra red blood cells.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "head",
+      "x": 540,
+      "y": 640,
+      "size": 560,
+      "color": "text",
+      "at": 0.2,
+      "tint_at": "@heart",
+      "to_color": "accent",
+      "glow": 0.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@heart",
+     "dur": 2.2,
+     "text": "HEART SLOWS",
+     "style": "label",
+     "y": 1060,
+     "size": 58,
+     "color": "cool"
+    },
+    {
+     "at": "@spleen",
+     "dur": 2.4,
+     "text": "SPLEEN SQUEEZES",
+     "style": "label",
+     "y": 1060,
+     "size": 58,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "It's the mammalian dive reflex, the same trick whales and seals use. You've had a tiny piece of whale inside you all along.",
+   "params": {
+    "lines": [
+     "A LITTLE",
+     "BIT WHALE"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ]
+}

@@ -146,20 +146,6 @@
   "theme": "Earth"
  },
  {
-  "idea": "What if you could hold your breath like a sperm whale?",
-  "premise": "Human diving physiology matches a sperm whale",
-  "angle": "Oxygen storage tricks of deep divers",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-04"
- },
- {
   "idea": "What if it rained for a whole year?",
   "premise": "Nonstop global rain for a year",
   "angle": "Where the water comes from and what floods",
@@ -188,34 +174,6 @@
   "added": "2026-12-05"
  },
  {
-  "idea": "What if the Sahara turned green again?",
-  "premise": "North Africa was a land of lakes and grassland during the African Humid Period, ~11,000-5,000 years ago.",
-  "angle": "Hippos and lakes in the Sahara; orbital wobble as the switch; what dust loss would mean for the Amazon.",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 5,
-   "evidence": 5,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-06"
- },
- {
-  "idea": "What if you could hibernate like a bear?",
-  "premise": "Bears go months without eating, drinking or losing much bone or muscle.",
-  "angle": "Heart rate drop, recycling urea, why space agencies study hibernation for long missions.",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-06"
- },
- {
   "idea": "What if you shrank to the size of an ant?",
   "premise": "Scaling laws: falls become harmless, water surface tension becomes a trap, you'd lose heat fast.",
   "angle": "Square-cube law, surface tension, why ants can carry many times their weight.",
@@ -228,5 +186,47 @@
    "advertiser_friendly": 5
   },
   "added": "2026-12-06"
+ },
+ {
+  "idea": "What if a rogue planet drifted through the Solar System?",
+  "premise": "NASA-linked estimates suggest the Milky Way may hold far more rogue planets than stars",
+  "angle": "How they're found (microlensing, Roman telescope), and what a close pass would do; needs a primary source on flyby effects",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 3,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-07"
+ },
+ {
+  "idea": "What if you could see ultraviolet like a reindeer?",
+  "premise": "Arctic reindeer eyes pass UV light",
+  "angle": "Snow, lichen and wolves look different in UV",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 4,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-07"
+ },
+ {
+  "idea": "What if Lake Chad were as big as it once was?",
+  "premise": "Mega-Chad in the green Sahara era was vastly larger than today's lake",
+  "angle": "Inland sea in Africa; shorelines visible from orbit",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 3,
+   "visual_fit": 3,
+   "freshness": 4,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-07"
  }
 ]

@@ -489,5 +489,47 @@
   "uploaded_at": "2026-12-06T08:06:14+00:00",
   "plan_hash": "80b15693381282fc",
   "warnings": []
+ },
+ "episodes/0036-green-sahara/shorts/short-01.json": {
+  "video_id": "iFwkQAJxBKI",
+  "title": "What If the Sahara Turned Green Again? It Has Before",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-13T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 61.0,
+  "uploaded_at": "2026-12-07T08:01:37+00:00",
+  "plan_hash": "8c29ef6723ef92f7",
+  "warnings": []
+ },
+ "episodes/0037-whale-breath-hold/shorts/short-01.json": {
+  "video_id": "Kor_4dwQgPM",
+  "title": "What If You Could Hold Your Breath Like a Sperm Whale?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-13T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Life",
+  "duration": 66.6,
+  "uploaded_at": "2026-12-07T08:02:47+00:00",
+  "plan_hash": "dedce1ed3cc17aff",
+  "warnings": []
+ },
+ "episodes/0038-hibernate-like-bear/shorts/short-01.json": {
+  "video_id": "nyP34_AYN3Y",
+  "title": "What If You Could Hibernate Like a Bear?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-14T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Humans",
+  "duration": 61.6,
+  "uploaded_at": "2026-12-07T08:03:49+00:00",
+  "plan_hash": "dc4c2f78bae4cebb",
+  "warnings": []
  }
 }

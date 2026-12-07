@@ -402,5 +402,32 @@
  {
   "at": "2026-12-06T21:59:50+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-12-07T08:01:38+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0036-green-sahara/shorts/short-01.json",
+  "video_id": "iFwkQAJxBKI",
+  "publish_at": "2026-12-13T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-07T08:02:48+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0037-whale-breath-hold/shorts/short-01.json",
+  "video_id": "Kor_4dwQgPM",
+  "publish_at": "2026-12-13T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-07T08:03:50+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0038-hibernate-like-bear/shorts/short-01.json",
+  "video_id": "nyP34_AYN3Y",
+  "publish_at": "2026-12-14T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
  }
 ]

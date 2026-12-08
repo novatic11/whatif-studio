@@ -531,5 +531,47 @@
   "uploaded_at": "2026-12-07T08:03:49+00:00",
   "plan_hash": "dc4c2f78bae4cebb",
   "warnings": []
+ },
+ "episodes/0039-million-year-rain/shorts/short-01.json": {
+  "video_id": "KVH7w9b6RRM",
+  "title": "What If It Rained for a Million Years? It Already Did",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-14T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 63.1,
+  "uploaded_at": "2026-12-08T08:03:45+00:00",
+  "plan_hash": "d1ae26b2de8b3c3d",
+  "warnings": []
+ },
+ "episodes/0040-earth-no-atmosphere/shorts/short-01.json": {
+  "video_id": "c1DZyK2VHl0",
+  "title": "What If Earth Lost Its Atmosphere in an Instant?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-15T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 62.4,
+  "uploaded_at": "2026-12-08T08:05:26+00:00",
+  "plan_hash": "e8d7b41f5711a97a",
+  "warnings": []
+ },
+ "episodes/0041-rogue-planet-flyby/shorts/short-01.json": {
+  "video_id": "XCr13cDgT6U",
+  "title": "What If a Rogue Planet Flew Through Our Solar System?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-15T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 63.0,
+  "uploaded_at": "2026-12-08T08:06:55+00:00",
+  "plan_hash": "8979f4f96f916d0f",
+  "warnings": []
  }
 }

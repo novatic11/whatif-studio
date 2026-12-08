@@ -433,5 +433,32 @@
  {
   "at": "2026-12-08T03:40:38+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-12-08T08:03:46+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0039-million-year-rain/shorts/short-01.json",
+  "video_id": "KVH7w9b6RRM",
+  "publish_at": "2026-12-14T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-08T08:05:27+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0040-earth-no-atmosphere/shorts/short-01.json",
+  "video_id": "c1DZyK2VHl0",
+  "publish_at": "2026-12-15T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-08T08:06:56+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0041-rogue-planet-flyby/shorts/short-01.json",
+  "video_id": "XCr13cDgT6U",
+  "publish_at": "2026-12-15T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
  }
 ]

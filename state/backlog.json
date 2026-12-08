@@ -15,21 +15,6 @@
   "added": "2026-11-25"
  },
  {
-  "idea": "What if Earth had no atmosphere?",
-  "premise": "The atmosphere disappears",
-  "angle": "Boiling blood, silence, temperature extremes like the Moon",
-  "theme": "earth",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-25"
- },
- {
   "idea": "What if light were much slower?",
   "premise": "Speed of light at highway speeds",
   "angle": "Relativity effects you could see every day",
@@ -39,21 +24,6 @@
    "payoff": 5,
    "evidence": 3,
    "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-25"
- },
- {
-  "idea": "What if a rogue planet passed by Earth?",
-  "premise": "A free-floating planet flies through the Solar System",
-  "angle": "Orbits disturbed, odds of it happening",
-  "theme": "space",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 4,
    "freshness": 5,
    "advertiser_friendly": 5
   },
@@ -146,20 +116,6 @@
   "theme": "Earth"
  },
  {
-  "idea": "What if it rained for a whole year?",
-  "premise": "Nonstop global rain for a year",
-  "angle": "Where the water comes from and what floods",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-04"
- },
- {
   "idea": "What if you could hear infrasound like an elephant?",
   "premise": "Elephants communicate with rumbles below human hearing.",
   "angle": "Rumbles carrying kilometers, feeling sound through feet, storms and volcanoes you'd 'hear' coming.",
@@ -228,5 +184,50 @@
    "advertiser_friendly": 5
   },
   "added": "2026-12-07"
+ },
+ {
+  "idea": "What if the Gulf Stream shut down?",
+  "premise": "The Atlantic overturning circulation collapses",
+  "angle": "Colder Europe, shifting monsoons, rising US East Coast seas; what studies say about the risk",
+  "theme": "earth",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 5,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-08"
+ },
+ {
+  "idea": "What if Earth froze over like Snowball Earth?",
+  "premise": "Ice spreads from the poles to the equator",
+  "angle": "It happened ~700 million years ago; how volcanoes thawed it and life survived",
+  "theme": "earth",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 5,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 4,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-08"
+ },
+ {
+  "idea": "What if a day were only 19 hours long?",
+  "premise": "Earth spins as fast as it did over a billion years ago",
+  "angle": "The Moon has been slowing us down; tidal braking and the 'boring billion'",
+  "theme": "earth",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 4,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-08"
  }
 ]

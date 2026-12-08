@@ -451,9 +451,51 @@ def hippo(ctx, layer, t):
     capsule(ctx, -0.37, 0.04, -0.37, 0.22, 0.05)
 
 
+def raindrop(ctx, layer, t):
+    """Single raindrop, point up; detail = small highlight."""
+    if layer == "base":
+        ctx.new_sub_path()
+        ctx.move_to(0.0, -0.50)
+        ctx.curve_to(0.06, -0.30, 0.30, -0.08, 0.30, 0.16)
+        ctx.curve_to(0.30, 0.36, 0.16, 0.48, 0.0, 0.48)
+        ctx.curve_to(-0.16, 0.48, -0.30, 0.36, -0.30, 0.16)
+        ctx.curve_to(-0.30, -0.08, -0.06, -0.30, 0.0, -0.50)
+        ctx.close_path()
+    else:
+        ellipse(ctx, -0.13, 0.14, 0.05, 0.11, 0.35)
+
+
+def dinosaur(ctx, layer, t):
+    """Early bipedal dinosaur (Late Triassic style), side view facing right:
+    long counterbalancing tail, S-curved neck, small arms, two strong legs."""
+    if layer != "base":
+        return
+    sw = 0.015 * math.sin(t * 1.3)                               # gentle tail sway
+    ctx.new_sub_path()
+    ctx.move_to(-0.50, -0.02 + sw)                              # tail tip
+    ctx.curve_to(-0.36, -0.08, -0.20, -0.14, -0.06, -0.14)      # tail top -> hips
+    ctx.curve_to(0.06, -0.15, 0.14, -0.14, 0.20, -0.20)         # back -> neck base
+    ctx.curve_to(0.24, -0.26, 0.26, -0.33, 0.30, -0.36)         # neck front-top
+    ctx.curve_to(0.34, -0.39, 0.42, -0.39, 0.48, -0.36)         # skull top
+    ctx.curve_to(0.51, -0.34, 0.51, -0.31, 0.47, -0.30)         # snout
+    ctx.curve_to(0.42, -0.29, 0.37, -0.30, 0.34, -0.28)         # jaw
+    ctx.curve_to(0.31, -0.24, 0.30, -0.16, 0.24, -0.08)         # throat -> chest
+    ctx.curve_to(0.18, -0.02, 0.06, 0.02, -0.04, 0.0)           # belly
+    ctx.curve_to(-0.18, -0.01, -0.34, 0.0, -0.50, -0.02 + sw)   # tail underside
+    ctx.close_path()
+    capsule(ctx, 0.20, -0.08, 0.27, -0.02, 0.018)                # small arm
+    capsule(ctx, -0.02, -0.06, 0.02, 0.14, 0.05)                 # thigh (near)
+    capsule(ctx, 0.02, 0.14, -0.01, 0.30, 0.028)                 # shin
+    capsule(ctx, -0.01, 0.30, 0.07, 0.31, 0.02)                  # foot
+    capsule(ctx, -0.08, -0.06, -0.10, 0.12, 0.045)               # thigh (far)
+    capsule(ctx, -0.10, 0.12, -0.14, 0.29, 0.026)
+    capsule(ctx, -0.14, 0.29, -0.06, 0.31, 0.02)
+
+
 SHAPES = {
     "person": person, "head": head, "bee": bee, "butterfly": butterfly, "beetle": beetle,
     "flower": flower, "leaf": leaf, "bird": bird, "dolphin": dolphin, "sea_slug": sea_slug,
     "sun": sun, "axolotl": axolotl, "axolotl_stub": axolotl_stub, "bat": bat, "tardigrade": tardigrade, "tardigrade_tun": tardigrade_tun,
     "sperm_whale": sperm_whale, "bear": bear, "hippo": hippo,
+    "raindrop": raindrop, "dinosaur": dinosaur,
 }

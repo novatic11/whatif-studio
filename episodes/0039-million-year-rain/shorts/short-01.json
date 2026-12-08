@@ -1,0 +1,414 @@
+{
+ "title": "What If It Rained for a Million Years? It Already Did",
+ "palette": "verdant",
+ "music_mood": "mystery",
+ "seed": 139,
+ "meta": {
+  "title": "What If It Rained for a Million Years? It Already Did",
+  "summary": "About 234 million years ago, Earth's climate turned dramatically wetter in pulses lasting roughly a million years. It wiped out a third of marine genera and may have opened the door for the dinosaurs.",
+  "tags": [
+   "what if",
+   "carnian pluvial episode",
+   "triassic",
+   "dinosaurs",
+   "rain",
+   "climate history",
+   "volcanoes",
+   "earth science",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "Dal Corso et al. (2020), Extinction and dawn of the modern world in the Carnian (Late Triassic), Science Advances",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7494334/"
+  },
+  {
+   "title": "University of Bristol (2020): Discovery of a new mass extinction",
+   "url": "https://www.bristol.ac.uk/news/2020/september/mass-extinction.html"
+  },
+  {
+   "title": "The Conversation: Newly discovered mass extinction event triggered the dawn of the dinosaurs",
+   "url": "https://theconversation.com/newly-discovered-mass-extinction-event-triggered-the-dawn-of-the-dinosaurs-146248"
+  },
+  {
+   "title": "University of Birmingham (2021): Dinosaurs' ascent driven by volcanoes powering climate change",
+   "url": "https://www.birmingham.ac.uk/news-archive/2021/dinosaurs-ascent-driven-by-volcanoes-powering-climate-change"
+  },
+  {
+   "title": "USGS Water Science School: The atmosphere and the water cycle",
+   "url": "https://www.usgs.gov/water-science-school/science/atmosphere-and-water-cycle"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "An episode of about one million years of humid climates was recognised in the Late Triassic (Carnian)",
+   "source": 2
+  },
+  {
+   "claim": "The Carnian Pluvial Episode, around 234 to 232 million years ago, brought enhanced rainfall in four episodes",
+   "source": 3
+  },
+  {
+   "claim": "The likely cause was massive volcanic eruptions in the Wrangellia province of western Canada, which drove spikes of global warming",
+   "source": 1
+  },
+  {
+   "claim": "All the water in the atmosphere, if it fell at once, would cover Earth about 2.5 cm (1 inch) deep",
+   "source": 4
+  },
+  {
+   "claim": "About 33% of marine genera disappeared during the Carnian crisis",
+   "source": 0
+  },
+  {
+   "claim": "Dinosaurs originated about 20 million years earlier but stayed rare until the Carnian Pluvial Episode",
+   "source": 2
+  },
+  {
+   "claim": "The link between the episode and the dinosaurs' rise is still debated (phrased as 'may have')",
+   "source": 0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "narration": "Imagine the sky turning wet and staying that way, on and off, for about a million years. Rivers swelling, landscapes greening, the whole planet soaked. That's not a thought experiment. It happened.",
+   "params": {
+    "backdrop": "pulse",
+    "swarm": {
+     "shapes": [
+      "raindrop"
+     ],
+     "count": 34,
+     "seed": 11,
+     "area": [
+      90,
+      260,
+      990,
+      1050
+     ],
+     "size": 60,
+     "color": "accent",
+     "at": 0.2
+    },
+    "figures": [
+     {
+      "shape": "raindrop",
+      "x": 540,
+      "y": [
+       [
+        0,
+        560
+       ],
+       [
+        9,
+        600
+       ]
+      ],
+      "size": 420,
+      "color": "cool",
+      "at": "@wet",
+      "glow": 0.35,
+      "detail_color": "text"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@million",
+     "dur": 2.4,
+     "text": "~1,000,000 YEARS",
+     "style": "label",
+     "y": 1250,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@wet",
+     "name": "shimmer",
+     "gain": -7
+    },
+    {
+     "at": "@happened",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Hit like if you'd have packed an umbrella.",
+   "params": {
+    "lines": [
+     "PACK AN",
+     "UMBRELLA"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "when",
+   "type": "timeline",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "About two hundred and thirty four million years ago, in the late Triassic, Earth's climate turned wetter in four big pulses of heavier rain.",
+   "params": {
+    "title": "THE CARNIAN RAINS",
+    "fit": true,
+    "spacing": 330,
+    "span": [
+     "234 MILLION YRS AGO",
+     "232"
+    ],
+    "events": [
+     {
+      "at": "@thirty",
+      "label": "Rains begin",
+      "when": "~234 Myr",
+      "color": "cool"
+     },
+     {
+      "at": "@four",
+      "label": "Four wet pulses",
+      "when": "x4",
+      "color": "accent"
+     },
+     {
+      "at": "@rain",
+      "label": "Dries out",
+      "when": "~232 Myr",
+      "color": "warn"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cause",
+   "type": "cosmos",
+   "music_intensity": 0.65,
+   "transition": "cut",
+   "narration": "The likely trigger? Giant volcanic eruptions in what's now western Canada, pouring out huge floods of lava and pumping out gases that warmed the planet again and again.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.95
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -150,
+       1.06
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": 0.05,
+      "atmo": [
+       [
+        0,
+        0.9
+       ],
+       [
+        "@warmed",
+        1.6,
+        "in_out"
+       ]
+      ],
+      "atmo_color": [
+       1.0,
+       0.6,
+       0.35
+      ],
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@Canada",
+     "dur": 2.4,
+     "text": "WRANGELLIA ERUPTIONS",
+     "style": "label",
+     "y": 1330,
+     "size": 58,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@eruptions",
+     "name": "drone_drop",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "type": "compare",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "That's a lot of rain. Today, all the water in the sky would cover Earth just two and a half centimeters deep if it fell at once.",
+   "params": {
+    "title": "WATER IN TODAY'S SKY",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "IF IT ALL FELL",
+      "value": 2.5,
+      "display": "~2.5 cm",
+      "color": "cool"
+     },
+     {
+      "label": "A TALL GLASS",
+      "value": 15,
+      "display": "15 cm",
+      "color": "muted"
+     }
+    ],
+    "source": "USGS"
+   },
+   "sfx": [
+    {
+     "at": "@two",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "toll",
+   "type": "statement",
+   "music_intensity": 0.65,
+   "transition": "cut",
+   "narration": "Life took a hit. About a third of all marine genera vanished.",
+   "params": {
+    "kicker": "IN THE SEA",
+    "lines": [
+     "1 IN 3",
+     "GENERA GONE"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@third",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "dinos",
+   "type": "figures",
+   "music_intensity": 0.75,
+   "transition": "crossfade",
+   "narration": "But one group had already been around for about twenty million years, still rare and unimportant. When the rains finally ended and the land dried out, the dinosaurs took over.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "dinosaur",
+      "x": [
+       [
+        0,
+        600
+       ],
+       [
+        9,
+        520
+       ]
+      ],
+      "y": 620,
+      "size": [
+       [
+        0,
+        180
+       ],
+       [
+        "@dinosaurs",
+        560,
+        "in_out"
+       ]
+      ],
+      "color": "accent",
+      "at": "@group",
+      "bob": 4
+     },
+     {
+      "shape": "leaf",
+      "x": 170,
+      "y": 820,
+      "size": 200,
+      "color": "cool",
+      "at": "@rains",
+      "rot": -0.4
+     },
+     {
+      "shape": "leaf",
+      "x": 920,
+      "y": 840,
+      "size": 170,
+      "color": "cool",
+      "at": "@rains+0.2",
+      "rot": 0.5
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@dinosaurs",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "Scientists still debate how strong that link is. But a million rainy years may be why the age of dinosaurs began.",
+   "params": {
+    "lines": [
+     "RAIN MADE",
+     "THE DINOSAURS?"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 92
+   }
+  }
+ ],
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0039-million-year-rain-short-01"
+}

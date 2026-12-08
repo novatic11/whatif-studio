@@ -1,0 +1,376 @@
+{
+ "title": "What If Earth Lost Its Atmosphere in an Instant?",
+ "palette": "deep_space",
+ "music_mood": "tense",
+ "seed": 140,
+ "meta": {
+  "title": "What If Earth Lost Its Atmosphere in an Instant?",
+  "summary": "Without air, the sky turns black, the oceans start to boil and tonnes of space rock reach the ground every day. Here's what an airless Earth would be like, and where life might hold on.",
+  "tags": [
+   "what if",
+   "atmosphere",
+   "earth",
+   "no atmosphere",
+   "ozone",
+   "meteors",
+   "moon",
+   "earth science",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "National Weather Service: Why is the sky blue?",
+   "url": "https://www.weather.gov/fgz/SkyBlue"
+  },
+  {
+   "title": "Royal Museums Greenwich: Why is the sky blue?",
+   "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
+  },
+  {
+   "title": "NASA Mars education module: water activity (pressure and boiling)",
+   "url": "https://mars.nasa.gov/education/modules/water_activity5.pdf"
+  },
+  {
+   "title": "NASA Science: Weather on the Moon",
+   "url": "https://science.nasa.gov/moon/weather-on-the-moon/"
+  },
+  {
+   "title": "Space.com: What is the temperature on the Moon?",
+   "url": "https://www.space.com/18175-moon-temperature.html"
+  },
+  {
+   "title": "NASA Science: Meteors and meteorites facts",
+   "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+  },
+  {
+   "title": "Live Science: What if the sky fell?",
+   "url": "https://www.livescience.com/19949-sky-fell.html"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The sky is blue because air molecules scatter sunlight (Rayleigh scattering)",
+   "source": 0
+  },
+  {
+   "claim": "With no atmosphere, sunlight is not scattered and the sky looks black day and night, as on the Moon",
+   "source": 1
+  },
+  {
+   "claim": "Below about 6.1 millibars, liquid water cannot exist at any temperature; it boils or freezes",
+   "source": 2
+  },
+  {
+   "claim": "The Moon has dramatic, quick temperature changes because it lacks an atmosphere",
+   "source": 3
+  },
+  {
+   "claim": "Lunar equator temperatures reach about 120 C by day and about -130 C at night",
+   "source": 4
+  },
+  {
+   "claim": "About 44 tonnes of meteoritic material falls on Earth each day, almost all vaporized in the atmosphere",
+   "source": 5
+  },
+  {
+   "claim": "Without the atmosphere, UV would sterilize the surface, but life a few feet underground could survive (NASA Ames astrobiologist)",
+   "source": 6
+  },
+  {
+   "claim": "Earth's days hotter and nights colder without air is phrased as speculation ('probably')",
+   "source": 3
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "narration": "Imagine every breath of air on Earth vanishing at once. No wind, no clouds, no weather at all. Within seconds, the blue sky turns black, even at noon.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.95
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -150,
+       1.08
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": 0.05,
+      "atmo": [
+       [
+        0,
+        1.2
+       ],
+       [
+        "@vanishing",
+        1.2
+       ],
+       [
+        "@vanishing+1.5",
+        0.0,
+        "in_out"
+       ]
+      ],
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@vanishing",
+     "name": "whoosh",
+     "gain": -7
+    },
+    {
+     "at": "@black",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Subscribe so you don't miss the next one.",
+   "params": {
+    "lines": [
+     "NO AIR.",
+     "NOW WHAT?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "sky",
+   "type": "statement",
+   "music_intensity": 0.55,
+   "transition": "crossfade",
+   "narration": "The sky is only blue because air scatters sunlight. With no air, it stays black day and night, just like on the Moon.",
+   "params": {
+    "kicker": "THE SKY",
+    "lines": [
+     "BLUE",
+     "BLACK"
+    ],
+    "accent_line": 1,
+    "backdrop": "stars"
+   }
+  },
+  {
+   "id": "oceans",
+   "type": "cosmos",
+   "music_intensity": 0.65,
+   "transition": "cut",
+   "narration": "Then the oceans start to boil. Below about six millibars of pressure, liquid water can't survive at any temperature.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       1.15
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -150,
+       1.3
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": 0.04,
+      "atmo": [
+       [
+        0,
+        0.0
+       ],
+       [
+        "@boil",
+        0.5,
+        "in_out"
+       ]
+      ],
+      "atmo_color": [
+       0.85,
+       0.9,
+       1.0
+      ],
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@six",
+     "dur": 2.6,
+     "text": "< 6 MILLIBARS",
+     "style": "label",
+     "y": 1420,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@boil",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "temps",
+   "type": "statement",
+   "music_intensity": 0.65,
+   "transition": "crossfade",
+   "narration": "On the airless Moon, the ground swings from about a hundred and twenty degrees Celsius by day to minus one hundred and thirty at night. Our days would probably get far hotter, and our nights far colder.",
+   "params": {
+    "kicker": "ON THE AIRLESS MOON",
+    "lines": [
+     "+120°C BY DAY",
+     "-130°C AT NIGHT"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@minus",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "rocks",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "And about forty four tonnes of space dust and rock hits Earth every day. Air burns almost all of it into shooting stars. Without air, every grain of it would reach the ground.",
+   "params": {
+    "kicker": "EVERY DAY",
+    "lines": [
+     "~44 TONNES",
+     "OF SPACE ROCK"
+    ],
+    "accent_line": 0,
+    "backdrop": "stars"
+   },
+   "sfx": [
+    {
+     "at": "@ground",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "life",
+   "type": "figures",
+   "music_intensity": 0.75,
+   "transition": "crossfade",
+   "narration": "With no ozone layer to shield it, raw ultraviolet light from the Sun would quickly sterilize the surface.",
+   "params": {
+    "backdrop": "none",
+    "figures": [
+     {
+      "shape": "sun",
+      "x": 540,
+      "y": 520,
+      "size": 380,
+      "color": "warn",
+      "at": 0.1,
+      "glow": 0.6
+     },
+     {
+      "shape": "flower",
+      "x": 300,
+      "y": 960,
+      "size": 260,
+      "color": "accent",
+      "at": 0.3,
+      "out": "@sterilize"
+     },
+     {
+      "shape": "leaf",
+      "x": 780,
+      "y": 960,
+      "size": 220,
+      "color": "cool",
+      "at": 0.4,
+      "out": "@surface"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@sterilize",
+     "name": "shimmer",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "But a few feet underground, scientists think microbes could keep going. The last life on Earth would be hiding in the dirt.",
+   "params": {
+    "lines": [
+     "LIFE GOES",
+     "UNDERGROUND"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ],
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0040-earth-no-atmosphere-short-01"
+}

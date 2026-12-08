@@ -1,0 +1,502 @@
+{
+ "title": "What If a Rogue Planet Flew Through Our Solar System?",
+ "palette": "violet",
+ "music_mood": "awe",
+ "seed": 141,
+ "meta": {
+  "title": "What If a Rogue Planet Flew Through Our Solar System?",
+  "summary": "Our galaxy may hold more planets without a star than stars themselves. Here's how close wanderers have come, and what simulations say would happen if one passed through.",
+  "tags": [
+   "what if",
+   "rogue planet",
+   "solar system",
+   "nasa roman",
+   "scholz's star",
+   "astronomy",
+   "space",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "sources": [
+  {
+   "title": "Ohio State University: Rogue planets could outnumber the stars",
+   "url": "https://news.osu.edu/rogue-planets-could-outnumber-the-stars"
+  },
+  {
+   "title": "NASA: Roman Space Telescope rogue planets",
+   "url": "https://science.nasa.gov/mission/roman-space-telescope/rogue-planets/"
+  },
+  {
+   "title": "University of Rochester: Closest known flyby of a star to our solar system",
+   "url": "https://www.rochester.edu/newscenter/scholz-star/"
+  },
+  {
+   "title": "Raymond, Kaib, Selsis & Bouy (2023), Future trajectories of the Solar System: dynamical simulations of stellar encounters within 100 au, MNRAS",
+   "url": "https://arxiv.org/abs/2311.12171"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Rogue planets drift through space untethered to any star",
+   "source": 1
+  },
+  {
+   "claim": "One estimate (NASA/Osaka-led study) puts rogue planets at about 20 times the number of stars; another estimated about six times",
+   "source": 0
+  },
+  {
+   "claim": "NASA's Roman Space Telescope is expected to find hundreds of rogue planets via microlensing, as their gravity bends background starlight",
+   "source": 1
+  },
+  {
+   "claim": "Scholz's star passed about 0.8 light-years from the Sun about 70,000 years ago, through the outer Oort Cloud",
+   "source": 2
+  },
+  {
+   "claim": "In 12,000 simulations of a star passing within 100 au, the most likely outcome is all eight planets surviving on slightly different orbits",
+   "source": 3
+  },
+  {
+   "claim": "A rogue planet's gentler pull than a star's is phrased as speculation ('probably')",
+   "source": 3
+  },
+  {
+   "claim": "The Milky Way may hold billions of rogue planets",
+   "source": 1
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "narration": "Right now, somewhere out there, a planet with no sun is drifting alone through the dark, cold and unlit. And our galaxy may be packed with them.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       0,
+       1.0
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       0,
+       1.1
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "x": [
+       [
+        0,
+        -420
+       ],
+       [
+        7,
+        120
+       ]
+      ],
+      "y": [
+       [
+        0,
+        -380
+       ],
+       [
+        7,
+        -120
+       ]
+      ],
+      "r": 190,
+      "spin": 0.04,
+      "light_dir": [
+       -0.3,
+       -0.9,
+       0.2
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@drifting",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Tap like before we see how close they've come.",
+   "params": {
+    "lines": [
+     "HOW CLOSE",
+     "HAVE THEY COME?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "count",
+   "type": "compare",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "One study suggests rogue planets may outnumber the stars in the Milky Way by about twenty to one. Another says closer to six.",
+   "params": {
+    "title": "FOR EVERY STAR...",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "STARS",
+      "value": 1,
+      "display": "1",
+      "color": "muted"
+     },
+     {
+      "label": "LOW",
+      "value": 6,
+      "display": "~6",
+      "color": "cool"
+     },
+     {
+      "label": "HIGH",
+      "value": 20,
+      "display": "~20",
+      "color": "accent"
+     }
+    ],
+    "source": "Ohio State / NASA"
+   },
+   "sfx": [
+    {
+     "at": "@twenty",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "roman",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "NASA's Roman telescope is built to find hundreds of them, by watching how their gravity briefly bends and brightens the light of stars behind them.",
+   "params": {
+    "kicker": "NASA ROMAN",
+    "lines": [
+     "HUNDREDS",
+     "OF WANDERERS"
+    ],
+    "accent_line": 0,
+    "backdrop": "stars"
+   }
+  },
+  {
+   "id": "scholz",
+   "type": "cosmos",
+   "music_intensity": 0.65,
+   "transition": "crossfade",
+   "narration": "And visitors do come. About seventy thousand years ago, a small red star called Scholz's star passed under one light year from the Sun, skimming our outer comet cloud.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       0,
+       0.9
+      ]
+     ],
+     [
+      9,
+      [
+       0,
+       0,
+       1.0
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": 0,
+      "y": -200,
+      "r": 70
+     },
+     {
+      "kind": "star",
+      "class": "red_dwarf",
+      "x": [
+       [
+        0,
+        -520
+       ],
+       [
+        10,
+        520
+       ]
+      ],
+      "y": [
+       [
+        0,
+        -650
+       ],
+       [
+        10,
+        -480
+       ]
+      ],
+      "r": 45
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@seventy",
+     "dur": 2.6,
+     "text": "~70,000 YEARS AGO",
+     "style": "label",
+     "y": 1250,
+     "size": 60,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@visitors",
+     "name": "whoosh",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "sims",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "Scientists ran twelve thousand simulations of a star sweeping in closer than a hundred times Earth's distance from the Sun.",
+   "params": {
+    "kicker": "12,000 SIMULATIONS",
+    "lines": [
+     "A STAR",
+     "SWEEPS IN"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@sweeping",
+     "name": "whoosh",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "survive",
+   "type": "cosmos",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "The most likely result? All eight planets survive, just on slightly shifted orbits.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       1.0
+      ]
+     ],
+     [
+      6,
+      [
+       0,
+       -150,
+       1.08
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": 0,
+      "y": -150,
+      "r": 50
+     },
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "r": 10,
+      "orbit": {
+       "cx": 0,
+       "cy": -150,
+       "r": 80,
+       "period": 6,
+       "phase": 0.0,
+       "squash": 0.45
+      },
+      "ghost_orbit": true,
+      "spin": 0.05
+     },
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "r": 14,
+      "orbit": {
+       "cx": 0,
+       "cy": -150,
+       "r": 120,
+       "period": 9,
+       "phase": 1.7,
+       "squash": 0.45
+      },
+      "ghost_orbit": true,
+      "spin": 0.05
+     },
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "r": 16,
+      "orbit": {
+       "cx": 0,
+       "cy": -150,
+       "r": 165,
+       "period": 12,
+       "phase": 3.4,
+       "squash": 0.45
+      },
+      "ghost_orbit": true,
+      "spin": 0.05
+     },
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "r": 12,
+      "orbit": {
+       "cx": 0,
+       "cy": -150,
+       "r": 210,
+       "period": 16,
+       "phase": 5.1,
+       "squash": 0.45
+      },
+      "ghost_orbit": true,
+      "spin": 0.05
+     },
+     {
+      "kind": "planet",
+      "planet": "gas",
+      "r": 34,
+      "orbit": {
+       "cx": 0,
+       "cy": -150,
+       "r": 265,
+       "period": 22,
+       "phase": 6.8,
+       "squash": 0.45
+      },
+      "ghost_orbit": true,
+      "spin": 0.05
+     },
+     {
+      "kind": "planet",
+      "planet": "gas",
+      "r": 30,
+      "orbit": {
+       "cx": 0,
+       "cy": -150,
+       "r": 315,
+       "period": 28,
+       "phase": 8.5,
+       "squash": 0.45
+      },
+      "ghost_orbit": true,
+      "spin": 0.05
+     },
+     {
+      "kind": "planet",
+      "planet": "gas",
+      "r": 22,
+      "orbit": {
+       "cx": 0,
+       "cy": -150,
+       "r": 360,
+       "period": 34,
+       "phase": 10.2,
+       "squash": 0.45
+      },
+      "ghost_orbit": true,
+      "spin": 0.05
+     },
+     {
+      "kind": "planet",
+      "planet": "gas",
+      "r": 21,
+      "orbit": {
+       "cx": 0,
+       "cy": -150,
+       "r": 400,
+       "period": 40,
+       "phase": 11.9,
+       "squash": 0.45
+      },
+      "ghost_orbit": true,
+      "spin": 0.05
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@eight",
+     "dur": 2.6,
+     "text": "ALL 8 SURVIVE",
+     "style": "label",
+     "y": 1300,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@survive",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "A planet is far lighter than a star, so its pull would probably be gentler still. It would sweep past, slip back out, and billions more would keep drifting in the dark.",
+   "params": {
+    "lines": [
+     "BILLIONS",
+     "STILL DRIFTING"
+    ],
+    "accent_line": 0,
+    "backdrop": "none",
+    "size": 96
+   }
+  }
+ ],
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0041-rogue-planet-flyby-short-01"
+}

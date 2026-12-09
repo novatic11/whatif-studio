@@ -460,5 +460,9 @@
   "publish_at": "2026-12-15T18:00:00Z",
   "mode": "scheduled_public",
   "warnings": []
+ },
+ {
+  "at": "2026-12-09T00:53:24+00:00",
+  "msg": "Nothing ready to produce"
  }
 ]

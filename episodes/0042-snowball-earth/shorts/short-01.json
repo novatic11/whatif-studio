@@ -1,0 +1,366 @@
+{
+ "title": "What If Earth Froze Over Completely?",
+ "palette": "deep_space",
+ "music_mood": "mystery",
+ "seed": 142,
+ "meta": {
+  "title": "What If Earth Froze Over Completely?",
+  "summary": "Hundreds of millions of years ago, ice may have reached all the way to the equator. Here's how a frozen planet traps itself, how volcanoes broke it out, and where life may have hidden.",
+  "tags": [
+   "what if",
+   "snowball earth",
+   "ice age",
+   "cryogenian",
+   "earth science",
+   "geology",
+   "climate",
+   "early life",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "Aeon: How the harsh, icy world of Snowball Earth shaped life today",
+   "url": "https://aeon.co/essays/how-the-harsh-icy-world-of-snowball-earth-shaped-life-today"
+  },
+  {
+   "title": "University of Southampton: Volcanoes kick-start life (2016)",
+   "url": "https://southampton.ac.uk/news/2016/04/volcanoes-kick-start-life.page"
+  },
+  {
+   "title": "Hoffman et al. 2017, Snowball Earth climate dynamics and Cryogenian geology-geobiology, Science Advances",
+   "url": "https://knowledge.uchicago.edu/record/10994/files/sciadv.1600983.pdf"
+  },
+  {
+   "title": "Hoffman et al. 1998, A Neoproterozoic Snowball Earth, Science",
+   "url": "https://researchgate.net/profile/Paul-Hoffman-6/publication/234039544_A_Neoproterozoic_Snowball_Earth/links/555c276408ae6aea08173298/A-Neoproterozoic-Snowball-Earth.pdf"
+  },
+  {
+   "title": "Natural History Museum: Early life may have survived Snowball Earth in meltwater ponds (2025)",
+   "url": "https://www.nhm.ac.uk/discover/news/2025/july/early-life-may-have-survived-snowball-earth-in-meltwater-ponds.html"
+  },
+  {
+   "title": "Scientific American: Snowball Earth (Hoffman and Schrag)",
+   "url": "https://www.scientificamerican.com/article/snowball-earth/"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Ice reached the equator at least twice between about 717 and 635 million years ago and stayed for millions of years",
+   "source": 0
+  },
+  {
+   "claim": "A frozen, white Earth reflects rather than absorbs much of the Sun's energy",
+   "source": 1
+  },
+  {
+   "claim": "Volcanic CO2 built up while the planet was frozen; at the younger termination CO2 was about 100 times the present level",
+   "source": 2
+  },
+  {
+   "claim": "With ice covering the land and ocean, rock weathering that normally removes CO2 nearly stopped, so volcanic CO2 accumulated (hypothesis)",
+   "source": 5
+  },
+  {
+   "claim": "The snowball ended when volcanic CO2 built up enough greenhouse warming; cap carbonate rocks over glacial deposits are found worldwide",
+   "source": 3
+  },
+  {
+   "claim": "Meltwater ponds on the ice surface may have sheltered early eukaryotes (hypothesis)",
+   "source": 4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "narration": "Imagine ice creeping out from both poles until it meets at the equator. Every ocean on Earth, sealed under a shell of white. And this really happened.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.95
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -150,
+       1.1
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": 0.05,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.55
+      ],
+      "frozen": [
+       [
+        0,
+        0.0
+       ],
+       [
+        "@equator",
+        1.0,
+        "in_out"
+       ]
+      ],
+      "rot0": 0.8
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@white",
+     "name": "shimmer",
+     "gain": -7
+    },
+    {
+     "at": "@really",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Comment your guess: could anything survive this?",
+   "params": {
+    "lines": [
+     "A FROZEN",
+     "PLANET"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "trap",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "Here's the trap. White ice bounces sunlight back into space, so the colder Earth gets, the more of it freezes.",
+   "params": {
+    "lines": [
+     "MORE ICE",
+     "MORE COLD"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse",
+    "kicker": "THE ICE TRAP"
+   },
+   "sfx": [
+    {
+     "at": "@freezes",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "when",
+   "type": "timeline",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "Between about seven hundred and seventeen and six hundred and thirty five million years ago, ice reached the equator at least twice, and stayed for millions of years.",
+   "params": {
+    "title": "SNOWBALL EARTH",
+    "fit": true,
+    "spacing": 330,
+    "span": [
+     "~717 MILLION YRS AGO",
+     "~635 MILLION YRS AGO"
+    ],
+    "events": [
+     {
+      "at": 0.6,
+      "label": "Ice at equator",
+      "when": "~717 Mya",
+      "color": "cool"
+     },
+     {
+      "at": "@twice",
+      "label": "Again",
+      "when": "~650 Mya",
+      "color": "cool"
+     },
+     {
+      "at": "@millions",
+      "label": "Thaw",
+      "when": "~635 Mya",
+      "color": "accent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "co2",
+   "type": "compare",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "So how did it end? Volcanoes. With rock buried under ice, nothing soaked up their carbon dioxide. One estimate says it climbed to about a hundred times today's level.",
+   "params": {
+    "title": "CARBON DIOXIDE",
+    "mode": "bars",
+    "log": true,
+    "items": [
+     {
+      "label": "Today",
+      "value": 1,
+      "display": "1×",
+      "color": "cool"
+     },
+     {
+      "label": "End of the freeze",
+      "value": 100,
+      "display": "~100×",
+      "color": "warn"
+     }
+    ],
+    "source": "Hoffman et al. 2017, Science Advances",
+    "reveal_at": [
+     0.5,
+     "@hundred"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@Volcanoes",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "melt",
+   "type": "cosmos",
+   "music_intensity": 0.8,
+   "transition": "cut",
+   "narration": "Then the greenhouse won. The ice gave way, and geologists still find odd carbonate rock capping those glacial deposits around the world.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       1.1
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -150,
+       1.0
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": 0.05,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.55
+      ],
+      "frozen": [
+       [
+        0,
+        1.0
+       ],
+       [
+        "@won",
+        1.0
+       ],
+       [
+        "@won+3",
+        0.0,
+        "in_out"
+       ]
+      ],
+      "rot0": 2.0,
+      "atmo": [
+       [
+        0,
+        0.4
+       ],
+       [
+        "@won+3",
+        1.0,
+        "in_out"
+       ]
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@won",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "ponds",
+   "type": "statement",
+   "music_intensity": 0.75,
+   "transition": "crossfade",
+   "narration": "And life? Scientists think some of it may have hidden in shallow meltwater ponds on top of the ice.",
+   "params": {
+    "lines": [
+     "MELTWATER",
+     "PONDS"
+    ],
+    "accent_line": 1,
+    "backdrop": "stars",
+    "kicker": "A REFUGE?"
+   }
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "The ancestors of every plant and animal may have waited out the deep freeze in puddles.",
+   "params": {
+    "lines": [
+     "SAVED BY",
+     "PUDDLES"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ],
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0042-snowball-earth-short-01"
+}

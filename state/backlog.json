@@ -144,20 +144,6 @@
   "added": "2026-12-06"
  },
  {
-  "idea": "What if a rogue planet drifted through the Solar System?",
-  "premise": "NASA-linked estimates suggest the Milky Way may hold far more rogue planets than stars",
-  "angle": "How they're found (microlensing, Roman telescope), and what a close pass would do; needs a primary source on flyby effects",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 3,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-07"
- },
- {
   "idea": "What if you could see ultraviolet like a reindeer?",
   "premise": "Arctic reindeer eyes pass UV light",
   "angle": "Snow, lichen and wolves look different in UV",
@@ -186,48 +172,59 @@
   "added": "2026-12-07"
  },
  {
-  "idea": "What if the Gulf Stream shut down?",
-  "premise": "The Atlantic overturning circulation collapses",
-  "angle": "Colder Europe, shifting monsoons, rising US East Coast seas; what studies say about the risk",
-  "theme": "earth",
+  "idea": "What if the Moon were twice as close?",
+  "premise": "Tides, eclipses and day length with a closer Moon.",
+  "angle": "Tides several times higher; total eclipses every month-ish; distinct from ISS-distance Moon short by being moderate and grounded.",
+  "scores": {
+   "curiosity": 5,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 3,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-09"
+ },
+ {
+  "idea": "What if the Dead Sea dried up completely?",
+  "premise": "The lowest land on Earth losing its water.",
+  "angle": "Sinkholes, salt flats, record low point; real ongoing decline.",
   "scores": {
    "curiosity": 4,
    "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 3,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-09"
+ },
+ {
+  "idea": "What if Earth had no Moon to steady its tilt?",
+  "premise": "Chaotic obliquity like Mars.",
+  "angle": "Climate swings over millions of years; compare Mars tilt chaos.",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 3,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-09"
+ },
+ {
+  "idea": "What if you stood on the surface of Mercury?",
+  "premise": "Scorching days, frozen nights, ice in polar craters.",
+  "angle": "Twist: water ice on the planet closest to the Sun.",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 5,
    "evidence": 5,
    "visual_fit": 4,
    "freshness": 5,
    "advertiser_friendly": 5
   },
-  "added": "2026-12-08"
- },
- {
-  "idea": "What if Earth froze over like Snowball Earth?",
-  "premise": "Ice spreads from the poles to the equator",
-  "angle": "It happened ~700 million years ago; how volcanoes thawed it and life survived",
-  "theme": "earth",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 5,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 4,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-08"
- },
- {
-  "idea": "What if a day were only 19 hours long?",
-  "premise": "Earth spins as fast as it did over a billion years ago",
-  "angle": "The Moon has been slowing us down; tidal braking and the 'boring billion'",
-  "theme": "earth",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 4,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-08"
+  "added": "2026-12-09"
  }
 ]

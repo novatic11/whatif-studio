@@ -1,0 +1,404 @@
+{
+ "title": "What If a Day Lasted Only 19 Hours?",
+ "palette": "violet",
+ "music_mood": "awe",
+ "seed": 144,
+ "meta": {
+  "title": "What If a Day Lasted Only 19 Hours?",
+  "summary": "For about a billion years, Earth's day really was stuck near 19 hours. Scientists think those short days may have held back the oxygen we breathe.",
+  "tags": [
+   "what if",
+   "day length",
+   "earth rotation",
+   "moon",
+   "tides",
+   "oxygen",
+   "great oxidation",
+   "earth science",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "University of Toronto: For a billion years, Earth's day lasted just 19.5 hours (2023)",
+   "url": "https://www.utoronto.ca/news/astrophysicists-reveal-why-earths-day-was-constant-over-billion-years"
+  },
+  {
+   "title": "Eos: Longer days likely boosted Earth's early oxygen",
+   "url": "https://eos.org/articles/longer-days-likely-boosted-earths-early-oxygen"
+  },
+  {
+   "title": "University of Michigan: Rise of oxygen on early Earth linked to changing planetary rotation rate",
+   "url": "https://news.umich.edu/lake-huron-sinkhole-surprise-the-rise-of-oxygen-on-early-earth-linked-to-changing-planetary-rotation-rate"
+  },
+  {
+   "title": "Scientific American: Early Earth's slowing rotation helped oxygen build up",
+   "url": "https://www.scientificamerican.com/article/early-earths-slowing-rotation-helped-oxygen-build-up/"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "From about 2 billion to 600 million years ago Earth's day stayed near 19.5 hours",
+   "source": 0
+  },
+  {
+   "claim": "The Moon's tides gradually slow Earth's rotation, lengthening the day",
+   "source": 0
+  },
+  {
+   "claim": "A Sun-driven atmospheric tide countered the Moon's effect, stalling day length (model study)",
+   "source": 0
+  },
+  {
+   "claim": "Microbial mats from a Lake Huron sinkhole released no oxygen on 12-hour lab days; release increased with days longer than about 16 hours",
+   "source": 1
+  },
+  {
+   "claim": "Researchers proposed that longer days helped oxygen build up on early Earth (hypothesis)",
+   "source": 2
+  },
+  {
+   "claim": "Outside researchers see this as a possible link, not a settled answer",
+   "source": 3
+  },
+  {
+   "claim": "A 19.5-hour day is 4.5 hours shorter than today; a 365-day year of 24-hour days divided into 19.5-hour days gives about 450 days (arithmetic, hypothetical today)",
+   "source": 0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "narration": "Imagine a day just nineteen hours long. For about a billion years, that was real. And those short days may have held back the very air you breathe.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.95
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -150,
+       1.08
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": 0.35,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.55
+      ],
+      "rot0": 1.0
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@nineteen",
+     "dur": 2.4,
+     "text": "19 HOURS",
+     "style": "label",
+     "y": 1420,
+     "size": 72,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@real",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Tap subscribe, then let's find out why.",
+   "params": {
+    "lines": [
+     "SHORT DAYS,",
+     "THIN AIR?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "moon",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "Normally, the Moon's tides act like a brake on Earth's spin, so our days slowly get longer.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       0.7
+      ]
+     ],
+     [
+      6,
+      [
+       0,
+       -200,
+       0.78
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -200,
+      "r": 160,
+      "spin": 0.2,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.55
+      ]
+     },
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "r": 50,
+      "orbit": {
+       "cx": 0,
+       "cy": -200,
+       "r": 400,
+       "period": 12,
+       "phase": 0.4
+      },
+      "ghost_orbit": true,
+      "trail": true,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.55
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@brake",
+     "name": "whoosh",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "stall",
+   "type": "timeline",
+   "music_intensity": 0.65,
+   "transition": "cut",
+   "narration": "But from about two billion years ago until six hundred million years ago, the day stopped growing, stuck near nineteen and a half hours.",
+   "params": {
+    "title": "LENGTH OF A DAY",
+    "fit": true,
+    "spacing": 330,
+    "span": [
+     "~2 BILLION YRS AGO",
+     "TODAY"
+    ],
+    "events": [
+     {
+      "at": "@two",
+      "label": "19.5 h",
+      "when": "2 bn yrs ago",
+      "color": "accent"
+     },
+     {
+      "at": "@six",
+      "label": "Still 19.5 h",
+      "when": "600 M yrs ago",
+      "color": "accent"
+     },
+     {
+      "at": "@half+0.3",
+      "label": "24 h",
+      "when": "today",
+      "color": "cool"
+     }
+    ]
+   }
+  },
+  {
+   "id": "math",
+   "type": "compare",
+   "music_intensity": 0.65,
+   "transition": "crossfade",
+   "narration": "That's four and a half fewer hours every single day. Squeeze our year into days that short, and you'd count about four hundred and fifty sunrises a year.",
+   "params": {
+    "title": "ONE DAY",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Back then",
+      "value": 19.5,
+      "display": "19.5 h",
+      "color": "accent"
+     },
+     {
+      "label": "Today",
+      "value": 24,
+      "display": "24 h",
+      "color": "cool"
+     }
+    ],
+    "source": "University of Toronto, 2023",
+    "reveal_at": [
+     0.4,
+     "@day"
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@fifty",
+     "dur": 2.6,
+     "text": "~450 DAYS A YEAR",
+     "style": "label",
+     "y": 1380,
+     "size": 60,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@sunrises",
+     "name": "shimmer",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "tide",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "Scientists think sunlight heating the air raised its own tide, pushing back against the Moon. A billion year stalemate.",
+   "params": {
+    "lines": [
+     "SUN",
+     "VS MOON"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse",
+    "kicker": "AN ATMOSPHERIC TIDE"
+   },
+   "sfx": [
+    {
+     "at": "@stalemate",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "type": "statement",
+   "music_intensity": 0.72,
+   "transition": "cut",
+   "narration": "Here's the twist. Microbe mats from a Lake Huron sinkhole make oxygen in daylight.",
+   "params": {
+    "kicker": "LAKE HURON SINKHOLE",
+    "lines": [
+     "MICROBE MATS",
+     "MAKE OXYGEN"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@twist",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "mats",
+   "type": "compare",
+   "music_intensity": 0.75,
+   "transition": "cut",
+   "narration": "But in lab tests with twelve hour days, they released none at all. Longer days gave the oxygen time to seep out into the water.",
+   "params": {
+    "title": "OXYGEN RELEASED",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "12-hour day",
+      "value": 0.05,
+      "display": "NONE",
+      "color": "warn"
+     },
+     {
+      "label": "Longer days",
+      "value": 1,
+      "display": "MORE",
+      "color": "cool"
+     }
+    ],
+    "source": "Klatt et al. 2021, Nature Geoscience",
+    "reveal_at": [
+     "@twelve",
+     "@Longer"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@none",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "So every breath you take may owe something to the Moon, patiently stretching our days, one tide at a time.",
+   "params": {
+    "lines": [
+     "THANK THE",
+     "MOON"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ],
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0044-nineteen-hour-day-short-01"
+}

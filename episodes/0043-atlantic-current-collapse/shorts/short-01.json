@@ -1,0 +1,358 @@
+{
+ "title": "What If the Atlantic's Great Current Shut Down?",
+ "palette": "abyss",
+ "music_mood": "tense",
+ "seed": 143,
+ "meta": {
+  "title": "What If the Atlantic's Great Current Shut Down?",
+  "summary": "A huge system of Atlantic currents carries tropical heat north. In climate models, switching it off sends northern Europe's winters plunging and raises the sea along the US East Coast.",
+  "tags": [
+   "what if",
+   "amoc",
+   "gulf stream",
+   "ocean currents",
+   "climate",
+   "europe",
+   "sea level",
+   "earth science",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "Met Office: What is the Atlantic Meridional Overturning Circulation?",
+   "url": "https://metoffice.gov.uk/learning/ocean/amoc"
+  },
+  {
+   "title": "Utrecht University: What will happen to Europe if the Gulf Stream weakens significantly?",
+   "url": "https://www.uu.nl/en/publication/what-will-happen-to-europe-if-the-gulf-stream-weakens-significantly"
+  },
+  {
+   "title": "Carbon Brief: Ocean current 'collapse' could trigger 'profound cooling' in northern Europe",
+   "url": "https://www.carbonbrief.org/ocean-current-collapse-could-trigger-profound-cooling-in-northern-europe-even-with-global-warming/"
+  },
+  {
+   "title": "NOAA Science Council: State of the Science on the AMOC (May 2025)",
+   "url": "https://sciencecouncil.noaa.gov/wp-content/uploads/2025/05/SoS_AMOC_May_2025.pdf"
+  },
+  {
+   "title": "Met Office blog: The AMOC in a changing climate (2024)",
+   "url": "https://www.metoffice.gov.uk/blog/2024/the-atlantic-meridional-overturning-circulation-in-a-changing-climate"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The AMOC is a system of currents carrying warm tropical water north into the North Atlantic, where it cools and sinks and returns south at depth; it keeps Europe milder",
+   "source": 0
+  },
+  {
+   "claim": "In the Utrecht climate model, a collapse cooled London by about 10 C and Bergen by about 15 C on average",
+   "source": 1
+  },
+  {
+   "claim": "Extreme winter cold could fall below -40 C on Norway's west coast after a collapse (model study)",
+   "source": 2
+  },
+  {
+   "claim": "A stronger north-south temperature contrast would likely bring more winter storms",
+   "source": 2
+  },
+  {
+   "claim": "Sea level off Florida is on average about 70 cm lower than off the Bahamas; a weaker Gulf Stream reduces this slope and adds sea level rise on the US East Coast",
+   "source": 3
+  },
+  {
+   "claim": "Models suggest the AMOC will weaken this century; large rapid changes this century are considered very unlikely",
+   "source": 4
+  },
+  {
+   "claim": "Under intermediate warming, collapse cooling would outweigh greenhouse warming in northern European winters (model study)",
+   "source": 2
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "narration": "Imagine the giant Atlantic current that carries tropical heat north just stopping. In one major climate model, London's winters got about ten degrees colder.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.95
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -150,
+       1.12
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": 0.03,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.55
+      ],
+      "rot0": 4.2,
+      "frozen": [
+       [
+        0,
+        0.0
+       ],
+       [
+        "@colder",
+        0.25,
+        "in_out"
+       ]
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@colder",
+     "dur": 2.4,
+     "text": "LONDON: ~10°C COLDER",
+     "style": "label",
+     "y": 1420,
+     "size": 60,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@stopping",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Quick pause: tap like if you've never heard of this.",
+   "params": {
+    "lines": [
+     "THE CURRENT",
+     "STOPS"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "what",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "It's called the AMOC. Warm water flows north near the surface, cools, sinks in the far North Atlantic, and creeps back south along the deep.",
+   "params": {
+    "lines": [
+     "WARM WATER NORTH",
+     "COLD WATER SOUTH"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse",
+    "kicker": "THE AMOC"
+   }
+  },
+  {
+   "id": "cooling",
+   "type": "compare",
+   "music_intensity": 0.65,
+   "transition": "cut",
+   "narration": "In that model, average temperatures in London fell by about ten degrees, and in Bergen, Norway, by about fifteen.",
+   "params": {
+    "title": "AVERAGE COOLING",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "London",
+      "value": 10,
+      "display": "~10°C",
+      "color": "cool"
+     },
+     {
+      "label": "Bergen",
+      "value": 15,
+      "display": "~15°C",
+      "color": "accent"
+     }
+    ],
+    "source": "Utrecht University / KNMI model",
+    "reveal_at": [
+     "@London",
+     "@fifteen"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@fifteen",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "extreme",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "Cold snaps on Norway's coast could drop below minus forty. And a colder north next to a warm south would likely mean stronger winter storms.",
+   "params": {
+    "lines": [
+     "BELOW -40°C"
+    ],
+    "accent_line": 0,
+    "backdrop": "stars",
+    "kicker": "NORWAY'S COAST"
+   },
+   "sfx": [
+    {
+     "at": "@storms",
+     "name": "whoosh",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "sea",
+   "type": "cosmos",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "Across the ocean, the current tilts the sea itself. Off Florida, it sits about seventy centimetres lower than off the Bahamas.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       1.2
+      ]
+     ],
+     [
+      9,
+      [
+       0,
+       -150,
+       1.35
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.55
+      ],
+      "rot0": 4.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@seventy",
+     "dur": 2.6,
+     "text": "~70 CM",
+     "style": "label",
+     "y": 1420,
+     "size": 70,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@tilts",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "coast",
+   "type": "statement",
+   "music_intensity": 0.72,
+   "transition": "cut",
+   "narration": "Weaken the current, and the US East Coast gets extra sea level rise.",
+   "params": {
+    "kicker": "US EAST COAST",
+    "lines": [
+     "EXTRA",
+     "SEA LEVEL RISE"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@rise",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "odds",
+   "type": "statement",
+   "music_intensity": 0.75,
+   "transition": "crossfade",
+   "narration": "The Met Office says a sudden collapse this century is very unlikely, but models do expect the current to weaken.",
+   "params": {
+    "lines": [
+     "UNLIKELY SOON",
+     "WEAKER LATER"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid",
+    "kicker": "WILL IT HAPPEN?"
+   }
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "And here's the twist. In a warming world, northern Europe could end up with colder winters.",
+   "params": {
+    "lines": [
+     "WARMER WORLD,",
+     "COLDER WINTERS"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 92
+   }
+  }
+ ],
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0043-atlantic-current-collapse-short-01"
+}

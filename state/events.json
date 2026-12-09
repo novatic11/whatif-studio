@@ -464,5 +464,32 @@
  {
   "at": "2026-12-09T00:53:24+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-12-09T08:01:17+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0042-snowball-earth/shorts/short-01.json",
+  "video_id": "tuauUcjM4hM",
+  "publish_at": "2026-12-16T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-09T08:03:24+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0043-atlantic-current-collapse/shorts/short-01.json",
+  "video_id": "xyie1qtawV8",
+  "publish_at": "2026-12-16T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-09T08:05:08+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0044-nineteen-hour-day/shorts/short-01.json",
+  "video_id": "yPna0MIDVLY",
+  "publish_at": "2026-12-17T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
  }
 ]

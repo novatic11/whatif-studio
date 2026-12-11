@@ -499,5 +499,32 @@
  {
   "at": "2026-12-11T07:13:08+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-12-11T08:03:27+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0045-stand-on-mercury/shorts/short-01.json",
+  "video_id": "fCJKfGesX5w",
+  "publish_at": "2026-12-17T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-11T08:04:40+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0046-shrink-to-ant/shorts/short-01.json",
+  "video_id": "L-TKaK4ZBnU",
+  "publish_at": "2026-12-18T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-11T08:06:04+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0047-dead-sea-dries/shorts/short-01.json",
+  "video_id": "tZVBRsGGKkY",
+  "publish_at": "2026-12-18T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
  }
 ]

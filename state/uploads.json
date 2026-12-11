@@ -615,5 +615,47 @@
   "uploaded_at": "2026-12-09T08:05:07+00:00",
   "plan_hash": "00ebb0082a69e5ec",
   "warnings": []
+ },
+ "episodes/0045-stand-on-mercury/shorts/short-01.json": {
+  "video_id": "fCJKfGesX5w",
+  "title": "What If You Stood on Mercury?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-17T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 62.6,
+  "uploaded_at": "2026-12-11T08:03:26+00:00",
+  "plan_hash": "c0d26b15226fe9fb",
+  "warnings": []
+ },
+ "episodes/0046-shrink-to-ant/shorts/short-01.json": {
+  "video_id": "L-TKaK4ZBnU",
+  "title": "What If You Shrank to the Size of an Ant?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-18T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Humans",
+  "duration": 62.8,
+  "uploaded_at": "2026-12-11T08:04:40+00:00",
+  "plan_hash": "28be85f2a34d35d8",
+  "warnings": []
+ },
+ "episodes/0047-dead-sea-dries/shorts/short-01.json": {
+  "video_id": "tZVBRsGGKkY",
+  "title": "Could the Dead Sea Dry Up Completely?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-18T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 61.3,
+  "uploaded_at": "2026-12-11T08:06:04+00:00",
+  "plan_hash": "e5a7454907f06657",
+  "warnings": []
  }
 }

@@ -1,0 +1,422 @@
+{
+ "title": "What If You Shrank to the Size of an Ant?",
+ "palette": "verdant",
+ "music_mood": "mystery",
+ "seed": 146,
+ "meta": {
+  "title": "What If You Shrank to the Size of an Ant?",
+  "summary": "At ant size, a fall barely matters, but water and heat become deadly. Scaling physics, as explained by biologist J.B.S. Haldane.",
+  "tags": [
+   "what if",
+   "shrink",
+   "ant size",
+   "square cube law",
+   "surface tension",
+   "scaling",
+   "biology",
+   "physics",
+   "science shorts"
+  ],
+  "playlist": "What If: Humans"
+ },
+ "sources": [
+  {
+   "title": "J.B.S. Haldane, On Being the Right Size (1926), full text",
+   "url": "https://www.cs.utexas.edu/~witchel/380L/papers/right-size.html"
+  },
+  {
+   "title": "Wikipedia: On Being the Right Size",
+   "url": "https://en.wikipedia.org/wiki/On_Being_the_Right_Size"
+  },
+  {
+   "title": "Scientific Reports (2022): Etruscan shrew study",
+   "url": "https://www.nature.com/articles/s41598-022-22320-y"
+  },
+  {
+   "title": "Wikipedia: Etruscan shrew",
+   "url": "https://en.wikipedia.org/wiki/Etruscan_shrew"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Haldane wrote that a mouse dropped down a thousand-yard mine shaft gets a slight shock and walks away, on soft ground",
+   "source": 0
+  },
+  {
+   "claim": "Air resistance scales with surface area while weight scales with volume, so small animals fall more gently",
+   "source": 0
+  },
+  {
+   "claim": "A person leaving a bath carries a film of water weighing roughly a pound (Haldane)",
+   "source": 0
+  },
+  {
+   "claim": "A wet fly has to lift many times its own weight of water; surface tension is as dangerous to insects as gravity to mammals",
+   "source": 0
+  },
+  {
+   "claim": "The essay was published in 1926",
+   "source": 1
+  },
+  {
+   "claim": "The Etruscan shrew has a high surface-to-volume ratio and loses heat easily",
+   "source": 2
+  },
+  {
+   "claim": "The Etruscan shrew eats about 1.5 to 2 times its body weight per day",
+   "source": 3
+  },
+  {
+   "claim": "Haldane: an insect going for a drink is in as great danger as a man leaning out over a precipice",
+   "source": 0
+  },
+  {
+   "claim": "Surface area shrinks more slowly than volume as size decreases, so small bodies lose heat faster",
+   "source": 2
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "narration": "Imagine you shrink to the size of an ant. A few millimeters tall. Suddenly, the rules of your world flip.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 540,
+      "y": [
+       [
+        0,
+        620
+       ],
+       [
+        3.5,
+        820
+       ]
+      ],
+      "size": [
+       [
+        0,
+        720
+       ],
+       [
+        3.5,
+        60
+       ]
+      ],
+      "color": "text",
+      "at": 0
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@millimeters",
+     "dur": 2.4,
+     "text": "~3 MM TALL",
+     "style": "label",
+     "y": 1300,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@shrink",
+     "name": "whoosh",
+     "gain": -6
+    },
+    {
+     "at": "@flip",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Subscribe, then let's see if you'd survive.",
+   "params": {
+    "lines": [
+     "COULD YOU",
+     "SURVIVE?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "fall",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "Good news first. Falling barely matters. Biologist J.B.S. Haldane wrote that a mouse dropped down a deep mine shaft can walk away, if the ground is soft.",
+   "params": {
+    "kicker": "HALDANE, 1926",
+    "lines": [
+     "FALLS",
+     "DON'T HURT"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@walk",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "type": "compare",
+   "music_intensity": 0.62,
+   "transition": "cut",
+   "narration": "Tiny bodies have lots of surface for their weight, so the air slows them down long before they can land hard.",
+   "params": {
+    "title": "SURFACE PER UNIT OF WEIGHT",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "You, now",
+      "value": 1,
+      "display": "1x",
+      "color": "cool"
+     },
+     {
+      "label": "You, 3 mm",
+      "value": 600,
+      "display": "~600x",
+      "color": "accent"
+     }
+    ],
+    "source": "Scaling estimate (1.8 m to 3 mm)",
+    "reveal_at": [
+     0.3,
+     "@surface"
+    ]
+   }
+  },
+  {
+   "id": "water",
+   "type": "figures",
+   "music_intensity": 0.65,
+   "transition": "crossfade",
+   "narration": "Now the bad news. Water becomes a trap. Step out of a bath today, and you carry a film of water weighing about a pound.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 540,
+      "y": 620,
+      "size": 620,
+      "color": "text",
+      "at": 0
+     },
+     {
+      "shape": "raindrop",
+      "x": [
+       [
+        0,
+        300
+       ],
+       [
+        6,
+        330
+       ]
+      ],
+      "y": [
+       [
+        0,
+        380
+       ],
+       [
+        6,
+        560
+       ]
+      ],
+      "size": 90,
+      "color": "cool",
+      "at": "@trap"
+     },
+     {
+      "shape": "raindrop",
+      "x": [
+       [
+        0,
+        780
+       ],
+       [
+        6,
+        760
+       ]
+      ],
+      "y": [
+       [
+        0,
+        340
+       ],
+       [
+        6,
+        520
+       ]
+      ],
+      "size": 70,
+      "color": "cool",
+      "at": "@film"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@pound",
+     "dur": 2.4,
+     "text": "~1 LB OF WATER",
+     "style": "label",
+     "y": 1300,
+     "size": 60,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@bad",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "wet",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "At ant size, like a wet fly, you'd have to haul many times your own weight in water.",
+   "params": {
+    "lines": [
+     "STUCK IN",
+     "A DROP"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse",
+    "kicker": "SURFACE TENSION"
+   },
+   "sfx": [
+    {
+     "at": "@haul",
+     "name": "impact",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "drink",
+   "type": "figures",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "Haldane wrote that for an insect, going for a drink is as dangerous as a man leaning over a cliff.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "beetle",
+      "x": 540,
+      "y": 560,
+      "size": 300,
+      "color": "text",
+      "at": 0,
+      "bob": 8
+     },
+     {
+      "shape": "raindrop",
+      "x": 540,
+      "y": [
+       [
+        0,
+        200
+       ],
+       [
+        5,
+        330
+       ]
+      ],
+      "size": 160,
+      "color": "cool",
+      "at": "@drink"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@cliff",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "heat",
+   "type": "figures",
+   "music_intensity": 0.74,
+   "transition": "crossfade",
+   "narration": "And you'd lose heat fast, because your skin would shrink far less than the body inside it. The tiny Etruscan shrew eats up to twice its body weight every day just to keep running.",
+   "params": {
+    "backdrop": "stars",
+    "title": "HEAT LEAKS AWAY",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 540,
+      "y": 640,
+      "size": 80,
+      "color": "text",
+      "at": 0,
+      "glow": 0.6,
+      "to_color": "warn",
+      "tint_at": "@heat"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@twice",
+     "dur": 2.6,
+     "text": "UP TO 2x ITS WEIGHT IN FOOD, DAILY",
+     "style": "label",
+     "y": 1300,
+     "size": 46,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "So at ant size, a fall from a tabletop? You'd probably be fine. A single raindrop? That's the real danger.",
+   "params": {
+    "lines": [
+     "FEAR THE",
+     "RAINDROP"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ],
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0046-shrink-to-ant-short-01"
+}

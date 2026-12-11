@@ -1,0 +1,321 @@
+{
+ "title": "What If the Dead Sea Dried Up Completely?",
+ "palette": "ember",
+ "music_mood": "tense",
+ "seed": 147,
+ "meta": {
+  "title": "Could the Dead Sea Dry Up Completely?",
+  "summary": "The Dead Sea is falling about a meter a year and thousands of sinkholes have opened on its shores. But its own saltiness may stop it from vanishing.",
+  "tags": [
+   "what if",
+   "dead sea",
+   "sinkholes",
+   "jordan river",
+   "salt lake",
+   "earth science",
+   "water",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "NASA Earth Observatory: The Dead Sea",
+   "url": "https://science.nasa.gov/earth/earth-observatory/the-dead-sea-77592"
+  },
+  {
+   "title": "Yechieli et al. 2016, Sinkhole formation and subsidence along the Dead Sea coast, Hydrogeology Journal",
+   "url": "https://ui.adsabs.harvard.edu/abs/2016HydJ...24..601Y/abstract"
+  },
+  {
+   "title": "Solid Earth Discussions (2019): Dead Sea sinkholes preprint",
+   "url": "https://se.copernicus.org/preprints/se-2019-97/"
+  },
+  {
+   "title": "PBS NOVA: The Death of the Dead Sea",
+   "url": "https://www.pbs.org/wgbh/nova/article/dead-sea-dying"
+  },
+  {
+   "title": "Hebrew University: Thermodynamic constraints on Dead Sea evaporation: can the Dead Sea dry up?",
+   "url": "https://cris.huji.ac.il/en/publications/thermodynamic-constraints-on-dead-sea-evaporation-can-the-dead-se/"
+  },
+  {
+   "title": "Geological Survey of Israel, EGU 2006 abstract: Dead Sea cannot completely desiccate",
+   "url": "https://meetings.copernicus.org/www.cosis.net/abstracts/EGU06/02669/EGU06-J-02669-3.pdf"
+  },
+  {
+   "title": "NASA Earth Observatory: Getting Saltier (2019)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/getting-saltier-145373/"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The Dead Sea's surface lies more than 400 m below sea level, the lowest land on Earth",
+   "source": 0
+  },
+  {
+   "claim": "The lake level has dropped about 1 m per year in recent years",
+   "source": 1
+  },
+  {
+   "claim": "In the 1950s over 420 billion gallons reached the Dead Sea yearly; today about 53 billion",
+   "source": 3
+  },
+  {
+   "claim": "Sinkholes form as fresh groundwater dissolves a buried salt layer after the shoreline retreats",
+   "source": 1
+  },
+  {
+   "claim": "More than 6,000 sinkholes have formed around the Dead Sea",
+   "source": 2
+  },
+  {
+   "claim": "As the brine concentrates, its water activity falls and evaporation slows; models say it will not fully dry under present climate",
+   "source": 4
+  },
+  {
+   "claim": "Lake level is expected to stabilize near -550 m in about 200 years if present conditions persist (projection)",
+   "source": 5
+  },
+  {
+   "claim": "With salt concentration above 30 percent, the water is nearly ten times saltier than the oceans",
+   "source": 6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "narration": "The Dead Sea sits more than four hundred meters below sea level, the lowest shore on Earth. And it's sinking about a meter every year.",
+   "params": {
+    "kicker": "LOWEST SHORE ON EARTH",
+    "lines": [
+     "400+ M",
+     "BELOW SEA LEVEL"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "overlays": [
+    {
+     "at": "@meter",
+     "dur": 2.4,
+     "text": "-1 M PER YEAR",
+     "style": "label",
+     "y": 1300,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@sinking",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Could it vanish completely? Comment your guess.",
+   "params": {
+    "lines": [
+     "GONE",
+     "FOR GOOD?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "salt",
+   "type": "compare",
+   "music_intensity": 0.56,
+   "transition": "crossfade",
+   "narration": "Its water is already nearly ten times saltier than the ocean.",
+   "params": {
+    "title": "SALTINESS",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Ocean",
+      "value": 1,
+      "display": "1x",
+      "color": "cool"
+     },
+     {
+      "label": "Dead Sea",
+      "value": 10,
+      "display": "~10x",
+      "color": "accent"
+     }
+    ],
+    "source": "NASA Earth Observatory",
+    "reveal_at": [
+     0.3,
+     "@ten"
+    ]
+   }
+  },
+  {
+   "id": "rivers",
+   "type": "compare",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "In the nineteen fifties, about four hundred twenty billion gallons of river water flowed in each year. Today, it's closer to fifty three billion.",
+   "params": {
+    "title": "WATER IN, PER YEAR",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "1950s",
+      "value": 420,
+      "display": "420 bn gal",
+      "color": "cool"
+     },
+     {
+      "label": "Today",
+      "value": 53,
+      "display": "53 bn gal",
+      "color": "warn"
+     }
+    ],
+    "source": "PBS NOVA",
+    "reveal_at": [
+     "@fifties",
+     "@Today"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@Today",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "type": "statement",
+   "music_intensity": 0.64,
+   "transition": "cut",
+   "narration": "The Jordan River is dammed and diverted for farms and cities, while the sun keeps boiling the lake away.",
+   "params": {
+    "lines": [
+     "RIVERS",
+     "DIVERTED"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse",
+    "kicker": "JORDAN RIVER"
+   },
+   "sfx": [
+    {
+     "at": "@diverted",
+     "name": "whoosh",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "sinkholes",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "As the shore retreats, fresh groundwater dissolves buried salt, and the ground caves in. More than six thousand sinkholes have opened.",
+   "params": {
+    "kicker": "ALONG THE SHORE",
+    "lines": [
+     "6,000+",
+     "SINKHOLES"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@caves",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "type": "statement",
+   "music_intensity": 0.74,
+   "transition": "cut",
+   "narration": "So will it disappear? Probably not. As it shrinks, the water gets so salty that evaporation slows down. Thick brine clings to its water, so the desert air can pull out less and less.",
+   "params": {
+    "lines": [
+     "SALT SLOWS",
+     "THE LOSS"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@Probably",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "type": "timeline",
+   "music_intensity": 0.78,
+   "transition": "crossfade",
+   "narration": "One projection says it could settle near five hundred fifty meters below sea level, in about two hundred years.",
+   "params": {
+    "title": "LAKE LEVEL",
+    "fit": true,
+    "spacing": 330,
+    "span": [
+     "TODAY",
+     "~200 YEARS"
+    ],
+    "events": [
+     {
+      "at": 0.5,
+      "label": "-430 m",
+      "when": "today",
+      "color": "cool"
+     },
+     {
+      "at": "@fifty",
+      "label": "-550 m",
+      "when": "projected",
+      "color": "accent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "Smaller, saltier, and stubborn. The Dead Sea may be too salty to die.",
+   "params": {
+    "lines": [
+     "TOO SALTY",
+     "TO DIE"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ],
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0047-dead-sea-dries-short-01"
+}

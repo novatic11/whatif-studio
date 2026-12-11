@@ -1,0 +1,463 @@
+{
+ "title": "What If You Stood on Mercury?",
+ "palette": "ember",
+ "music_mood": "awe",
+ "seed": 145,
+ "meta": {
+  "title": "What If You Stood on Mercury?",
+  "summary": "Mercury bakes at 430 C by day and freezes at minus 180 C by night. Yet the planet closest to the Sun appears to hide water ice in its polar craters.",
+  "tags": [
+   "what if",
+   "mercury",
+   "planet mercury",
+   "messenger",
+   "water ice",
+   "solar system",
+   "space",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "sources": [
+  {
+   "title": "NASA Science: Mercury Facts",
+   "url": "https://science.nasa.gov/mercury/facts"
+  },
+  {
+   "title": "NASA NSSDC: Mercury Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+  },
+  {
+   "title": "NASA JPL: NASA Spacecraft Finds New Mercury Water Ice Evidence (2012)",
+   "url": "https://www.jpl.nasa.gov/news/nasa-spacecraft-finds-new-mercury-water-ice-evidence/"
+  },
+  {
+   "title": "MIT News: Scientists discover water ice on Mercury (2012)",
+   "url": "https://news.mit.edu/2012/scientists-discover-water-ice-on-mercury-1129"
+  },
+  {
+   "title": "NASA NSSDC: Mercury/Earth comparison (surface gravity)",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planet_table_ratio.html"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Mercury is the closest planet to the Sun",
+   "source": 0
+  },
+  {
+   "claim": "Daytime surface temperatures can reach about 430 C (800 F)",
+   "source": 0
+  },
+  {
+   "claim": "From Mercury's surface the Sun appears more than three times as large as from Earth",
+   "source": 0
+  },
+  {
+   "claim": "One solar day (sunrise to sunrise) on Mercury lasts 176 Earth days",
+   "source": 0
+  },
+  {
+   "claim": "Mercury's thin exosphere cannot retain heat; night temperatures fall to about -180 C",
+   "source": 1
+  },
+  {
+   "claim": "Because of its 3:2 spin-orbit resonance and elliptical orbit, a visitor might see the Sun rise, stop, move back toward the horizon, and then continue",
+   "source": 0
+  },
+  {
+   "claim": "MESSENGER found strong evidence of water ice in permanently shadowed polar craters",
+   "source": 2
+  },
+  {
+   "claim": "The ice, spread over an area the size of Washington, D.C., would be more than 2 miles thick (estimate)",
+   "source": 2
+  },
+  {
+   "claim": "Multiple independent lines of MESSENGER evidence support polar water ice",
+   "source": 3
+  },
+  {
+   "claim": "Mercury's surface gravity is about 0.38 of Earth's",
+   "source": 1
+  },
+  {
+   "claim": "In most places the ice is buried beneath an unusually dark layer",
+   "source": 2
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "narration": "Step onto Mercury, the closest planet to the Sun. At midday the ground can reach four hundred and thirty degrees Celsius.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.95
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -150,
+       1.08
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": -900,
+      "y": -900,
+      "r": 260
+     },
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "x": 0,
+      "y": -100,
+      "r": 300,
+      "spin": 0.05,
+      "light_dir": [
+       -0.8,
+       -0.2,
+       0.55
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@thirty",
+     "dur": 2.4,
+     "text": "430 \u00b0C",
+     "style": "label",
+     "y": 1420,
+     "size": 80,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@Mercury",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Drop a like, and let's go for a walk.",
+   "params": {
+    "lines": [
+     "HOTTER THAN",
+     "AN OVEN"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "sun",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "Look up, and the Sun looks more than three times bigger than it does from Earth.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -300,
+       0.8
+      ]
+     ],
+     [
+      6,
+      [
+       0,
+       -300,
+       0.9
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": 0,
+      "y": -300,
+      "r": 330
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@three",
+     "dur": 2.4,
+     "text": "3x BIGGER SUN",
+     "style": "label",
+     "y": 1420,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@Sun",
+     "name": "shimmer",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "gravity",
+   "type": "compare",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "Gravity is weak here too. You'd weigh only about thirty eight percent of what you weigh on Earth, so every step would feel springy.",
+   "params": {
+    "title": "YOUR WEIGHT",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Earth",
+      "value": 100,
+      "display": "100%",
+      "color": "cool"
+     },
+     {
+      "label": "Mercury",
+      "value": 38,
+      "display": "38%",
+      "color": "accent"
+     }
+    ],
+    "source": "NASA",
+    "reveal_at": [
+     0.4,
+     "@eight"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@springy",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "day",
+   "type": "compare",
+   "music_intensity": 0.62,
+   "transition": "cut",
+   "narration": "And it barely moves. From one sunrise to the next takes one hundred and seventy six Earth days.",
+   "params": {
+    "title": "ONE SUNRISE TO THE NEXT",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Earth",
+      "value": 1,
+      "display": "1 day",
+      "color": "cool"
+     },
+     {
+      "label": "Mercury",
+      "value": 176,
+      "display": "176 days",
+      "color": "accent"
+     }
+    ],
+    "source": "NASA",
+    "reveal_at": [
+     0.4,
+     "@hundred"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@six",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "type": "statement",
+   "music_intensity": 0.66,
+   "transition": "crossfade",
+   "narration": "When night finally falls, there's almost no air to hold the heat. The ground plunges to minus one hundred and eighty.",
+   "params": {
+    "kicker": "NIGHT SIDE",
+    "lines": [
+     "-180 \u00b0C"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@plunges",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "type": "cosmos",
+   "music_intensity": 0.68,
+   "transition": "cut",
+   "narration": "From some spots, the Sun even rises, stops, slides back toward the horizon, then climbs again.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       0.8
+      ]
+     ],
+     [
+      6,
+      [
+       0,
+       -200,
+       0.8
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": [
+       [
+        0,
+        -500
+       ],
+       [
+        2.2,
+        -150
+       ],
+       [
+        3.6,
+        -300
+       ],
+       [
+        6,
+        200
+       ]
+      ],
+      "y": [
+       [
+        0,
+        200
+       ],
+       [
+        2.2,
+        -250
+       ],
+       [
+        3.6,
+        -120
+       ],
+       [
+        6,
+        -500
+       ]
+      ],
+      "r": 120
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@back",
+     "name": "whoosh",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "type": "statement",
+   "music_intensity": 0.72,
+   "transition": "cut",
+   "narration": "But here's the strangest part. In polar craters that never see sunlight, NASA's MESSENGER found strong evidence of water ice.",
+   "params": {
+    "kicker": "NASA MESSENGER",
+    "lines": [
+     "ICE ON",
+     "MERCURY"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@strangest",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "ice",
+   "type": "statement",
+   "music_intensity": 0.78,
+   "transition": "crossfade",
+   "narration": "By one estimate, enough to cover an area the size of Washington, D.C. more than two miles deep. And most of it seems to be buried under a strange, dark layer.",
+   "params": {
+    "kicker": "ONE ESTIMATE, OVER AN AREA LIKE D.C.",
+    "lines": [
+     "2+ MILES",
+     "OF ICE"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@two",
+     "name": "shimmer",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.85,
+   "transition": "dip",
+   "tail": 0.7,
+   "narration": "The planet closest to the Sun, keeping ice hidden in the dark.",
+   "params": {
+    "lines": [
+     "FIRE AND",
+     "ICE"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ],
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0045-stand-on-mercury-short-01"
+}

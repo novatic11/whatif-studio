@@ -130,20 +130,6 @@
   "added": "2026-12-05"
  },
  {
-  "idea": "What if you shrank to the size of an ant?",
-  "premise": "Scaling laws: falls become harmless, water surface tension becomes a trap, you'd lose heat fast.",
-  "angle": "Square-cube law, surface tension, why ants can carry many times their weight.",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-06"
- },
- {
   "idea": "What if you could see ultraviolet like a reindeer?",
   "premise": "Arctic reindeer eyes pass UV light",
   "angle": "Snow, lichen and wolves look different in UV",
@@ -186,20 +172,6 @@
   "added": "2026-12-09"
  },
  {
-  "idea": "What if the Dead Sea dried up completely?",
-  "premise": "The lowest land on Earth losing its water.",
-  "angle": "Sinkholes, salt flats, record low point; real ongoing decline.",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-09"
- },
- {
   "idea": "What if Earth had no Moon to steady its tilt?",
   "premise": "Chaotic obliquity like Mars.",
   "angle": "Climate swings over millions of years; compare Mars tilt chaos.",
@@ -214,17 +186,48 @@
   "added": "2026-12-09"
  },
  {
-  "idea": "What if you stood on the surface of Mercury?",
-  "premise": "Scorching days, frozen nights, ice in polar craters.",
-  "angle": "Twist: water ice on the planet closest to the Sun.",
+  "idea": "What if the Moon suddenly vanished?",
+  "premise": "No Moon: tides shrink to the Sun's share, nights get darker, Earth's tilt could wander over long times.",
+  "angle": "Tides drop to about a third, nocturnal animals and coral spawning cues lost, long-term tilt instability.",
+  "scores": {
+   "curiosity": 5,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 5,
+   "freshness": 3,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-11",
+  "theme": "Space"
+ },
+ {
+  "idea": "What if you swam in Europa's hidden ocean?",
+  "premise": "A salty ocean under kilometers of ice on Jupiter's moon Europa.",
+  "angle": "More water than all Earth's oceans, radiation on the surface, Europa Clipper's mission.",
   "scores": {
    "curiosity": 4,
-   "payoff": 5,
-   "evidence": 5,
+   "payoff": 4,
+   "evidence": 4,
    "visual_fit": 4,
    "freshness": 5,
    "advertiser_friendly": 5
   },
-  "added": "2026-12-09"
+  "added": "2026-12-11",
+  "theme": "Space"
+ },
+ {
+  "idea": "What if Earth's crust stopped moving?",
+  "premise": "Plate tectonics shut down.",
+  "angle": "Carbon cycle stalls, mountains erode flat, volcanism changes; stagnant-lid planets like Mars and Venus as examples.",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-11",
+  "theme": "Earth"
  }
 ]

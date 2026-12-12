@@ -1,0 +1,423 @@
+{
+ "title": "What If You Swam in Europa's Hidden Ocean?",
+ "palette": "abyss",
+ "music_mood": "awe",
+ "seed": 150,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0050-europa-ocean-short-01",
+ "meta": {
+  "title": "What If You Swam in Europa's Hidden Ocean?",
+  "summary": "Jupiter's moon Europa hides more than twice the water of Earth's oceans under a shell of ice. Here's what you'd pass through on the way down, and why NASA's Europa Clipper is heading there.",
+  "tags": [
+   "what if",
+   "europa",
+   "jupiter",
+   "ocean world",
+   "europa clipper",
+   "nasa",
+   "astrobiology",
+   "space",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "sources": [
+  {
+   "title": "NASA Science: Europa Facts",
+   "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts"
+  },
+  {
+   "title": "NASA JPL (2026): NASA's Juno measures thickness of Europa's ice shell",
+   "url": "https://www.jpl.nasa.gov/news/nasas-juno-measures-thickness-of-europas-ice-shell"
+  },
+  {
+   "title": "The Planetary Society: Europa, Jupiter's possible watery moon",
+   "url": "https://www.planetary.org/worlds/europa"
+  },
+  {
+   "title": "NASA JPL: Radiation maps of Jupiter's moon Europa key to future missions",
+   "url": "https://www.jpl.nasa.gov/news/radiation-maps-of-jupiters-moon-europa-key-to-future-missions/"
+  },
+  {
+   "title": "NOAA Ocean Service: How deep is the ocean?",
+   "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+  },
+  {
+   "title": "NASA Science: Europa Clipper mission",
+   "url": "https://science.nasa.gov/mission/europa-clipper/"
+  },
+  {
+   "title": "NASA Science: Why Europa? Europa up close",
+   "url": "https://science.nasa.gov/mission/europa-clipper/why-europa-europa-up-close"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Europa's ocean is thought to be 60 to 150 km deep and holds about twice as much water as all of Earth's oceans",
+   "source": 0
+  },
+  {
+   "claim": "Average surface temperature is about -160 C",
+   "source": 2
+  },
+  {
+   "claim": "Europa's surface is bombarded by intense radiation from Jupiter's magnetosphere",
+   "source": 3
+  },
+  {
+   "claim": "Juno's microwave data suggest the cold, rigid outer ice layer is about 18 miles (29 km) thick; total shell could be thicker",
+   "source": 1
+  },
+  {
+   "claim": "Earth's deepest point, Challenger Deep, is about 10,935 m (~11 km) deep",
+   "source": 4
+  },
+  {
+   "claim": "Scientists think life there would need water, the right chemistry and an energy source",
+   "source": 6
+  },
+  {
+   "claim": "Europa Clipper launched October 14, 2024 and is due to reach Jupiter in April 2030 to assess whether Europa could support life",
+   "source": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "narration": "Under the ice of Jupiter's moon Europa lies an ocean with more than twice the water of all Earth's seas combined. What if you could swim in it?",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       0.9
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -250,
+       1.08
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "gas",
+      "x": -620,
+      "y": -820,
+      "r": 520,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ]
+     },
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "x": 60,
+      "y": -200,
+      "r": 260,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "label": "EUROPA"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@twice",
+     "dur": 2.6,
+     "text": "2x EARTH'S OCEANS",
+     "style": "label",
+     "y": 1400,
+     "size": 60,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Give this a like if you'd take the plunge.",
+   "params": {
+    "lines": [
+     "TAKE THE",
+     "PLUNGE?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "surface",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "First, you land on the surface. It's around minus one hundred sixty degrees Celsius, and blasted by radiation from Jupiter.",
+   "params": {
+    "kicker": "EUROPA'S SURFACE",
+    "lines": [
+     "-160°C",
+     "+ RADIATION"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@radiation",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "ice",
+   "type": "cutaway",
+   "music_intensity": 0.64,
+   "transition": "crossfade",
+   "narration": "Then you have to get through the ice. NASA's Juno spacecraft recently estimated about thirty kilometers for its cold outer layer alone.",
+   "params": {
+    "planet": "moon",
+    "seed": 7,
+    "x": -40,
+    "y": -300,
+    "r": 350,
+    "camera": [
+     0,
+     -200,
+     1.0
+    ],
+    "wedge": [
+     -90,
+     0
+    ],
+    "wedge_open": [
+     [
+      0,
+      0
+     ],
+     [
+      1.0,
+      1.0,
+      "in_out"
+     ]
+    ],
+    "layers": [
+     {
+      "r": 1.0,
+      "color": [
+       0.82,
+       0.88,
+       0.95
+      ],
+      "label": "ICE SHELL",
+      "label_angle": -85,
+      "label_at": "@ice"
+     },
+     {
+      "r": 0.92,
+      "color": [
+       0.15,
+       0.38,
+       0.72
+      ],
+      "label": "OCEAN",
+      "label_angle": -60,
+      "label_at": 99
+     },
+     {
+      "r": 0.82,
+      "color": [
+       0.45,
+       0.38,
+       0.32
+      ]
+     },
+     {
+      "r": 0.4,
+      "color": [
+       0.62,
+       0.52,
+       0.42
+      ]
+     }
+    ],
+    "marker": {
+     "angle": -45,
+     "s": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "@outer+0.6",
+       0.93,
+       "in_out"
+      ]
+     ],
+     "label": "YOU"
+    }
+   },
+   "overlays": [
+    {
+     "at": "@thirty",
+     "dur": 2.6,
+     "text": "~30 KM OF ICE",
+     "style": "label",
+     "y": 1250,
+     "size": 60,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "depth",
+   "type": "compare",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "Finally, water. Europa's ocean could be sixty to one hundred fifty kilometers deep. Earth's deepest point is about eleven.",
+   "params": {
+    "title": "OCEAN DEPTH",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Earth (deepest)",
+      "value": 11,
+      "display": "~11 km",
+      "color": "cool"
+     },
+     {
+      "label": "Europa",
+      "value": 150,
+      "display": "60-150 km",
+      "color": "accent"
+     }
+    ],
+    "source": "NASA / NOAA",
+    "reveal_at": [
+     "@sixty",
+     "@eleven"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@eleven",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "dark",
+   "type": "ocean_depth",
+   "music_intensity": 0.66,
+   "transition": "crossfade",
+   "narration": "And it's pitch black. No sunlight gets through all that ice, so the only light down here is yours. If anything lives in this ocean, scientists think it would run on chemical energy, not light.",
+   "params": {
+    "depth": [
+     [
+      0,
+      200
+     ],
+     [
+      "@chemical",
+      2500
+     ]
+    ],
+    "view_m": 1500,
+    "snow": 0.4,
+    "probe": {
+     "shape": "light"
+    },
+    "readout": {
+     "kicker": "BELOW THE ICE",
+     "fmt": "{:,.0f} M",
+     "color": "accent"
+    }
+   }
+  },
+  {
+   "id": "clipper",
+   "type": "statement",
+   "music_intensity": 0.72,
+   "transition": "cut",
+   "narration": "NASA's Europa Clipper launched in twenty twenty four. It's due to reach Jupiter in twenty thirty, to find out if this hidden ocean could support life.",
+   "params": {
+    "kicker": "EUROPA CLIPPER",
+    "lines": [
+     "ARRIVES",
+     "2030"
+    ],
+    "accent_line": 1,
+    "backdrop": "stars"
+   },
+   "sfx": [
+    {
+     "at": "@twenty#3",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "cosmos",
+   "music_intensity": 0.62,
+   "transition": "dip",
+   "narration": "So the biggest ocean we know of might not be on Earth at all. It could be hiding under the ice of a moon orbiting Jupiter.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       1.05
+      ]
+     ],
+     [
+      6,
+      [
+       0,
+       -250,
+       0.9
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "x": 0,
+      "y": -250,
+      "r": 280,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

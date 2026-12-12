@@ -101,21 +101,6 @@
   "added": "2026-11-29"
  },
  {
-  "idea": "What if Earth's oxygen doubled?",
-  "premise": "Atmospheric O2 rises from 21% to ~40%",
-  "angle": "Carboniferous high-oxygen era, bigger insects, wildfires burning far more easily",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 4,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-04",
-  "theme": "Earth"
- },
- {
   "idea": "What if you could hear infrasound like an elephant?",
   "premise": "Elephants communicate with rumbles below human hearing.",
   "angle": "Rumbles carrying kilometers, feeling sound through feet, storms and volcanoes you'd 'hear' coming.",
@@ -186,48 +171,48 @@
   "added": "2026-12-09"
  },
  {
-  "idea": "What if the Moon suddenly vanished?",
-  "premise": "No Moon: tides shrink to the Sun's share, nights get darker, Earth's tilt could wander over long times.",
-  "angle": "Tides drop to about a third, nocturnal animals and coral spawning cues lost, long-term tilt instability.",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 5,
-   "freshness": 3,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-11",
-  "theme": "Space"
- },
- {
-  "idea": "What if you swam in Europa's hidden ocean?",
-  "premise": "A salty ocean under kilometers of ice on Jupiter's moon Europa.",
-  "angle": "More water than all Earth's oceans, radiation on the surface, Europa Clipper's mission.",
+  "idea": "What if you stood on Saturn's moon Enceladus?",
+  "premise": "An icy moon spraying its hidden ocean into space through geysers.",
+  "angle": "Cassini flew through the plumes; tiny gravity, ice jets feeding Saturn's E ring.",
+  "theme": "Space",
   "scores": {
    "curiosity": 4,
    "payoff": 4,
-   "evidence": 4,
+   "evidence": 5,
    "visual_fit": 4,
    "freshness": 5,
    "advertiser_friendly": 5
   },
-  "added": "2026-12-11",
-  "theme": "Space"
+  "added": "2026-12-12"
  },
  {
-  "idea": "What if Earth's crust stopped moving?",
-  "premise": "Plate tectonics shut down.",
-  "angle": "Carbon cycle stalls, mountains erode flat, volcanism changes; stagnant-lid planets like Mars and Venus as examples.",
+  "idea": "What if lightning never struck again?",
+  "premise": "No lightning anywhere on Earth.",
+  "angle": "Lightning fixes nitrogen and starts natural fires; what ecosystems would lose.",
+  "theme": "Earth",
   "scores": {
    "curiosity": 4,
    "payoff": 4,
    "evidence": 4,
-   "visual_fit": 4,
+   "visual_fit": 3,
    "freshness": 5,
    "advertiser_friendly": 5
   },
-  "added": "2026-12-11",
-  "theme": "Earth"
+  "added": "2026-12-12"
+ },
+ {
+  "idea": "What if you could run like a cheetah?",
+  "premise": "Human body with a cheetah's sprint.",
+  "angle": "Speed, stride and overheating limits; why sprints last seconds.",
+  "theme": "Humans",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 3,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-12"
  }
 ]

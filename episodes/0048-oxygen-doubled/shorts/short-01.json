@@ -1,0 +1,371 @@
+{
+ "title": "What If Earth's Oxygen Doubled?",
+ "palette": "ember",
+ "music_mood": "tense",
+ "seed": 248,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0048-oxygen-doubled-short-01",
+ "meta": {
+  "title": "What If the Air Had Twice as Much Oxygen?",
+  "summary": "Earth's air is about 21% oxygen. In the Carboniferous it may have reached 35%, when giant insects flew and fires burned more easily. Doubling it would push past every estimate of what forests can survive.",
+  "tags": [
+   "what if",
+   "oxygen",
+   "atmosphere",
+   "carboniferous",
+   "giant insects",
+   "meganeura",
+   "wildfire",
+   "earth science",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "Discover Magazine: Insects of the Oxygeniferous",
+   "url": "https://www.discovermagazine.com/insects-of-the-oxygeniferous-11783"
+  },
+  {
+   "title": "Bangor Daily News (2012): Scientists believe high oxygen levels in Paleozoic era led to super-sized bugs (Clapham & Karr, PNAS)",
+   "url": "https://www.bangordailynews.com/2012/06/04/news/scientists-believe-high-oxygen-levels-in-paleozoic-era-led-to-super-sized-bugs/"
+  },
+  {
+   "title": "BioNumbers (Harvard): Wingspan of Meganeura spp.",
+   "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=113319"
+  },
+  {
+   "title": "Vitali, Belcher, Kaplan & Watson 2022, Increased fire activity under high atmospheric oxygen concentrations is compatible with the presence of forests, Nature Communications",
+   "url": "https://www.nature.com/articles/s41467-022-35081-z"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Oxygen is about 21% of today's atmosphere; a model by Robert Berner estimates about 35% in the Carboniferous",
+   "source": 0
+  },
+  {
+   "claim": "Insects take in oxygen by diffusion through tubes rather than lungs, so higher oxygen may allow larger bodies (hypothesis)",
+   "source": 0
+  },
+  {
+   "claim": "Maximum insect wingspan rose with atmospheric oxygen between about 300 and 150 million years ago",
+   "source": 1
+  },
+  {
+   "claim": "Meganeura had a wingspan of roughly 70 cm, about three times the largest flying insects today",
+   "source": 2
+  },
+  {
+   "claim": "A rise in atmospheric oxygen is likely accompanied by increasing wildfire activity",
+   "source": 3
+  },
+  {
+   "claim": "The upper limit of the fire window is uncertain and could be between 25 and 35% oxygen",
+   "source": 3
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "narration": "What if every breath you took had twice as much oxygen in it? It sounds healthy. It's actually a little terrifying.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       0.92
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -250,
+       1.06
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -250,
+      "r": 300,
+      "spin": 0.03,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "atmo": [
+       [
+        0,
+        0.9
+       ],
+       [
+        "@twice",
+        0.9
+       ],
+       [
+        "@twice+1.0",
+        1.6,
+        "in_out"
+       ]
+      ],
+      "atmo_color": [
+       1.0,
+       0.62,
+       0.3
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@terrifying",
+     "name": "drone_drop",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Leave a like, then take a deep breath.",
+   "params": {
+    "lines": [
+     "TWICE THE",
+     "OXYGEN"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "levels",
+   "type": "compare",
+   "music_intensity": 0.58,
+   "transition": "crossfade",
+   "narration": "Today, oxygen is about twenty one percent of the air. Around three hundred million years ago, one model puts it as high as thirty five. Double today's would be forty two.",
+   "params": {
+    "title": "OXYGEN IN THE AIR",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Today",
+      "value": 21,
+      "display": "21%",
+      "color": "cool"
+     },
+     {
+      "label": "300M yrs ago",
+      "value": 35,
+      "display": "~35%",
+      "color": "accent"
+     },
+     {
+      "label": "Doubled",
+      "value": 42,
+      "display": "42%",
+      "color": "danger"
+     }
+    ],
+    "source": "Berner model, via Discover",
+    "reveal_at": [
+     "@twenty",
+     "@thirty",
+     "@forty"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@forty",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "tubes",
+   "type": "statement",
+   "music_intensity": 0.62,
+   "transition": "cut",
+   "narration": "Insects don't have lungs. Air seeps into their bodies through tiny tubes, so scientists think richer air could let them grow bigger.",
+   "params": {
+    "kicker": "NO LUNGS",
+    "lines": [
+     "BREATHING",
+     "THROUGH TUBES"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@bigger",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "meganeura",
+   "type": "compare",
+   "music_intensity": 0.66,
+   "transition": "crossfade",
+   "narration": "And back then, they did. A dragonfly relative called Meganeura had wings about seventy centimeters across, roughly three times the biggest flying insects alive today.",
+   "params": {
+    "title": "WINGSPAN",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Biggest today",
+      "value": 1,
+      "display": "1x",
+      "color": "cool"
+     },
+     {
+      "label": "Meganeura",
+      "value": 3,
+      "display": "~70 cm (3x)",
+      "color": "accent"
+     }
+    ],
+    "source": "BioNumbers (Harvard)",
+    "reveal_at": [
+     "@seventy",
+     "@three"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@seventy",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "fire",
+   "type": "statement",
+   "music_intensity": 0.72,
+   "transition": "cut",
+   "narration": "But the real change is fire. Research suggests that as oxygen rises, wildfires get more common, because plants catch and burn more easily.",
+   "params": {
+    "kicker": "THE REAL DANGER",
+    "lines": [
+     "MORE",
+     "WILDFIRES"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@fire",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "limit",
+   "type": "cosmos",
+   "music_intensity": 0.76,
+   "transition": "crossfade",
+   "narration": "Scientists think there's an upper limit, somewhere between twenty five and thirty five percent, where fire could start holding forests back. Doubling today's oxygen would push past every estimate.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       1.0
+      ]
+     ],
+     [
+      9,
+      [
+       0,
+       -250,
+       1.12
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -250,
+      "r": 300,
+      "spin": 0.03,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "atmo": [
+       [
+        0,
+        1.0
+       ],
+       [
+        "@past",
+        1.0
+       ],
+       [
+        "@estimate",
+        2.0,
+        "in_out"
+       ]
+      ],
+      "atmo_color": [
+       1.0,
+       0.45,
+       0.15
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@twenty",
+     "dur": 3.0,
+     "text": "LIMIT: 25-35%?",
+     "style": "label",
+     "y": 1300,
+     "size": 60,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.6,
+   "transition": "dip",
+   "narration": "So more oxygen wouldn't make Earth more alive. It would just make it easier to burn.",
+   "params": {
+    "lines": [
+     "EASIER",
+     "TO BURN"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ]
+}

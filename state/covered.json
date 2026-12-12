@@ -26,13 +26,13 @@
  {
   "slug": "0006-human-photosynthesis-short-01",
   "title": "What If Humans Could Photosynthesize?",
-  "premise": "Humans with photosynthetic skin: ~1 m\u00b2 of sun at 4.6% max efficiency gives ~40 kcal/h, ~240 kcal a day vs 2,000 needed; sea slug Elysia chlorotica steals chloroplasts.",
+  "premise": "Humans with photosynthetic skin: ~1 m² of sun at 4.6% max efficiency gives ~40 kcal/h, ~240 kcal a day vs 2,000 needed; sea slug Elysia chlorotica steals chloroplasts.",
   "date": "2026-11-25"
  },
  {
   "slug": "0007-never-slept-short-01",
   "title": "What If You Never Slept Again?",
-  "premise": "Never sleeping: 17-19 h awake \u2248 0.05% BAC on tests, 264-hour 1964 record, sleep widens brain spaces 60% to clear waste (mice), frigatebirds sleep in flight with half a brain.",
+  "premise": "Never sleeping: 17-19 h awake ≈ 0.05% BAC on tests, 264-hour 1964 record, sleep widens brain spaces 60% to clear waste (mice), frigatebirds sleep in flight with half a brain.",
   "date": "2026-11-25"
  },
  {
@@ -274,5 +274,23 @@
   "title": "Could the Dead Sea Dry Up Completely?",
   "premise": "The Dead Sea falls ~1 m a year and sinkholes spread, but rising salinity likely stops it drying completely.",
   "date": "2026-12-11"
+ },
+ {
+  "slug": "0048-oxygen-doubled-short-01",
+  "title": "What If the Air Had Twice as Much Oxygen?",
+  "premise": "O2 from 21% to 42%: Carboniferous giant insects, more wildfires, past the estimated fire limit for forests.",
+  "date": "2026-12-12"
+ },
+ {
+  "slug": "0049-crust-stops-short-01",
+  "title": "What If Earth's Tectonic Plates Stopped Moving?",
+  "premise": "Plate tectonics shuts down: quieter boundaries, eroded mountains, changed carbon cycle, Venus-like stagnant lid.",
+  "date": "2026-12-12"
+ },
+ {
+  "slug": "0050-europa-ocean-short-01",
+  "title": "What If You Swam in Europa's Hidden Ocean?",
+  "premise": "Dive through Europa's radiation-blasted surface, ~30 km ice shell and 60-150 km dark ocean; Europa Clipper arrives 2030.",
+  "date": "2026-12-12"
  }
 ]

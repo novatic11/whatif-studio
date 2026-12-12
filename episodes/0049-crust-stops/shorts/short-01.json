@@ -1,0 +1,395 @@
+{
+ "title": "What If Earth's Crust Stopped Moving?",
+ "palette": "ember",
+ "music_mood": "tense",
+ "seed": 149,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0049-crust-stops-short-01",
+ "meta": {
+  "title": "What If Earth's Tectonic Plates Stopped Moving?",
+  "summary": "Earth's plates creep along about as fast as fingernails grow. If they stopped, mountains would wear down, the carbon cycle would change, and Earth would become a stagnant-lid planet like Venus.",
+  "tags": [
+   "what if",
+   "plate tectonics",
+   "earthquakes",
+   "mountains",
+   "carbon cycle",
+   "venus",
+   "geology",
+   "earth science",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "USGS FAQ: How fast do tectonic plates move?",
+   "url": "https://www.usgs.gov/faqs/how-fast-do-tectonic-plates-move"
+  },
+  {
+   "title": "NOAA Ocean Service: What is plate tectonics?",
+   "url": "https://oceanservice.noaa.gov/facts/tectonics.html"
+  },
+  {
+   "title": "National Geographic (2018): What happens when plate tectonics end?",
+   "url": "https://www.nationalgeographic.com/science/2018/08/news-happens-plate-tectonics-end-earth-mountains-volcanoes-geology"
+  },
+  {
+   "title": "Foley & Smye 2018, Carbon cycling and habitability of Earth-size stagnant lid planets, Astrobiology (arXiv)",
+   "url": "https://arxiv.org/abs/1712.03614"
+  },
+  {
+   "title": "Smithsonian Magazine (2016): Study says Earth's plate tectonics may be just a phase",
+   "url": "https://www.smithsonianmag.com/science-nature/study-says-earths-plate-tectonics-may-be-just-phase-180959705/"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Tectonic plates move at roughly the rate fingernails grow, a few centimeters per year",
+   "source": 0
+  },
+  {
+   "claim": "Earthquakes and volcanoes are concentrated where plates meet",
+   "source": 1
+  },
+  {
+   "claim": "Once mountain building stops, erosion would shave peaks down to hilly plateaus and much of the flattened continents could end up underwater",
+   "source": 2
+  },
+  {
+   "claim": "Plate tectonics drives uplift that enhances weathering and recycles carbon through subduction",
+   "source": 3
+  },
+  {
+   "claim": "Venus has a stagnant lid and a thick carbon dioxide atmosphere",
+   "source": 3
+  },
+  {
+   "claim": "Models suggest stagnant-lid planets could still sustain a temperate carbon cycle, depending on starting carbon",
+   "source": 3
+  },
+  {
+   "claim": "Estimates for when Earth's plate tectonics end range from about 1.45 billion to about 5 billion years",
+   "source": 2
+  },
+  {
+   "claim": "O'Neill et al. model: plate tectonics may be a phase, possibly ending in about five billion years",
+   "source": 4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cutaway",
+   "music_intensity": 0.55,
+   "narration": "Right now, the ground under your feet is drifting a few centimeters a year, about as fast as your fingernails grow. So what if it just stopped?",
+   "params": {
+    "planet": "earth",
+    "seed": 3,
+    "x": -40,
+    "y": -300,
+    "r": 350,
+    "camera": [
+     0,
+     -200,
+     1.0
+    ],
+    "wedge": [
+     -90,
+     0
+    ],
+    "wedge_open": [
+     [
+      0,
+      0
+     ],
+     [
+      1.2,
+      1.0,
+      "in_out"
+     ]
+    ],
+    "layers": [
+     {
+      "r": 1.0,
+      "color": "crust",
+      "label": "PLATES",
+      "label_angle": -80,
+      "label_at": "@drifting"
+     },
+     {
+      "r": 0.93,
+      "color": "mantle"
+     },
+     {
+      "r": 0.55,
+      "color": "outer_core"
+     },
+     {
+      "r": 0.19,
+      "color": "inner_core"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@centimeters",
+     "dur": 2.6,
+     "text": "A FEW CM / YEAR",
+     "style": "label",
+     "y": 1250,
+     "size": 62,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@stopped",
+     "name": "drone_drop",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Tap subscribe, then let's see what happens.",
+   "params": {
+    "lines": [
+     "PLATES",
+     "FROZEN"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "quiet",
+   "type": "statement",
+   "music_intensity": 0.58,
+   "transition": "crossfade",
+   "narration": "At first, it sounds like good news. Earthquakes and volcanoes cluster where plates grind together or pull apart. Those edges would slowly fall quiet.",
+   "params": {
+    "kicker": "PLATE BOUNDARIES",
+    "lines": [
+     "FEWER",
+     "EARTHQUAKES"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@quiet",
+     "name": "shimmer",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "mountains",
+   "type": "statement",
+   "music_intensity": 0.64,
+   "transition": "cut",
+   "narration": "But mountains stay tall because plates keep pushing them up. With no new uplift, wind, rain and ice would grind the peaks down to low hills.",
+   "params": {
+    "kicker": "NO NEW UPLIFT",
+    "lines": [
+     "PEAKS",
+     "WORN DOWN"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   },
+   "sfx": [
+    {
+     "at": "@grind",
+     "name": "whoosh",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "sea",
+   "type": "timeline",
+   "music_intensity": 0.66,
+   "transition": "crossfade",
+   "narration": "Over vast stretches of time, the mountains would be gone, and much of that flattened land could end up underwater.",
+   "params": {
+    "title": "A STILL PLANET",
+    "fit": true,
+    "spacing": 330,
+    "span": [
+     "PLATES STOP",
+     "FAR FUTURE"
+    ],
+    "events": [
+     {
+      "at": 0.6,
+      "label": "Plates stop",
+      "when": "day one",
+      "color": "cool"
+     },
+     {
+      "at": "@mountains",
+      "label": "Peaks erode",
+      "when": "later",
+      "color": "accent"
+     },
+     {
+      "at": "@underwater",
+      "label": "Land floods",
+      "when": "much later",
+      "color": "warn"
+     }
+    ]
+   }
+  },
+  {
+   "id": "carbon",
+   "type": "cutaway",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "Then there's the climate. Moving plates help run Earth's carbon cycle, lifting fresh rock to soak up carbon dioxide and dragging carbon deep underground.",
+   "params": {
+    "planet": "earth",
+    "seed": 3,
+    "x": -40,
+    "y": -300,
+    "r": 350,
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       1.0
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -250,
+       1.12
+      ]
+     ]
+    ],
+    "wedge": [
+     -90,
+     0
+    ],
+    "layers": [
+     {
+      "r": 1.0,
+      "color": "crust",
+      "label": "CARBON IN ROCK",
+      "label_angle": -85,
+      "label_at": "@rock"
+     },
+     {
+      "r": 0.93,
+      "color": "mantle",
+      "label": "CARBON SINKS DEEP",
+      "label_angle": -50,
+      "label_at": "@underground"
+     },
+     {
+      "r": 0.55,
+      "color": "outer_core"
+     },
+     {
+      "r": 0.19,
+      "color": "inner_core"
+     }
+    ]
+   }
+  },
+  {
+   "id": "venus",
+   "type": "cosmos",
+   "music_intensity": 0.76,
+   "transition": "cut",
+   "narration": "Venus has no moving plates. Its crust is one stiff shell, under a crushing carbon dioxide atmosphere.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       0.95
+      ]
+     ],
+     [
+      6,
+      [
+       0,
+       -250,
+       1.08
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "venus",
+      "x": 0,
+      "y": -250,
+      "r": 300,
+      "spin": 0.01,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "label": "VENUS"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@crushing",
+     "name": "impact",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "type": "statement",
+   "music_intensity": 0.68,
+   "transition": "crossfade",
+   "narration": "Still, some models suggest a planet like that could stay livable. And here's the twist: Earth's plates may stop on their own someday, perhaps in one and a half to five billion years.",
+   "params": {
+    "kicker": "ONE DAY, FOR REAL",
+    "lines": [
+     "1.5 TO 5",
+     "BILLION YEARS"
+    ],
+    "accent_line": 0,
+    "backdrop": "stars"
+   }
+  },
+  {
+   "id": "end",
+   "type": "title_card",
+   "music_intensity": 0.6,
+   "transition": "dip",
+   "narration": "Enjoy the shaking while it lasts.",
+   "params": {
+    "lines": [
+     "A RESTLESS",
+     "PLANET"
+    ],
+    "accent_line": 1,
+    "backdrop": "none",
+    "size": 100
+   }
+  }
+ ]
+}

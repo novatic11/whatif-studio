@@ -1,15 +1,15 @@
 {
- "sample_size": 28,
- "updated": "2026-12-11T04:42:28+00:00",
+ "sample_size": 30,
+ "updated": "2026-12-12T04:28:53+00:00",
  "lessons": [
   "Study what the top videos' hooks and first 3 seconds do differently from the bottom ones; apply it to hooks, not topics alone."
  ],
- "median_avg_view_pct": 57.8,
+ "median_avg_view_pct": 54.5,
  "top": [
   {
    "title": "What If Asteroid Apophis Hit Earth in 2029?",
    "avg_view_pct": 84.04,
-   "views": 1480
+   "views": 1481
   },
   {
    "title": "What If Humans Could Photosynthesize?",
@@ -23,8 +23,8 @@
   },
   {
    "title": "What If the Sun Suddenly Disappeared?",
-   "avg_view_pct": 89.49,
-   "views": 1029
+   "avg_view_pct": 66.69,
+   "views": 1020
   },
   {
    "title": "What If You Fell Through a Hole in the Earth?",
@@ -34,9 +34,9 @@
  ],
  "bottom": [
   {
-   "title": "What If Insects Were the Size of Dogs?",
-   "avg_view_pct": 44.97,
-   "views": 63
+   "title": "What If You Dove to the Bottom of the Mariana Trench?",
+   "avg_view_pct": 51.31,
+   "views": 15
   },
   {
    "title": "What If Every Insect Vanished Overnight?",
@@ -50,9 +50,9 @@
   }
  ],
  "theme_avg_view_pct": {
-  "What If: Space": 60.5,
-  "What If: Earth": 78.4,
-  "What If: Life": 33.5,
-  "What If: Humans": 43.6
+  "What If: Space": 57.9,
+  "What If: Earth": 73.0,
+  "What If: Life": 33.2,
+  "What If: Humans": 47.9
  }
 }

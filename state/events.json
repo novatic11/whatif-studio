@@ -530,5 +530,32 @@
  {
   "at": "2026-12-12T07:10:03+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-12-12T08:07:45+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0048-oxygen-doubled/shorts/short-01.json",
+  "video_id": "CF4vo8GwueE",
+  "publish_at": "2026-12-19T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-12T08:11:12+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0049-crust-stops/shorts/short-01.json",
+  "video_id": "EUkgZKCvS64",
+  "publish_at": "2026-12-19T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-12T08:14:23+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0050-europa-ocean/shorts/short-01.json",
+  "video_id": "uI_7L2rKDgo",
+  "publish_at": "2026-12-20T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
  }
 ]

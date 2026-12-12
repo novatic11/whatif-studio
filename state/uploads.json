@@ -657,5 +657,47 @@
   "uploaded_at": "2026-12-11T08:06:04+00:00",
   "plan_hash": "e5a7454907f06657",
   "warnings": []
+ },
+ "episodes/0048-oxygen-doubled/shorts/short-01.json": {
+  "video_id": "CF4vo8GwueE",
+  "title": "What If the Air Had Twice as Much Oxygen?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-19T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 64.2,
+  "uploaded_at": "2026-12-12T08:07:44+00:00",
+  "plan_hash": "2e15db75b53267ea",
+  "warnings": []
+ },
+ "episodes/0049-crust-stops/shorts/short-01.json": {
+  "video_id": "EUkgZKCvS64",
+  "title": "What If Earth's Tectonic Plates Stopped Moving?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-19T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 65.2,
+  "uploaded_at": "2026-12-12T08:11:12+00:00",
+  "plan_hash": "aec8f21bc5e75ac5",
+  "warnings": []
+ },
+ "episodes/0050-europa-ocean/shorts/short-01.json": {
+  "video_id": "uI_7L2rKDgo",
+  "title": "What If You Swam in Europa's Hidden Ocean?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-20T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 63.1,
+  "uploaded_at": "2026-12-12T08:14:22+00:00",
+  "plan_hash": "9c8072282434b2ff",
+  "warnings": []
  }
 }

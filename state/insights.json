@@ -1,10 +1,10 @@
 {
- "sample_size": 32,
- "updated": "2026-12-13T03:15:13+00:00",
+ "sample_size": 34,
+ "updated": "2026-12-14T02:38:16+00:00",
  "lessons": [
   "Study what the top videos' hooks and first 3 seconds do differently from the bottom ones; apply it to hooks, not topics alone."
  ],
- "median_avg_view_pct": 50.5,
+ "median_avg_view_pct": 50.4,
  "top": [
   {
    "title": "What If Asteroid Apophis Hit Earth in 2029?",
@@ -19,7 +19,7 @@
   {
    "title": "What If Earth Had No Tilt?",
    "avg_view_pct": 90.23,
-   "views": 1074
+   "views": 1076
   },
   {
    "title": "What If the Sun Suddenly Disappeared?",
@@ -39,9 +39,9 @@
    "views": 72
   },
   {
-   "title": "What If You Could See Ultraviolet Like a Bee?",
-   "avg_view_pct": 28.16,
-   "views": 47
+   "title": "What If You Stood on Titan, Saturn's Biggest Moon?",
+   "avg_view_pct": 37.12,
+   "views": 24
   },
   {
    "title": "What If You Could Hear Like a Bat?",
@@ -50,9 +50,9 @@
   }
  ],
  "theme_avg_view_pct": {
-  "What If: Space": 57.1,
-  "What If: Earth": 71.9,
-  "What If: Life": 32.2,
-  "What If: Humans": 47.0
+  "What If: Space": 56.0,
+  "What If: Earth": 71.8,
+  "What If: Life": 32.6,
+  "What If: Humans": 45.4
  }
 }

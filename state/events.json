@@ -565,5 +565,31 @@
  {
   "at": "2026-12-14T05:11:36+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-12-14T08:06:13+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0051-earth-twice-big/shorts/short-01.json",
+  "video_id": "JU1Vopn4Pnw",
+  "publish_at": "2026-12-20T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-14T08:07:54+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0052-elephant-hearing/shorts/short-01.json",
+  "video_id": "mX34JKntysw",
+  "publish_at": "2026-12-21T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-14T08:09:33+00:00",
+  "msg": "QC failed (media)",
+  "item": "episodes/0053-no-more-lightning/shorts/short-01.json",
+  "failed": [
+   "black_frames"
+  ]
  }
 ]

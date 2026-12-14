@@ -1,0 +1,389 @@
+{
+ "title": "What If You Could Hear Like an Elephant?",
+ "palette": "ember",
+ "music_mood": "warm",
+ "seed": 152,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0052-elephant-hearing-short-01",
+ "meta": {
+  "title": "What If You Could Hear Like an Elephant?",
+  "summary": "Elephants talk in rumbles so deep that part of each call is below human hearing. Here's how far those rumbles carry, how elephants may feel them through their feet, and the storm they might hear coming.",
+  "tags": [
+   "what if",
+   "elephants",
+   "infrasound",
+   "animal senses",
+   "hearing",
+   "wildlife",
+   "animals",
+   "science shorts"
+  ],
+  "playlist": "What If: Life"
+ },
+ "sources": [
+  {
+   "title": "Cornell Lab of Ornithology, Elephant Listening Project: Elephant Sound",
+   "url": "https://www.birds.cornell.edu/ccb/elephant-listening-project/sound/"
+  },
+  {
+   "title": "University of Toledo, Heffner lab: Elephant audiogram",
+   "url": "https://www.utoledo.edu/al/psychology/research/psychobio/audiograms/elephant2.html"
+  },
+  {
+   "title": "Stanford Medicine (2007): African elephants communicate by ground vibration",
+   "url": "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds"
+  },
+  {
+   "title": "Garstang et al. (2014), Response of African Elephants to Seasonal Changes in Rainfall, PLOS ONE",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4191980"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Part of a typical elephant rumble is below 20 Hz; humans with very good hearing can just barely detect 20 Hz",
+   "source": 0
+  },
+  {
+   "claim": "In tests, an (Asian/Indian) elephant heard tones down to about 16 Hz",
+   "source": 1
+  },
+  {
+   "claim": "Savanna rumble detection range estimated at 4 km, reaching family members across ~50 sq km",
+   "source": 0
+  },
+  {
+   "claim": "Wild elephants distinguished familiar from unfamiliar seismic calls",
+   "source": 2
+  },
+  {
+   "claim": "Rumbles also travel through the ground; researchers think elephants sense these vibrations, possibly through their feet",
+   "source": 2
+  },
+  {
+   "claim": "GPS-tracked elephants in Namibia changed movements when rain fell more than 100 km away; infrasound from storms is a possible trigger",
+   "source": 3
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "figures",
+   "music_intensity": 0.55,
+   "narration": "Elephants talk in rumbles so deep that part of each call is too low for you to hear. What if you had elephant ears?",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "elephant",
+      "x": [
+       [
+        0,
+        520
+       ],
+       [
+        8,
+        560
+       ]
+      ],
+      "y": 640,
+      "size": 640,
+      "color": "accent",
+      "at": 0.2,
+      "bob": 3,
+      "glow": 0.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@low",
+     "dur": 2.6,
+     "text": "TOO LOW FOR YOU",
+     "style": "label",
+     "y": 1050,
+     "size": 60,
+     "color": "danger"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Hit like if you'd want to listen in.",
+   "params": {
+    "lines": [
+     "WANT TO",
+     "LISTEN IN?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "limit",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "People with very good hearing can just barely pick up twenty hertz. In tests, an elephant heard down to about sixteen. That sounds like a small gap, but it's a whole band of sound you've never heard.",
+   "params": {
+    "kicker": "LOWEST PITCH HEARD",
+    "lines": [
+     "YOU: 20 HZ",
+     "ELEPHANT: 16 HZ"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@sixteen",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "distance",
+   "type": "figures",
+   "music_intensity": 0.64,
+   "transition": "cut",
+   "narration": "On the savanna, scientists estimate a rumble can reach family four kilometers away. That's an area of about fifty square kilometers.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "elephant",
+      "x": 260,
+      "y": 640,
+      "size": 360,
+      "color": "accent",
+      "at": 0.2
+     },
+     {
+      "shape": "elephant",
+      "x": 830,
+      "y": 640,
+      "size": 300,
+      "color": "cool",
+      "at": "@family",
+      "flip": true
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@four",
+     "dur": 2.6,
+     "text": "~4 KM",
+     "style": "label",
+     "y": 1000,
+     "size": 72,
+     "color": "accent"
+    },
+    {
+     "at": "@fifty",
+     "dur": 2.6,
+     "text": "~50 KM²",
+     "style": "label",
+     "y": 1120,
+     "size": 60,
+     "color": "danger"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@four",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "feet",
+   "type": "figures",
+   "music_intensity": 0.66,
+   "transition": "crossfade",
+   "narration": "They may even listen with their feet. Rumbles also travel through the ground, and researchers think elephants can sense those vibrations.",
+   "params": {
+    "backdrop": "pulse",
+    "title": "LISTENING THROUGH THE GROUND",
+    "figures": [
+     {
+      "shape": "elephant",
+      "x": 540,
+      "y": 640,
+      "size": 620,
+      "color": "accent",
+      "at": 0.1,
+      "bob": 2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@ground",
+     "dur": 2.6,
+     "text": "SEISMIC SIGNALS",
+     "style": "label",
+     "y": 1050,
+     "size": 60,
+     "color": "cool"
+    }
+   ]
+  },
+  {
+   "id": "callerid",
+   "type": "statement",
+   "music_intensity": 0.66,
+   "transition": "cut",
+   "narration": "Stanford scientists even found wild elephants could tell a family member's call from a stranger's.",
+   "params": {
+    "kicker": "CALLER ID",
+    "lines": [
+     "FAMILY",
+     "OR STRANGER?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "storm",
+   "type": "figures",
+   "music_intensity": 0.72,
+   "transition": "cut",
+   "narration": "In Namibia, tracked elephants changed direction when rain was falling more than a hundred kilometers away.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "bolt",
+      "x": 760,
+      "y": 420,
+      "size": 300,
+      "color": "danger",
+      "at": "@rain",
+      "glow": 0.5
+     },
+     {
+      "shape": "raindrop",
+      "x": 640,
+      "y": 560,
+      "size": 90,
+      "color": "cool",
+      "at": "@rain+0.3"
+     },
+     {
+      "shape": "raindrop",
+      "x": 880,
+      "y": 600,
+      "size": 80,
+      "color": "cool",
+      "at": "@rain+0.5"
+     },
+     {
+      "shape": "elephant",
+      "x": 300,
+      "y": 720,
+      "size": 360,
+      "color": "accent",
+      "at": 0.1
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@hundred",
+     "dur": 2.6,
+     "text": "100+ KM AWAY",
+     "style": "label",
+     "y": 1050,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@hundred",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "One idea is that they heard the storm's deep thunder. Your new ears might come with a built-in weather forecast.",
+   "params": {
+    "kicker": "A POSSIBLE CLUE",
+    "lines": [
+     "DISTANT",
+     "THUNDER"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@thunder",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "figures",
+   "music_intensity": 0.62,
+   "transition": "dip",
+   "narration": "So with elephant ears, a quiet evening on the savanna wouldn't be quiet at all. It would be full of voices, calling to each other across the grass.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "elephant",
+      "x": 220,
+      "y": 660,
+      "size": 300,
+      "color": "accent",
+      "at": 0.2
+     },
+     {
+      "shape": "elephant",
+      "x": 560,
+      "y": 600,
+      "size": 380,
+      "color": "accent",
+      "at": 0.6
+     },
+     {
+      "shape": "elephant",
+      "x": 880,
+      "y": 680,
+      "size": 260,
+      "color": "accent",
+      "at": "@voices",
+      "flip": true
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@voices",
+     "dur": 2.6,
+     "text": "FULL OF VOICES",
+     "style": "label",
+     "y": 1050,
+     "size": 60,
+     "color": "danger"
+    }
+   ]
+  }
+ ]
+}

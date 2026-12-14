@@ -1,0 +1,371 @@
+{
+ "title": "What If Earth Were Twice as Big?",
+ "palette": "deep_space",
+ "music_mood": "awe",
+ "seed": 151,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0051-earth-twice-big-short-01",
+ "meta": {
+  "title": "What If Earth Were Twice as Big?",
+  "summary": "Double Earth's width with the same rock and you get eight times the mass, double the gravity and double the escape speed. One study shows why leaving a world like that by rocket would be brutally hard.",
+  "tags": [
+   "what if",
+   "super earth",
+   "gravity",
+   "escape velocity",
+   "exoplanets",
+   "rockets",
+   "space",
+   "physics",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "sources": [
+  {
+   "title": "Hippke (2018), Spaceflight from Super-Earths is difficult, International Journal of Astrobiology (arXiv)",
+   "url": "https://arxiv.org/abs/1804.04727"
+  },
+  {
+   "title": "Phys.org (2018): Alien spaceflight program: escaping super-Earths",
+   "url": "https://phys.org/news/2018-04-alien-spaceflight-programescaping-super-earths-red.html"
+  },
+  {
+   "title": "NASA: What Was the Saturn V?",
+   "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/"
+  },
+  {
+   "title": "Northwestern University: What's escape velocity?",
+   "url": "https://qrg.northwestern.edu/projects/vss/docs/space-environment/2-whats-escape-velocity.html"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "With the same density, mass scales with radius cubed (8x), and surface gravity GM/r^2 and escape velocity sqrt(2GM/r) both scale with radius (2x)",
+   "source": 3
+  },
+  {
+   "claim": "Earth's escape velocity is about 11.2 km/s",
+   "source": 3
+  },
+  {
+   "claim": "Fuel needed per payload grows exponentially with the required speed; chemical rockets still allow escape from super-Earths up to about 10 Earth masses",
+   "source": 0
+  },
+  {
+   "claim": "For a Kepler-20b-like super-Earth (escape ~27.1 km/s), an Apollo-class mission would need a rocket of ~400,000 t",
+   "source": 1
+  },
+  {
+   "claim": "The fully fueled Saturn V weighed about 2.8 million kg (~2,800 t)",
+   "source": 2
+  },
+  {
+   "claim": "Planets larger than Earth but smaller than Neptune (super-Earths) have been found by astronomers",
+   "source": 0
+  },
+  {
+   "claim": "On super-Earths low air pressures are reached at lower heights because gravity pulls the air down; the paper suggests artificial mountains as launch platforms",
+   "source": 0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "narration": "Imagine waking up on an Earth twice as wide, made of the same rock. It would have eight times the mass, and you'd feel it instantly.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       1.0
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -250,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -250,
+      "r": [
+       [
+        0,
+        160
+       ],
+       [
+        "@twice",
+        160
+       ],
+       [
+        "@twice+1.6",
+        320
+       ]
+      ],
+      "spin": 0.03,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@eight",
+     "dur": 2.6,
+     "text": "8x THE MASS",
+     "style": "label",
+     "y": 1250,
+     "size": 60,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Subscribe if you'd still get out of bed.",
+   "params": {
+    "lines": [
+     "STILL GETTING",
+     "OUT OF BED?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "weight",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "Gravity at the surface would double. Every step, every stair, every jump would feel like carrying a second you on your back.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 420,
+      "y": 640,
+      "size": 560,
+      "color": "text",
+      "at": 0.2
+     },
+     {
+      "shape": "person",
+      "x": 660,
+      "y": 640,
+      "size": 560,
+      "color": "accent",
+      "at": "@second",
+      "glow": 0.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@double",
+     "dur": 2.6,
+     "text": "2x GRAVITY",
+     "style": "label",
+     "y": 1050,
+     "size": 60,
+     "color": "danger"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@double",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "escape",
+   "type": "compare",
+   "music_intensity": 0.66,
+   "transition": "cut",
+   "narration": "Leaving for space gets twice as hard too. Escape speed jumps from about eleven kilometers per second to more than twenty two.",
+   "params": {
+    "title": "ESCAPE SPEED",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Earth",
+      "value": 11.2,
+      "display": "11.2 km/s",
+      "color": "cool"
+     },
+     {
+      "label": "Earth x2",
+      "value": 22.4,
+      "display": "22.4 km/s",
+      "color": "accent"
+     }
+    ],
+    "source": "Escape speed = sqrt(2GM/r)",
+    "reveal_at": [
+     "@eleven",
+     "@twenty"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@twenty",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "fuel",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "That's brutal, because rockets spend most of their fuel lifting fuel. The more speed you need, the faster the fuel bill explodes.",
+   "params": {
+    "kicker": "THE ROCKET PROBLEM",
+    "lines": [
+     "FUEL",
+     "LIFTING FUEL"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   }
+  },
+  {
+   "id": "rocket",
+   "type": "compare",
+   "music_intensity": 0.76,
+   "transition": "cut",
+   "narration": "One study worked out that on a heavier super-Earth, a single Apollo-style Moon trip would need a rocket of about four hundred thousand tonnes. The Saturn V weighed two thousand eight hundred.",
+   "params": {
+    "title": "ROCKET FOR ONE MOON TRIP",
+    "mode": "bars",
+    "log": true,
+    "items": [
+     {
+      "label": "Saturn V (Earth)",
+      "value": 2800,
+      "display": "2,800 t",
+      "color": "cool"
+     },
+     {
+      "label": "Super-Earth",
+      "value": 400000,
+      "display": "~400,000 t",
+      "color": "accent"
+     }
+    ],
+    "source": "NASA; Hippke 2018",
+    "reveal_at": [
+     "@Saturn",
+     "@four"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@four",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "type": "statement",
+   "music_intensity": 0.68,
+   "transition": "crossfade",
+   "narration": "Even the air would hug the ground more tightly, because stronger gravity pulls the atmosphere down. The study's suggestion for launching? Build artificial mountains.",
+   "params": {
+    "kicker": "LAUNCH PAD IDEA",
+    "lines": [
+     "ARTIFICIAL",
+     "MOUNTAINS"
+    ],
+    "accent_line": 1,
+    "backdrop": "stars"
+   },
+   "sfx": [
+    {
+     "at": "@artificial",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "cosmos",
+   "music_intensity": 0.62,
+   "transition": "dip",
+   "narration": "Astronomers have found planets like this, called super-Earths. If anyone lives on one, they might be stuck on the ground, staring at stars they can barely reach.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       1.0
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -250,
+       0.85
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "x": 0,
+      "y": -250,
+      "r": 300,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "atmo": 0.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@called",
+     "dur": 2.6,
+     "text": "SUPER-EARTHS",
+     "style": "label",
+     "y": 1250,
+     "size": 60,
+     "color": "accent"
+    }
+   ]
+  }
+ ]
+}

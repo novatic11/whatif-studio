@@ -1,0 +1,365 @@
+{
+ "title": "What If Lightning Never Struck Again?",
+ "palette": "violet",
+ "music_mood": "mystery",
+ "seed": 153,
+ "format": "vertical",
+ "pace": "fast",
+ "status": "ready",
+ "slug": "0053-no-more-lightning-short-01",
+ "meta": {
+  "title": "What If Lightning Never Struck Again?",
+  "summary": "Lightning hits Earth dozens of times every second. Switch it off and you lose more than storms: forests that need fire, a steady supply of reactive nitrogen, and maybe a clue to how life began.",
+  "tags": [
+   "what if",
+   "lightning",
+   "wildfires",
+   "nitrogen",
+   "origin of life",
+   "weather",
+   "earth science",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "NASA Earthdata: Lightning",
+   "url": "https://www.earthdata.nasa.gov/topics/atmosphere/lightning"
+  },
+  {
+   "title": "Environment and Climate Change Canada: Forest fires and lightning",
+   "url": "https://www.canada.ca/en/environment-climate-change/services/lightning/forest-fires.html"
+  },
+  {
+   "title": "US National Park Service: Wildland fire, lodgepole pine",
+   "url": "https://www.nps.gov/articles/wildland-fire-lodgepole-pine.htm"
+  },
+  {
+   "title": "Schumann & Huntrieser (2007), The global lightning-induced nitrogen oxides source, Atmos. Chem. Phys.",
+   "url": "https://acp.copernicus.org/articles/7/3823/2007/"
+  },
+  {
+   "title": "Yale News (2021): What sparked life on Earth? Perhaps bolts from the blue",
+   "url": "https://news.yale.edu/2021/03/16/what-sparked-life-earth-perhaps-bolts-blue"
+  },
+  {
+   "title": "Hess, Piazolo & Harvey (2021), Lightning strikes as a major facilitator of prebiotic phosphorus reduction on early Earth, Nature Communications",
+   "url": "https://ui.adsabs.harvard.edu/abs/2021NatCo..12.1535H"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Global lightning flash rate ranges from about 35 per second (NH winter) to 55 per second (NH summer)",
+   "source": 0
+  },
+  {
+   "claim": "In Canada, lightning-caused fires are about 45% of all forest fires and about 81% of the area burned",
+   "source": 1
+  },
+  {
+   "claim": "Lodgepole pine cones are sealed with resin that melts in a fire, releasing seeds stored for years",
+   "source": 2
+  },
+  {
+   "claim": "Lightning produces nitrogen oxides; best estimate about 5 (+/-3) Tg of nitrogen per year globally",
+   "source": 3
+  },
+  {
+   "claim": "Lightning strikes can form the phosphorus mineral schreibersite in fulgurites",
+   "source": 4
+  },
+  {
+   "claim": "On early Earth lightning may have produced reduced phosphorus comparable to meteorite delivery",
+   "source": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "narration": "Somewhere on Earth, lightning strikes around forty or fifty times every second. What if, starting right now, it never struck again?",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "bolt",
+      "x": 360,
+      "y": 520,
+      "size": 420,
+      "color": "danger",
+      "at": 0.3,
+      "out": "@never",
+      "glow": 0.6
+     },
+     {
+      "shape": "bolt",
+      "x": 720,
+      "y": 600,
+      "size": 340,
+      "color": "accent",
+      "at": 1.0,
+      "out": "@never",
+      "glow": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@forty",
+     "dur": 2.6,
+     "text": "~40-50 PER SECOND",
+     "style": "label",
+     "y": 1050,
+     "size": 60,
+     "color": "danger"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": "@never",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Comment your guess: what would we miss first?",
+   "params": {
+    "lines": [
+     "WHAT WOULD",
+     "WE MISS?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "fires",
+   "type": "compare",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "At first, it sounds great. In Canada, lightning starts nearly half of all forest fires, and those fires burn most of the land that burns.",
+   "params": {
+    "title": "LIGHTNING FIRES IN CANADA",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Share of fires",
+      "value": 45,
+      "display": "45%",
+      "color": "cool"
+     },
+     {
+      "label": "Share of area burned",
+      "value": 81,
+      "display": "81%",
+      "color": "accent"
+     }
+    ],
+    "source": "Environment and Climate Change Canada",
+    "reveal_at": [
+     "@half",
+     "@most"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@most",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "pines",
+   "type": "figures",
+   "music_intensity": 0.64,
+   "transition": "cut",
+   "narration": "But some forests need fire. Lodgepole pines seal their cones shut with resin. Only the heat of a fire melts it and lets the seeds out.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "pine",
+      "x": 300,
+      "y": 640,
+      "size": 460,
+      "color": [
+       0.3,
+       0.62,
+       0.34
+      ],
+      "at": 0.2
+     },
+     {
+      "shape": "pine",
+      "x": 560,
+      "y": 600,
+      "size": 560,
+      "color": [
+       0.3,
+       0.62,
+       0.34
+      ],
+      "at": 0.4
+     },
+     {
+      "shape": "pine",
+      "x": 820,
+      "y": 660,
+      "size": 420,
+      "color": [
+       0.3,
+       0.62,
+       0.34
+      ],
+      "at": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@resin",
+     "dur": 2.6,
+     "text": "SEALED WITH RESIN",
+     "style": "label",
+     "y": 1050,
+     "size": 60,
+     "color": "danger"
+    }
+   ]
+  },
+  {
+   "id": "nofire",
+   "type": "statement",
+   "music_intensity": 0.66,
+   "transition": "cut",
+   "narration": "Without lightning, many of the fires these forests rely on would never start.",
+   "params": {
+    "kicker": "NO SPARK",
+    "lines": [
+     "FEWER FIRES,",
+     "FEWER NEW PINES"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   }
+  },
+  {
+   "id": "nitrogen",
+   "type": "statement",
+   "music_intensity": 0.68,
+   "transition": "crossfade",
+   "narration": "Lightning is also a chemist. A bolt heats the air so much that nitrogen reacts, forming nitrogen oxides. Roughly five million tonnes of nitrogen a year.",
+   "params": {
+    "kicker": "LIGHTNING'S CHEMISTRY",
+    "lines": [
+     "~5 MILLION",
+     "TONNES OF N / YEAR"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@five",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "origin",
+   "type": "figures",
+   "music_intensity": 0.74,
+   "transition": "cut",
+   "narration": "And the twist: lightning may have helped start life. When it hits rock, it can forge a rare phosphorus mineral. One study estimates early Earth's lightning made about as much as meteorites delivered.",
+   "params": {
+    "backdrop": "pulse",
+    "title": "EARLY EARTH",
+    "figures": [
+     {
+      "shape": "bolt",
+      "x": 540,
+      "y": 560,
+      "size": 520,
+      "color": "danger",
+      "at": "@lightning",
+      "glow": 0.7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@phosphorus",
+     "dur": 2.6,
+     "text": "PHOSPHORUS FOR LIFE",
+     "style": "label",
+     "y": 1050,
+     "size": 60,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@rock",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "cosmos",
+   "music_intensity": 0.62,
+   "transition": "dip",
+   "narration": "A world without lightning would be quieter, and maybe even safer. But without it, life here might never have started at all.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       1.05
+      ]
+     ],
+     [
+      6,
+      [
+       0,
+       -250,
+       0.9
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -250,
+      "r": 280,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

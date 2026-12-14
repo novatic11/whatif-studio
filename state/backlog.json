@@ -1,20 +1,5 @@
 [
  {
-  "idea": "What if Earth were twice as big?",
-  "premise": "Double Earth's radius",
-  "angle": "Gravity, atmosphere, escaping to space gets much harder",
-  "theme": "space",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-25"
- },
- {
   "idea": "What if light were much slower?",
   "premise": "Speed of light at highway speeds",
   "angle": "Relativity effects you could see every day",
@@ -101,20 +86,6 @@
   "added": "2026-11-29"
  },
  {
-  "idea": "What if you could hear infrasound like an elephant?",
-  "premise": "Elephants communicate with rumbles below human hearing.",
-  "angle": "Rumbles carrying kilometers, feeling sound through feet, storms and volcanoes you'd 'hear' coming.",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-05"
- },
- {
   "idea": "What if you could see ultraviolet like a reindeer?",
   "premise": "Arctic reindeer eyes pass UV light",
   "angle": "Snow, lichen and wolves look different in UV",
@@ -186,21 +157,6 @@
   "added": "2026-12-12"
  },
  {
-  "idea": "What if lightning never struck again?",
-  "premise": "No lightning anywhere on Earth.",
-  "angle": "Lightning fixes nitrogen and starts natural fires; what ecosystems would lose.",
-  "theme": "Earth",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-12"
- },
- {
   "idea": "What if you could run like a cheetah?",
   "premise": "Human body with a cheetah's sprint.",
   "angle": "Speed, stride and overheating limits; why sprints last seconds.",
@@ -214,5 +170,47 @@
    "advertiser_friendly": 5
   },
   "added": "2026-12-12"
+ },
+ {
+  "idea": "What if you could see in the dark like a cat?",
+  "premise": "Human eyes with a cat's tapetum and rod density",
+  "angle": "Eyeshine, how much less light cats need, and what you'd trade away (colour, sharp daytime vision).",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-14"
+ },
+ {
+  "idea": "What if Earth had rings like Saturn?",
+  "premise": "A ring system around Earth",
+  "angle": "How the rings would look from different latitudes, ring shadows, and the idea Earth may have had a ring ~466 million years ago.",
+  "scores": {
+   "curiosity": 5,
+   "payoff": 4,
+   "evidence": 3,
+   "visual_fit": 5,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-14"
+ },
+ {
+  "idea": "What if you could smell like a dog?",
+  "premise": "A dog's nose on a human",
+  "angle": "Receptor counts, sniffing mechanics, smelling time (old vs new scent trails).",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 3,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-14"
  }
 ]

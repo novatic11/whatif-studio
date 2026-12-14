@@ -492,10 +492,64 @@ def dinosaur(ctx, layer, t):
     capsule(ctx, -0.14, 0.29, -0.06, 0.31, 0.02)
 
 
+
+def elephant(ctx, layer, t):
+    """African elephant, side view: domed back, big head, hanging trunk, pillar legs.
+    detail = the large ear flap (gently fanning)."""
+    if layer == "base":
+        ctx.new_sub_path()
+        ctx.move_to(-0.44, 0.06)                                    # rump
+        ctx.curve_to(-0.47, -0.10, -0.38, -0.24, -0.20, -0.26)      # back
+        ctx.curve_to(-0.04, -0.28, 0.12, -0.26, 0.20, -0.22)        # shoulders
+        ctx.curve_to(0.26, -0.32, 0.38, -0.34, 0.44, -0.26)         # domed head
+        ctx.curve_to(0.48, -0.20, 0.48, -0.12, 0.46, -0.06)         # forehead
+        sw = 0.02 * math.sin(t * 0.9)
+        ctx.curve_to(0.47, 0.06, 0.50 + sw, 0.18, 0.49 + sw, 0.30)  # trunk front
+        ctx.curve_to(0.49 + sw, 0.33, 0.44 + sw, 0.33, 0.44 + sw, 0.30)  # trunk tip
+        ctx.curve_to(0.43 + sw, 0.18, 0.41, 0.08, 0.38, 0.02)       # trunk back
+        ctx.curve_to(0.34, 0.03, 0.30, 0.06, 0.26, 0.10)            # jaw -> chest
+        ctx.curve_to(0.10, 0.16, -0.24, 0.16, -0.44, 0.06)          # belly
+        ctx.close_path()
+        s = 0.01 * math.sin(t * 1.0)
+        capsule(ctx, 0.20, 0.06, 0.20 + s, 0.40, 0.065)             # front legs
+        capsule(ctx, 0.07, 0.08, 0.07 - s, 0.40, 0.06)
+        capsule(ctx, -0.25, 0.04, -0.25 - s, 0.40, 0.07)            # hind legs
+        capsule(ctx, -0.37, 0.02, -0.37 + s, 0.40, 0.065)
+        capsule(ctx, -0.44, -0.02, -0.49, 0.16, 0.012)              # tail
+    else:
+        f = 0.015 * math.sin(t * 1.4)
+        ctx.new_sub_path()                                          # ear flap
+        ctx.move_to(0.30, -0.24)
+        ctx.curve_to(0.20 - f, -0.27, 0.12 - f, -0.18, 0.13 - f, -0.06)
+        ctx.curve_to(0.14 - f, 0.04, 0.22, 0.10, 0.28, 0.05)
+        ctx.curve_to(0.31, 0.00, 0.31, -0.12, 0.30, -0.24)
+        ctx.close_path()
+
+
+def pine(ctx, layer, t):
+    """Conifer (pine/spruce): three stacked tiers on a short trunk. detail = cones."""
+    sway = 0.01 * math.sin(t * 0.8)
+    if layer == "base":
+        capsule(ctx, 0.0, 0.30, 0.0, 0.48, 0.035)                   # trunk
+        for (top, bot, half) in ((-0.50, -0.12, 0.17), (-0.30, 0.10, 0.24), (-0.08, 0.32, 0.31)):
+            poly(ctx, [(sway, top), (half + sway * 0.5, bot), (-half + sway * 0.5, bot)])
+    else:
+        for (x, y) in ((-0.10, 0.22), (0.12, 0.25), (0.06, 0.0), (-0.08, -0.02)):
+            ellipse(ctx, x, y, 0.022, 0.035)
+
+
+def bolt(ctx, layer, t):
+    """Lightning bolt: a single jagged zig-zag, point down."""
+    if layer != "base":
+        return
+    poly(ctx, [(0.10, -0.50), (-0.20, 0.04), (-0.02, 0.04), (-0.12, 0.50),
+               (0.22, -0.08), (0.04, -0.08), (0.18, -0.50)])
+
+
 SHAPES = {
     "person": person, "head": head, "bee": bee, "butterfly": butterfly, "beetle": beetle,
     "flower": flower, "leaf": leaf, "bird": bird, "dolphin": dolphin, "sea_slug": sea_slug,
     "sun": sun, "axolotl": axolotl, "axolotl_stub": axolotl_stub, "bat": bat, "tardigrade": tardigrade, "tardigrade_tun": tardigrade_tun,
     "sperm_whale": sperm_whale, "bear": bear, "hippo": hippo,
-    "raindrop": raindrop, "dinosaur": dinosaur,
+    "raindrop": raindrop, "elephant": elephant, "pine": pine, "bolt": bolt, "dinosaur": dinosaur,
 }

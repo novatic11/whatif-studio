@@ -618,5 +618,9 @@
   "publish_at": "2026-12-22T18:00:00Z",
   "mode": "scheduled_public",
   "warnings": []
+ },
+ {
+  "at": "2026-12-15T11:35:19+00:00",
+  "msg": "Nothing ready to produce"
  }
 ]

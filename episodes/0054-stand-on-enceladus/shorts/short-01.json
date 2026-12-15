@@ -1,0 +1,475 @@
+{
+ "title": "What If You Stood on Enceladus?",
+ "slug": "0054-stand-on-enceladus-short-01",
+ "format": "vertical",
+ "pace": "fast",
+ "palette": "deep_space",
+ "music_mood": "awe",
+ "seed": 154,
+ "status": "ready",
+ "meta": {
+  "title": "What If You Stood on Saturn's Moon Enceladus?",
+  "summary": "Enceladus is a tiny ice moon that sprays its hidden ocean into space through more than a hundred geysers. Here's what standing on it would be like, and why Cassini's discovery of hydrogen in the spray matters.",
+  "tags": [
+   "what if",
+   "enceladus",
+   "saturn",
+   "moons",
+   "cassini",
+   "geysers",
+   "ocean worlds",
+   "space",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "sources": [
+  {
+   "title": "NASA Science: Enceladus",
+   "url": "https://science.nasa.gov/saturn/moons/enceladus/"
+  },
+  {
+   "title": "The Planetary Society: Enceladus, Saturn's moon with a hidden ocean",
+   "url": "https://www.planetary.org/worlds/enceladus"
+  },
+  {
+   "title": "NASA NSSDCA: Saturnian Satellite Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html"
+  },
+  {
+   "title": "NASA: Enceladus Hydrothermal Activity (Cassini hydrogen detection)",
+   "url": "https://science.nasa.gov/resource/enceladus-hydrothermal-activity/"
+  },
+  {
+   "title": "Waite et al. (2017), Cassini finds molecular hydrogen in the Enceladus plume, Science",
+   "url": "https://sseh.uchicago.edu/doc/Waite_et_al_2017.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Enceladus is about 504 km (roughly 500 km) in diameter and orbits Saturn",
+   "source": 1
+  },
+  {
+   "claim": "Enceladus has a global ocean of liquid water beneath its icy crust and sprays it into space",
+   "source": 0
+  },
+  {
+   "claim": "Enceladus reflects almost all the sunlight that hits it, so its surface is about -201 C",
+   "source": 0
+  },
+  {
+   "claim": "Surface gravity about 0.11 m/s^2 (about 1% of Earth's), from mass 1.08e20 kg and radius 252 km; a 3 m/s jump rises v^2/2g ~ 40 m and stays aloft 2v/g ~ 53 s",
+   "source": 2
+  },
+  {
+   "claim": "More than 100 geysers near the south pole vent ice and water vapor at about 400 m/s",
+   "source": 1
+  },
+  {
+   "claim": "Most plume material falls back as snow; the rest escapes and supplies Saturn's E ring",
+   "source": 0
+  },
+  {
+   "claim": "Cassini detected molecular hydrogen during its deepest plume flyby on 28 Oct 2015, consistent with hydrothermal reactions between hot water and rock on the seafloor; hydrogen could be a chemical energy source for microbes",
+   "source": 3
+  },
+  {
+   "claim": "Hydrogen is about 1 percent of the plume gas",
+   "source": 4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "narration": "Saturn's moon Enceladus is a ball of ice about five hundred kilometers wide, and it's spraying its hidden ocean into space. What if you stood on it?",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       0.85
+      ]
+     ],
+     [
+      9,
+      [
+       0,
+       -250,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "gas",
+      "x": -560,
+      "y": -760,
+      "r": 330,
+      "seed": 4,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "tilt": 0.4,
+      "rings": {
+       "inner": 1.3,
+       "outer": 2.2,
+       "squash": 0.3,
+       "angle": -0.4,
+       "alpha": 0.8
+      }
+     },
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "x": 80,
+      "y": -150,
+      "r": 220,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "label": "ENCELADUS"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@five",
+     "dur": 2.6,
+     "text": "~500 KM WIDE",
+     "style": "label",
+     "y": 1420,
+     "size": 60,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@spraying",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Tap like if you'd make the trip.",
+   "params": {
+    "lines": [
+     "WOULD YOU",
+     "GO?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "cold",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "First, the cold. Enceladus reflects almost all the sunlight that hits it, so the surface sits around minus two hundred degrees Celsius.",
+   "params": {
+    "kicker": "THE SURFACE",
+    "lines": [
+     "-201°C"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@minus",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "jump",
+   "type": "figures",
+   "music_intensity": 0.62,
+   "transition": "cut",
+   "narration": "Gravity here is only about one percent of Earth's. A normal jump would carry you around forty meters up, and you'd hang in the air for nearly a minute.",
+   "params": {
+    "backdrop": "stars",
+    "kicker": "LOW GRAVITY",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 540,
+      "y": [
+       [
+        0,
+        900
+       ],
+       [
+        "@jump",
+        900
+       ],
+       [
+        "@minute",
+        420,
+        "in_out"
+       ]
+      ],
+      "size": 300,
+      "color": "accent",
+      "at": 0.2,
+      "glow": 0.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@one",
+     "dur": 2.6,
+     "text": "~1% OF EARTH'S GRAVITY",
+     "style": "label",
+     "y": 1250,
+     "size": 56,
+     "color": "accent"
+    },
+    {
+     "at": "@forty",
+     "dur": 2.6,
+     "text": "~40 M UP",
+     "style": "label",
+     "y": 1250,
+     "size": 60,
+     "color": "cool"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@jump",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "geysers",
+   "type": "figures",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "Near the south pole, more than a hundred geysers blast ice and water vapor out of cracks in the ground, at around four hundred meters per second.",
+   "params": {
+    "backdrop": "stars",
+    "kicker": "SOUTH POLE",
+    "figures": [
+     {
+      "shape": "geyser",
+      "x": 540,
+      "y": 640,
+      "size": 620,
+      "color": "cool",
+      "at": 0.3,
+      "glow": 0.5
+     },
+     {
+      "shape": "geyser",
+      "x": 230,
+      "y": 760,
+      "size": 380,
+      "color": "cool",
+      "at": "@geysers",
+      "glow": 0.4
+     },
+     {
+      "shape": "geyser",
+      "x": 860,
+      "y": 740,
+      "size": 420,
+      "color": "cool",
+      "at": "@ice",
+      "glow": 0.4,
+      "flip": true
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@hundred",
+     "dur": 2.4,
+     "text": "100+ GEYSERS",
+     "style": "label",
+     "y": 1250,
+     "size": 60,
+     "color": "accent"
+    },
+    {
+     "at": "@four",
+     "dur": 2.6,
+     "text": "~400 M/S",
+     "style": "label",
+     "y": 1250,
+     "size": 60,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@blast",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "ring",
+   "type": "cosmos",
+   "music_intensity": 0.64,
+   "transition": "cut",
+   "narration": "Most of it falls back as snow. The rest escapes into orbit and feeds one of Saturn's rings, the E ring.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -260,
+       1.0
+      ]
+     ],
+     [
+      6,
+      [
+       0,
+       -260,
+       0.85
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "gas",
+      "x": 0,
+      "y": -260,
+      "r": 160,
+      "seed": 4,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "tilt": 0.4,
+      "rings": {
+       "inner": 1.3,
+       "outer": 2.6,
+       "squash": 0.3,
+       "angle": -0.4,
+       "alpha": 0.85,
+       "grow": [
+        [
+         0,
+         0.5
+        ],
+        [
+         "@escapes",
+         0.5
+        ],
+        [
+         "@E",
+         1.0,
+         "in_out"
+        ]
+       ]
+      },
+      "label": "SATURN"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@E",
+     "dur": 2.4,
+     "text": "SATURN'S E RING",
+     "style": "label",
+     "y": 1250,
+     "size": 56,
+     "color": "cool"
+    }
+   ]
+  },
+  {
+   "id": "hydrogen",
+   "type": "statement",
+   "music_intensity": 0.72,
+   "transition": "crossfade",
+   "narration": "In twenty fifteen, NASA's Cassini probe flew through the spray and tasted hydrogen gas, a sign that hot water may be reacting with rock on the seafloor below.",
+   "params": {
+    "kicker": "CASSINI, 2015",
+    "lines": [
+     "HYDROGEN",
+     "IN THE SPRAY"
+    ],
+    "accent_line": 0,
+    "backdrop": "stars"
+   },
+   "sfx": [
+    {
+     "at": "@hydrogen",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "cosmos",
+   "music_intensity": 0.62,
+   "transition": "dip",
+   "narration": "So the snow under your boots may once have been ocean water, from a hidden sea that might have the energy life needs.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       1.05
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -250,
+       0.9
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "x": 0,
+      "y": -250,
+      "r": 280,
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -546,10 +546,56 @@ def bolt(ctx, layer, t):
                (0.22, -0.08), (0.04, -0.08), (0.18, -0.50)])
 
 
+def geyser(ctx, layer, t):
+    """Icy geyser plume rising from a crack in a flat ice surface: a narrow jet that fans out
+    steadily into a soft, scalloped spray, swaying slowly with t. detail = streaks in the jet."""
+    sway = 0.03 * math.sin(t * 0.9)
+    puff = 0.02 * math.sin(t * 1.7)
+    if layer == "base":
+        ctx.move_to(-0.03, 0.42)
+        ctx.curve_to(-0.05, 0.20, -0.12 + sway, -0.05, -0.30 + sway - puff, -0.38)
+        ctx.curve_to(-0.26 + sway, -0.47, -0.17 + sway, -0.50 - puff, -0.10 + sway, -0.47)
+        ctx.curve_to(-0.04 + sway, -0.53, 0.05 + sway, -0.53 - puff, 0.11 + sway, -0.48)
+        ctx.curve_to(0.18 + sway, -0.51, 0.27 + sway, -0.47 + puff, 0.30 + sway + puff, -0.38)
+        ctx.curve_to(0.12 + sway, -0.05, 0.05, 0.20, 0.03, 0.42)
+        ctx.close_path()
+        ctx.new_sub_path()
+        ctx.move_to(-0.46, 0.42)
+        ctx.curve_to(-0.20, 0.38, 0.20, 0.38, 0.46, 0.42)
+        ctx.line_to(0.46, 0.50)
+        ctx.line_to(-0.46, 0.50)
+        ctx.close_path()
+    elif layer == "detail":
+        for dx in (-0.05, 0.0, 0.05):
+            ctx.move_to(dx * 0.3 - 0.006, 0.38)
+            ctx.curve_to(dx * 0.6, 0.1, dx * 1.6 + sway, -0.15, dx * 2.4 + sway - 0.008, -0.32)
+            ctx.line_to(dx * 2.4 + sway + 0.008, -0.32)
+            ctx.curve_to(dx * 1.6 + sway + 0.01, -0.15, dx * 0.6 + 0.01, 0.1, dx * 0.3 + 0.006, 0.38)
+            ctx.close_path()
+            ctx.new_sub_path()
+
+
+def sign(ctx, layer, t):
+    """Road sign: a plain octagon (no lettering) on a thin post. detail = inner border ring."""
+    def octo(r, cy):
+        pts = [(r * math.cos(math.pi / 8 + k * math.pi / 4), cy + r * math.sin(math.pi / 8 + k * math.pi / 4))
+               for k in range(8)]
+        poly(ctx, pts)
+    if layer == "base":
+        octo(0.25, -0.24)
+        ctx.new_sub_path()
+        ctx.rectangle(-0.025, -0.02, 0.05, 0.52)
+    elif layer == "detail":  # thin border ring, one quad per side (sub-paths are filled separately)
+        for k in range(8):
+            a0, a1 = math.pi / 8 + k * math.pi / 4, math.pi / 8 + (k + 1) * math.pi / 4
+            poly(ctx, [(0.22 * math.cos(a0), -0.24 + 0.22 * math.sin(a0)), (0.22 * math.cos(a1), -0.24 + 0.22 * math.sin(a1)),
+                       (0.20 * math.cos(a1), -0.24 + 0.20 * math.sin(a1)), (0.20 * math.cos(a0), -0.24 + 0.20 * math.sin(a0))])
+
+
 SHAPES = {
     "person": person, "head": head, "bee": bee, "butterfly": butterfly, "beetle": beetle,
     "flower": flower, "leaf": leaf, "bird": bird, "dolphin": dolphin, "sea_slug": sea_slug,
     "sun": sun, "axolotl": axolotl, "axolotl_stub": axolotl_stub, "bat": bat, "tardigrade": tardigrade, "tardigrade_tun": tardigrade_tun,
     "sperm_whale": sperm_whale, "bear": bear, "hippo": hippo,
-    "raindrop": raindrop, "elephant": elephant, "pine": pine, "bolt": bolt, "dinosaur": dinosaur,
+    "raindrop": raindrop, "elephant": elephant, "pine": pine, "bolt": bolt, "dinosaur": dinosaur, "geyser": geyser, "sign": sign,
 }

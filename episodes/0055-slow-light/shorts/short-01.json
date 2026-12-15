@@ -1,0 +1,425 @@
+{
+ "title": "What If Light Moved at the Speed of a Car?",
+ "slug": "0055-slow-light-short-01",
+ "format": "vertical",
+ "pace": "fast",
+ "palette": "ember",
+ "music_mood": "mystery",
+ "seed": 155,
+ "status": "ready",
+ "meta": {
+  "title": "What If Light Only Moved at the Speed of a Car?",
+  "summary": "Physicists once slowed light to 17 meters per second inside an ultracold gas. Imagine it moved that slowly everywhere: delayed sunlight, slow clocks and colors that change when you walk.",
+  "tags": [
+   "what if",
+   "speed of light",
+   "slow light",
+   "relativity",
+   "time dilation",
+   "doppler effect",
+   "physics",
+   "science shorts"
+  ],
+  "playlist": "What If: Physics"
+ },
+ "sources": [
+  {
+   "title": "NIST CODATA: speed of light in vacuum",
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c"
+  },
+  {
+   "title": "Hau et al. (1999), Light speed reduction to 17 metres per second in an ultracold atomic gas, Nature 397 (NASA ADS)",
+   "url": "https://ui.adsabs.harvard.edu/abs/1999Natur.397..594V"
+  },
+  {
+   "title": "NASA Space Place: How far away is the Moon?",
+   "url": "https://spaceplace.nasa.gov/moon-distance/en/"
+  },
+  {
+   "title": "NASA Science: Sun facts",
+   "url": "https://science.nasa.gov/sun/facts/"
+  },
+  {
+   "title": "HyperPhysics (Georgia State University): Time dilation",
+   "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Relativ/tdil.html"
+  },
+  {
+   "title": "HyperPhysics (Georgia State University): Relativistic Doppler effect",
+   "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Relativ/reldop2.html"
+  },
+  {
+   "title": "MIT Game Lab: A Slower Speed of Light",
+   "url": "https://gamelab.mit.edu/games/a-slower-speed-of-light/"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Light in vacuum travels 299,792,458 m/s, about 300,000 km per second",
+   "source": 0
+  },
+  {
+   "claim": "In 1999 Hau and colleagues at Harvard slowed light pulses to 17 m/s in an ultracold atomic gas (Bose-Einstein condensate)",
+   "source": 1
+  },
+  {
+   "claim": "At 17 m/s, light crosses 100 m in about 5.9 s (arithmetic)",
+   "source": 1
+  },
+  {
+   "claim": "The Moon is about 384,400 km away: 3.844e8 m / 17 m/s = 2.26e7 s, about 262 days (8.6 months)",
+   "source": 2
+  },
+  {
+   "claim": "The Sun is about 150 million km away and sunlight takes about 8 minutes to reach Earth; at 17 m/s it would take 8.8e9 s, about 280 years",
+   "source": 3
+  },
+  {
+   "claim": "Time dilation factor gamma = 1/sqrt(1 - v^2/c^2); with c = 17 m/s and v = 15 m/s (54 km/h), gamma = 2.1, so the moving clock ticks about half as fast",
+   "source": 4
+  },
+  {
+   "claim": "Relativistic Doppler: approaching at 4 m/s with c = 17 m/s shortens wavelengths by a factor of 1.27 (700 nm red to about 550 nm green); at 2 m/s by 1.13 (toward orange)",
+   "source": 5
+  },
+  {
+   "claim": "MIT's game A Slower Speed of Light lets players experience relativistic effects such as Doppler colour shifts and time dilation as the speed of light approaches walking speed",
+   "source": 6
+  },
+  {
+   "claim": "Time dilation and the relativistic Doppler effect apply at all speeds; at everyday speeds v/c is tiny so the effects are far too small to notice",
+   "source": 4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "narration": "Light is the fastest thing in the universe, about three hundred thousand kilometers every second. What if it crawled along at the speed of a car in town?",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       0.9
+      ]
+     ],
+     [
+      9,
+      [
+       0,
+       -250,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": -380,
+      "y": -620,
+      "r": 170
+     },
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 220,
+      "y": -120,
+      "r": 190,
+      "spin": 0.03,
+      "light_dir": [
+       -0.7,
+       -0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@three",
+     "dur": 2.6,
+     "text": "~300,000 KM/S",
+     "style": "label",
+     "y": 1300,
+     "size": 60,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@crawled",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Subscribe so you don't miss the next one.",
+   "params": {
+    "lines": [
+     "SLOW",
+     "LIGHT?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "lab",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "This isn't pure fantasy. In nineteen ninety nine, physicists at Harvard slowed a pulse of light to seventeen meters per second, inside an ultracold cloud of atoms.",
+   "params": {
+    "kicker": "HARVARD, 1999",
+    "lines": [
+     "17 M/S"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@seventeen",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "wave",
+   "type": "figures",
+   "music_intensity": 0.62,
+   "transition": "cut",
+   "narration": "Now imagine light moved that slowly everywhere. A friend waves at you from the far end of a football field. You'd see it about six seconds late.",
+   "params": {
+    "backdrop": "none",
+    "kicker": "100 METERS AWAY",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 250,
+      "y": 820,
+      "size": 380,
+      "color": "accent",
+      "at": 0.2,
+      "glow": 0.3,
+      "label": "YOU"
+     },
+     {
+      "shape": "person",
+      "x": 840,
+      "y": 700,
+      "size": 170,
+      "color": "cool",
+      "at": "@friend",
+      "glow": 0.3,
+      "bob": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@six",
+     "dur": 2.6,
+     "text": "~6 S DELAY",
+     "style": "label",
+     "y": 1250,
+     "size": 60,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@six",
+     "name": "tick",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "type": "compare",
+   "music_intensity": 0.68,
+   "transition": "crossfade",
+   "narration": "Moonlight would take about eight and a half months to reach you. Sunlight, which takes eight minutes today, would need almost three hundred years.",
+   "params": {
+    "title": "LIGHT'S TRAVEL TIME",
+    "mode": "bars",
+    "log": true,
+    "items": [
+     {
+      "label": "From the Moon",
+      "value": 262,
+      "display": "~8.6 months",
+      "color": "cool"
+     },
+     {
+      "label": "From the Sun",
+      "value": 102000,
+      "display": "~280 years",
+      "color": "accent"
+     }
+    ],
+    "source": "NASA distances, light at 17 m/s",
+    "reveal_at": [
+     "@Moonlight",
+     "@Sunlight"
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@three",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "clock",
+   "type": "statement",
+   "music_intensity": 0.72,
+   "transition": "cut",
+   "narration": "Then Einstein kicks in. A cyclist racing past at fifty four kilometers an hour would be so close to light speed that their watch would tick about half as fast as yours.",
+   "params": {
+    "kicker": "TIME DILATION",
+    "lines": [
+     "THEIR CLOCK:",
+     "HALF SPEED"
+    ],
+    "accent_line": 1,
+    "backdrop": "stars"
+   },
+   "sfx": [
+    {
+     "at": "@half",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "color",
+   "type": "figures",
+   "music_intensity": 0.66,
+   "transition": "crossfade",
+   "narration": "And colors would change as you move. Walk toward a red light and it shifts toward orange. Jog toward it, and it turns green.",
+   "params": {
+    "backdrop": "stars",
+    "kicker": "DOPPLER SHIFT",
+    "figures": [
+     {
+      "shape": "sign",
+      "x": 540,
+      "y": [
+       [
+        0,
+        720
+       ],
+       [
+        "@Jog",
+        760,
+        "in_out"
+       ]
+      ],
+      "size": [
+       [
+        0,
+        420
+       ],
+       [
+        "@Jog+1.5",
+        560,
+        "in_out"
+       ]
+      ],
+      "color": [
+       0.86,
+       0.14,
+       0.12
+      ],
+      "at": 0.2,
+      "glow": 0.5,
+      "to_color": [
+       0.98,
+       0.55,
+       0.12
+      ],
+      "tint_at": "@orange",
+      "tint_dur": 0.8
+     },
+     {
+      "shape": "sign",
+      "x": 540,
+      "y": [
+       [
+        0,
+        720
+       ],
+       [
+        "@Jog",
+        760,
+        "in_out"
+       ]
+      ],
+      "size": [
+       [
+        0,
+        420
+       ],
+       [
+        "@Jog+1.5",
+        560,
+        "in_out"
+       ]
+      ],
+      "color": [
+       0.2,
+       0.82,
+       0.35
+      ],
+      "at": "@green",
+      "glow": 0.5
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@green",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "dip",
+   "narration": "Here's the twist: all of this already happens in our universe. Every clock and color shifts the same way. We just move far too slowly to notice.",
+   "params": {
+    "kicker": "THE TWIST",
+    "lines": [
+     "IT'S ALREADY",
+     "HAPPENING"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@twist",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

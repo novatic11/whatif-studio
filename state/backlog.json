@@ -1,20 +1,5 @@
 [
  {
-  "idea": "What if light were much slower?",
-  "premise": "Speed of light at highway speeds",
-  "angle": "Relativity effects you could see every day",
-  "theme": "physics",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 5,
-   "evidence": 3,
-   "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-25"
- },
- {
   "idea": "What if Earth had two moons?",
   "premise": "A second moon joins ours.",
   "angle": "Tides, eclipses, orbital stability, and the hypothesis Earth once had a second moon.",
@@ -142,21 +127,6 @@
   "added": "2026-12-09"
  },
  {
-  "idea": "What if you stood on Saturn's moon Enceladus?",
-  "premise": "An icy moon spraying its hidden ocean into space through geysers.",
-  "angle": "Cassini flew through the plumes; tiny gravity, ice jets feeding Saturn's E ring.",
-  "theme": "Space",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 5,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-12"
- },
- {
   "idea": "What if you could run like a cheetah?",
   "premise": "Human body with a cheetah's sprint.",
   "angle": "Speed, stride and overheating limits; why sprints last seconds.",
@@ -186,20 +156,6 @@
   "added": "2026-12-14"
  },
  {
-  "idea": "What if Earth had rings like Saturn?",
-  "premise": "A ring system around Earth",
-  "angle": "How the rings would look from different latitudes, ring shadows, and the idea Earth may have had a ring ~466 million years ago.",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 4,
-   "evidence": 3,
-   "visual_fit": 5,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-14"
- },
- {
   "idea": "What if you could smell like a dog?",
   "premise": "A dog's nose on a human",
   "angle": "Receptor counts, sniffing mechanics, smelling time (old vs new scent trails).",
@@ -212,5 +168,50 @@
    "advertiser_friendly": 5
   },
   "added": "2026-12-14"
+ },
+ {
+  "idea": "What if you could hold your breath like a Weddell seal?",
+  "premise": "Weddell seals dive for over an hour on one breath.",
+  "angle": "Myoglobin-rich muscles, blood storage, slowed heart; what a human would need.",
+  "theme": "Life",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 3,
+   "freshness": 4,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "idea": "What if Earth's ozone layer vanished?",
+  "premise": "No ozone shield against UV-C and UV-B.",
+  "angle": "Montreal Protocol success story; what UV would do to plankton and skin; ozone recovery timeline.",
+  "theme": "Earth",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 5,
+   "visual_fit": 3,
+   "freshness": 5,
+   "advertiser_friendly": 4
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "idea": "What if sound traveled as fast as light?",
+  "premise": "Thunder arrives with the flash; echoes vanish.",
+  "angle": "Physics of sound speed in air, why we hear thunder late, bat and dolphin echolocation impossible.",
+  "theme": "physics",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 3,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-15"
  }
 ]

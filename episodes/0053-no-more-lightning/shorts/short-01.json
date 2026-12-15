@@ -90,7 +90,7 @@
       "size": 420,
       "color": "danger",
       "at": 0.3,
-      "out": "@never",
+      "out": "@again+0.55",
       "glow": 0.6
      },
      {
@@ -100,7 +100,7 @@
       "size": 340,
       "color": "accent",
       "at": 1.0,
-      "out": "@never",
+      "out": "@again+0.55",
       "glow": 0.6
      }
     ]

@@ -727,5 +727,47 @@
   "uploaded_at": "2026-12-14T08:07:53+00:00",
   "plan_hash": "5aa72b305639c0b7",
   "warnings": []
+ },
+ "episodes/0053-no-more-lightning/shorts/short-01.json": {
+  "video_id": "nnXE3nu5XnU",
+  "title": "What If Lightning Never Struck Again?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-21T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 60.9,
+  "uploaded_at": "2026-12-15T08:03:35+00:00",
+  "plan_hash": "c6f685af6e3b5a42",
+  "warnings": []
+ },
+ "episodes/0054-stand-on-enceladus/shorts/short-01.json": {
+  "video_id": "uanZ7hs4IvU",
+  "title": "What If You Stood on Saturn's Moon Enceladus?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-22T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 61.6,
+  "uploaded_at": "2026-12-15T08:05:38+00:00",
+  "plan_hash": "652931d6a2dc1f1b",
+  "warnings": []
+ },
+ "episodes/0055-slow-light/shorts/short-01.json": {
+  "video_id": "nIsKJN141QQ",
+  "title": "What If Light Only Moved at the Speed of a Car?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-22T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Physics",
+  "duration": 64.4,
+  "uploaded_at": "2026-12-15T08:07:19+00:00",
+  "plan_hash": "cc5a6f03f39e48ee",
+  "warnings": []
  }
 }

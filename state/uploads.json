@@ -769,5 +769,33 @@
   "uploaded_at": "2026-12-15T08:07:19+00:00",
   "plan_hash": "cc5a6f03f39e48ee",
   "warnings": []
+ },
+ "episodes/0056-ozone-vanished/shorts/short-01.json": {
+  "video_id": "yanRcT_17jE",
+  "title": "What If Earth's Ozone Layer Vanished?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-23T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 62.4,
+  "uploaded_at": "2026-12-16T08:03:09+00:00",
+  "plan_hash": "1bfd1f7e45029505",
+  "warnings": []
+ },
+ "episodes/0057-sun-stands-still/shorts/short-01.json": {
+  "video_id": "mnQxyEyrQ30",
+  "title": "What If One Side of Earth Always Faced the Sun?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-23T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 62.1,
+  "uploaded_at": "2026-12-16T08:05:04+00:00",
+  "plan_hash": "200f20a5a27ef33e",
+  "warnings": []
  }
 }

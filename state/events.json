@@ -626,5 +626,23 @@
  {
   "at": "2026-12-16T07:05:04+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-12-16T08:03:10+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0056-ozone-vanished/shorts/short-01.json",
+  "video_id": "yanRcT_17jE",
+  "publish_at": "2026-12-23T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-16T08:05:04+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0057-sun-stands-still/shorts/short-01.json",
+  "video_id": "mnQxyEyrQ30",
+  "publish_at": "2026-12-23T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
  }
 ]

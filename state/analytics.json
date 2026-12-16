@@ -182,6 +182,16 @@
      "subscribersGained": 2,
      "likes": 8,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 364,
+     "estimatedMinutesWatched": 127,
+     "averageViewDuration": 36,
+     "averageViewPercentage": 59.56,
+     "subscribersGained": 2,
+     "likes": 8,
+     "shares": 0
     }
    ],
    "title": "What If the Sun Became a Black Hole?",
@@ -353,6 +363,16 @@
      "subscribersGained": 1,
      "likes": 10,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 101,
+     "estimatedMinutesWatched": 40,
+     "averageViewDuration": 41,
+     "averageViewPercentage": 59.75,
+     "subscribersGained": 1,
+     "likes": 10,
+     "shares": 0
     }
    ],
    "title": "What If the Moon Vanished Tonight?",
@@ -514,6 +534,16 @@
      "subscribersGained": 1,
      "likes": 3,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 154,
+     "estimatedMinutesWatched": 58,
+     "averageViewDuration": 37,
+     "averageViewPercentage": 59.13,
+     "subscribersGained": 1,
+     "likes": 3,
+     "shares": 0
     }
    ],
    "title": "What If Earth Stopped Spinning?",
@@ -668,6 +698,16 @@
     },
     {
      "date": "2026-12-15",
+     "views": 128,
+     "estimatedMinutesWatched": 33,
+     "averageViewDuration": 25,
+     "averageViewPercentage": 39.51,
+     "subscribersGained": 2,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "date": "2026-12-16",
      "views": 128,
      "estimatedMinutesWatched": 33,
      "averageViewDuration": 25,
@@ -866,6 +906,16 @@
      "subscribersGained": 0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 72,
+     "estimatedMinutesWatched": 8,
+     "averageViewDuration": 17,
+     "averageViewPercentage": 27.76,
+     "subscribersGained": 0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "title": "What If Every Insect Vanished Overnight?",
@@ -1037,12 +1087,22 @@
      "subscribersGained": 4,
      "likes": 30,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 1396,
+     "estimatedMinutesWatched": 381,
+     "averageViewDuration": 26,
+     "averageViewPercentage": 43.47,
+     "subscribersGained": 4,
+     "likes": 30,
+     "shares": 0
     }
    ],
    "title": "What If Humans Could Photosynthesize?",
    "privacy": "public",
    "published": "2026-11-27T01:00:30Z",
-   "views": 1398,
+   "views": 1399,
    "likes": 30,
    "comments": 2,
    "analytics": {
@@ -1228,6 +1288,16 @@
      "subscribersGained": 0,
      "likes": 3,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 103,
+     "estimatedMinutesWatched": 23,
+     "averageViewDuration": 22,
+     "averageViewPercentage": 36.11,
+     "subscribersGained": 0,
+     "likes": 3,
+     "shares": 0
     }
    ],
    "title": "What If You Never Slept Again?",
@@ -1389,6 +1459,16 @@
      "subscribersGained": 1,
      "likes": 7,
      "shares": 1
+    },
+    {
+     "date": "2026-12-16",
+     "views": 96,
+     "estimatedMinutesWatched": 37,
+     "averageViewDuration": 41,
+     "averageViewPercentage": 57.92,
+     "subscribersGained": 1,
+     "likes": 7,
+     "shares": 1
     }
    ],
    "title": "What If You Fell Into Jupiter?",
@@ -1533,6 +1613,16 @@
     },
     {
      "date": "2026-12-15",
+     "views": 588,
+     "estimatedMinutesWatched": 252,
+     "averageViewDuration": 43,
+     "averageViewPercentage": 67.22,
+     "subscribersGained": 0,
+     "likes": 17,
+     "shares": 0
+    },
+    {
+     "date": "2026-12-16",
      "views": 588,
      "estimatedMinutesWatched": 252,
      "averageViewDuration": 43,
@@ -1731,6 +1821,16 @@
      "subscribersGained": 0,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 103,
+     "estimatedMinutesWatched": 32,
+     "averageViewDuration": 25,
+     "averageViewPercentage": 38.2,
+     "subscribersGained": 0,
+     "likes": 4,
+     "shares": 0
     }
    ],
    "title": "What If Earth Had Rings Like Saturn?",
@@ -1865,6 +1965,16 @@
     },
     {
      "date": "2026-12-15",
+     "views": 1481,
+     "estimatedMinutesWatched": 885,
+     "averageViewDuration": 57,
+     "averageViewPercentage": 84.04,
+     "subscribersGained": 5,
+     "likes": 27,
+     "shares": 2
+    },
+    {
+     "date": "2026-12-16",
      "views": 1481,
      "estimatedMinutesWatched": 885,
      "averageViewDuration": 57,
@@ -2013,6 +2123,16 @@
      "subscribersGained": 0,
      "likes": 2,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 92,
+     "estimatedMinutesWatched": 33,
+     "averageViewDuration": 31,
+     "averageViewPercentage": 49.6,
+     "subscribersGained": 0,
+     "likes": 2,
+     "shares": 0
     }
    ],
    "title": "What If You Could Breathe Underwater?",
@@ -2137,6 +2257,16 @@
     },
     {
      "date": "2026-12-15",
+     "views": 39,
+     "estimatedMinutesWatched": 14,
+     "averageViewDuration": 49,
+     "averageViewPercentage": 76.07,
+     "subscribersGained": 0,
+     "likes": 2,
+     "shares": 0
+    },
+    {
+     "date": "2026-12-16",
      "views": 39,
      "estimatedMinutesWatched": 14,
      "averageViewDuration": 49,
@@ -2275,6 +2405,16 @@
      "subscribersGained": 1,
      "likes": 1,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 73,
+     "estimatedMinutesWatched": 43,
+     "averageViewDuration": 74,
+     "averageViewPercentage": 118.84000000000002,
+     "subscribersGained": 1,
+     "likes": 1,
+     "shares": 0
     }
    ],
    "title": "What If Yellowstone Erupted Tomorrow?",
@@ -2389,6 +2529,16 @@
     },
     {
      "date": "2026-12-15",
+     "views": 63,
+     "estimatedMinutesWatched": 23,
+     "averageViewDuration": 28,
+     "averageViewPercentage": 44.97,
+     "subscribersGained": 1,
+     "likes": 2,
+     "shares": 0
+    },
+    {
+     "date": "2026-12-16",
      "views": 63,
      "estimatedMinutesWatched": 23,
      "averageViewDuration": 28,
@@ -2517,12 +2667,22 @@
      "subscribersGained": 1,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 183,
+     "estimatedMinutesWatched": 59,
+     "averageViewDuration": 31,
+     "averageViewPercentage": 50.23,
+     "subscribersGained": 1,
+     "likes": 4,
+     "shares": 0
     }
    ],
    "title": "What If Earth's Magnetic Field Disappeared?",
    "privacy": "public",
    "published": "2026-12-03T01:00:12Z",
-   "views": 183,
+   "views": 184,
    "likes": 4,
    "comments": 0,
    "analytics": {
@@ -2621,6 +2781,16 @@
     },
     {
      "date": "2026-12-15",
+     "views": 145,
+     "estimatedMinutesWatched": 46,
+     "averageViewDuration": 27,
+     "averageViewPercentage": 45.14,
+     "subscribersGained": 1,
+     "likes": 7,
+     "shares": 0
+    },
+    {
+     "date": "2026-12-16",
      "views": 145,
      "estimatedMinutesWatched": 46,
      "averageViewDuration": 27,
@@ -2739,12 +2909,22 @@
      "subscribersGained": 0,
      "likes": 6,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 271,
+     "estimatedMinutesWatched": 97,
+     "averageViewDuration": 31,
+     "averageViewPercentage": 50.49,
+     "subscribersGained": 0,
+     "likes": 6,
+     "shares": 0
     }
    ],
    "title": "What If the Sun Were a Red Dwarf?",
    "privacy": "public",
    "published": "2026-12-04T01:00:06Z",
-   "views": 272,
+   "views": 273,
    "likes": 6,
    "comments": 0,
    "analytics": {
@@ -2833,6 +3013,16 @@
     },
     {
      "date": "2026-12-15",
+     "views": 108,
+     "estimatedMinutesWatched": 36,
+     "averageViewDuration": 37,
+     "averageViewPercentage": 60.11,
+     "subscribersGained": 0,
+     "likes": 4,
+     "shares": 0
+    },
+    {
+     "date": "2026-12-16",
      "views": 108,
      "estimatedMinutesWatched": 36,
      "averageViewDuration": 37,
@@ -2941,6 +3131,16 @@
      "subscribersGained": 1,
      "likes": 31,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 1076,
+     "estimatedMinutesWatched": 568,
+     "averageViewDuration": 55,
+     "averageViewPercentage": 90.23,
+     "subscribersGained": 1,
+     "likes": 31,
+     "shares": 0
     }
    ],
    "title": "What If Earth Had No Tilt?",
@@ -3035,6 +3235,16 @@
     },
     {
      "date": "2026-12-15",
+     "views": 13,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 8,
+     "averageViewPercentage": 14.24,
+     "subscribersGained": 0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "date": "2026-12-16",
      "views": 13,
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 8,
@@ -3143,6 +3353,16 @@
      "subscribersGained": 0,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 184,
+     "estimatedMinutesWatched": 64,
+     "averageViewDuration": 35,
+     "averageViewPercentage": 57.66,
+     "subscribersGained": 0,
+     "likes": 4,
+     "shares": 0
     }
    ],
    "title": "What If a Teaspoon of Neutron Star Landed on Earth?",
@@ -3227,6 +3447,16 @@
     },
     {
      "date": "2026-12-15",
+     "views": 411,
+     "estimatedMinutesWatched": 129,
+     "averageViewDuration": 27,
+     "averageViewPercentage": 45.51,
+     "subscribersGained": 0,
+     "likes": 5,
+     "shares": 0
+    },
+    {
+     "date": "2026-12-16",
      "views": 411,
      "estimatedMinutesWatched": 129,
      "averageViewDuration": 27,
@@ -3325,6 +3555,16 @@
      "subscribersGained": 3,
      "likes": 22,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 1020,
+     "estimatedMinutesWatched": 448,
+     "averageViewDuration": 42,
+     "averageViewPercentage": 66.69,
+     "subscribersGained": 3,
+     "likes": 22,
+     "shares": 0
     }
    ],
    "title": "What If the Sun Suddenly Disappeared?",
@@ -3406,12 +3646,22 @@
      "subscribersGained": 0,
      "likes": 6,
      "shares": 1
+    },
+    {
+     "date": "2026-12-16",
+     "views": 111,
+     "estimatedMinutesWatched": 40,
+     "averageViewDuration": 40,
+     "averageViewPercentage": 63.7,
+     "subscribersGained": 0,
+     "likes": 6,
+     "shares": 1
     }
    ],
    "title": "What If a Solar Superstorm Hit Earth Today?",
    "privacy": "public",
    "published": "2026-12-07T18:00:00Z",
-   "views": 111,
+   "views": 117,
    "likes": 6,
    "comments": 0,
    "analytics": {
@@ -3480,6 +3730,16 @@
     },
     {
      "date": "2026-12-15",
+     "views": 123,
+     "estimatedMinutesWatched": 19,
+     "averageViewDuration": 20,
+     "averageViewPercentage": 32.76,
+     "subscribersGained": 0,
+     "likes": 2,
+     "shares": 0
+    },
+    {
+     "date": "2026-12-16",
      "views": 123,
      "estimatedMinutesWatched": 19,
      "averageViewDuration": 20,
@@ -3558,6 +3818,16 @@
      "subscribersGained": 1,
      "likes": 7,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 118,
+     "estimatedMinutesWatched": 38,
+     "averageViewDuration": 38,
+     "averageViewPercentage": 63.04,
+     "subscribersGained": 1,
+     "likes": 8,
+     "shares": 0
     }
    ],
    "title": "What If the Moon Were as Close as the Space Station?",
@@ -3568,12 +3838,12 @@
    "comments": 0,
    "analytics": {
     "video": "36tFkg4TT6k",
-    "views": 117,
+    "views": 118,
     "estimatedMinutesWatched": 38,
     "averageViewDuration": 38,
-    "averageViewPercentage": 63.85999999999999,
+    "averageViewPercentage": 63.04,
     "subscribersGained": 1,
-    "likes": 7,
+    "likes": 8,
     "shares": 0
    }
   },
@@ -3629,6 +3899,16 @@
      "subscribersGained": 0,
      "likes": 12,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 526,
+     "estimatedMinutesWatched": 160,
+     "averageViewDuration": 29,
+     "averageViewPercentage": 47.13,
+     "subscribersGained": 0,
+     "likes": 12,
+     "shares": 0
     }
    ],
    "title": "What If Every Ocean on Earth Disappeared?",
@@ -3642,7 +3922,7 @@
     "views": 526,
     "estimatedMinutesWatched": 160,
     "averageViewDuration": 29,
-    "averageViewPercentage": 47.34,
+    "averageViewPercentage": 47.13,
     "subscribersGained": 0,
     "likes": 12,
     "shares": 0
@@ -3683,6 +3963,16 @@
     },
     {
      "date": "2026-12-15",
+     "views": 83,
+     "estimatedMinutesWatched": 38,
+     "averageViewDuration": 42,
+     "averageViewPercentage": 61.38,
+     "subscribersGained": 1,
+     "likes": 4,
+     "shares": 0
+    },
+    {
+     "date": "2026-12-16",
      "views": 83,
      "estimatedMinutesWatched": 38,
      "averageViewDuration": 42,
@@ -3751,6 +4041,16 @@
      "subscribersGained": 0,
      "likes": 1,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 29,
+     "estimatedMinutesWatched": 6,
+     "averageViewDuration": 27,
+     "averageViewPercentage": 43.67,
+     "subscribersGained": 0,
+     "likes": 1,
+     "shares": 0
     }
    ],
    "title": "What If You Dove to the Bottom of the Mariana Trench?",
@@ -3802,12 +4102,22 @@
      "subscribersGained": 0,
      "likes": 1,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 43,
+     "estimatedMinutesWatched": 17,
+     "averageViewDuration": 34,
+     "averageViewPercentage": 52.51,
+     "subscribersGained": 0,
+     "likes": 1,
+     "shares": 0
     }
    ],
    "title": "What If You Spent a Year on Mars?",
    "privacy": "public",
    "published": "2026-12-10T18:00:05Z",
-   "views": 43,
+   "views": 44,
    "likes": 1,
    "comments": 0,
    "analytics": {
@@ -3853,6 +4163,16 @@
      "subscribersGained": 0,
      "likes": 1,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 140,
+     "estimatedMinutesWatched": 25,
+     "averageViewDuration": 19,
+     "averageViewPercentage": 31.920000000000005,
+     "subscribersGained": 0,
+     "likes": 1,
+     "shares": 0
     }
    ],
    "title": "What If You Could See Ultraviolet Like a Bee?",
@@ -3863,7 +4183,7 @@
    "comments": 1,
    "analytics": {
     "video": "avD9pdQ2VpM",
-    "views": 141,
+    "views": 140,
     "estimatedMinutesWatched": 25,
     "averageViewDuration": 19,
     "averageViewPercentage": 31.920000000000005,
@@ -3894,6 +4214,16 @@
      "subscribersGained": 0,
      "likes": 1,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 50,
+     "estimatedMinutesWatched": 9,
+     "averageViewDuration": 22,
+     "averageViewPercentage": 34.35,
+     "subscribersGained": 0,
+     "likes": 1,
+     "shares": 0
     }
    ],
    "title": "What If You Stood on Titan, Saturn's Biggest Moon?",
@@ -3904,10 +4234,10 @@
    "comments": 0,
    "analytics": {
     "video": "awZjnlaFxa4",
-    "views": 47,
+    "views": 50,
     "estimatedMinutesWatched": 9,
-    "averageViewDuration": 24,
-    "averageViewPercentage": 36.56,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 34.35,
     "subscribersGained": 0,
     "likes": 1,
     "shares": 0
@@ -3928,6 +4258,16 @@
     },
     {
      "date": "2026-12-15",
+     "views": 69,
+     "estimatedMinutesWatched": 18,
+     "averageViewDuration": 23,
+     "averageViewPercentage": 38.11,
+     "subscribersGained": 0,
+     "likes": 1,
+     "shares": 0
+    },
+    {
+     "date": "2026-12-16",
      "views": 69,
      "estimatedMinutesWatched": 18,
      "averageViewDuration": 23,
@@ -3966,22 +4306,32 @@
      "subscribersGained": 0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 30,
+     "estimatedMinutesWatched": 11,
+     "averageViewDuration": 43,
+     "averageViewPercentage": 68.72,
+     "subscribersGained": 0,
+     "likes": 1,
+     "shares": 0
     }
    ],
    "title": "What If the Moon Had Air? It Once Did",
    "privacy": "public",
    "published": "2026-12-12T18:00:22Z",
-   "views": 30,
+   "views": 31,
    "likes": 1,
    "comments": 0,
    "analytics": {
     "video": "OW3nolywio0",
-    "views": 14,
-    "estimatedMinutesWatched": 6,
-    "averageViewDuration": 65,
-    "averageViewPercentage": 103.71,
+    "views": 30,
+    "estimatedMinutesWatched": 11,
+    "averageViewDuration": 43,
+    "averageViewPercentage": 68.72,
     "subscribersGained": 0,
-    "likes": 0,
+    "likes": 1,
     "shares": 0
    }
   },
@@ -3997,6 +4347,16 @@
      "subscribersGained": 0,
      "likes": 1,
      "shares": 0
+    },
+    {
+     "date": "2026-12-16",
+     "views": 62,
+     "estimatedMinutesWatched": 13,
+     "averageViewDuration": 27,
+     "averageViewPercentage": 44.64,
+     "subscribersGained": 0,
+     "likes": 1,
+     "shares": 0
     }
    ],
    "title": "What If the Sahara Turned Green Again? It Has Before",
@@ -4007,10 +4367,10 @@
    "comments": 0,
    "analytics": {
     "video": "iFwkQAJxBKI",
-    "views": 53,
+    "views": 62,
     "estimatedMinutesWatched": 13,
-    "averageViewDuration": 28,
-    "averageViewPercentage": 47.16,
+    "averageViewDuration": 27,
+    "averageViewPercentage": 44.64,
     "subscribersGained": 0,
     "likes": 1,
     "shares": 0
@@ -4018,23 +4378,65 @@
   },
   "Kor_4dwQgPM": {
    "item": "episodes/0037-whale-breath-hold/shorts/short-01.json",
-   "history": [],
+   "history": [
+    {
+     "date": "2026-12-16",
+     "views": 60,
+     "estimatedMinutesWatched": 19,
+     "averageViewDuration": 26,
+     "averageViewPercentage": 39.75,
+     "subscribersGained": 0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
    "title": "What If You Could Hold Your Breath Like a Sperm Whale?",
    "privacy": "public",
    "published": "2026-12-13T18:00:25Z",
-   "views": 83,
+   "views": 89,
    "likes": 4,
-   "comments": 0
+   "comments": 0,
+   "analytics": {
+    "video": "Kor_4dwQgPM",
+    "views": 60,
+    "estimatedMinutesWatched": 19,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 39.75,
+    "subscribersGained": 0,
+    "likes": 4,
+    "shares": 0
+   }
   },
   "nyP34_AYN3Y": {
    "item": "episodes/0038-hibernate-like-bear/shorts/short-01.json",
-   "history": [],
+   "history": [
+    {
+     "date": "2026-12-16",
+     "views": 36,
+     "estimatedMinutesWatched": 9,
+     "averageViewDuration": 25,
+     "averageViewPercentage": 41.12,
+     "subscribersGained": 0,
+     "likes": 2,
+     "shares": 0
+    }
+   ],
    "title": "What If You Could Hibernate Like a Bear?",
    "privacy": "public",
    "published": "2026-12-14T01:00:17Z",
-   "views": 47,
+   "views": 49,
    "likes": 2,
-   "comments": 0
+   "comments": 0,
+   "analytics": {
+    "video": "nyP34_AYN3Y",
+    "views": 36,
+    "estimatedMinutesWatched": 9,
+    "averageViewDuration": 25,
+    "averageViewPercentage": 41.12,
+    "subscribersGained": 0,
+    "likes": 2,
+    "shares": 0
+   }
   },
   "KVH7w9b6RRM": {
    "item": "episodes/0039-million-year-rain/shorts/short-01.json",
@@ -4042,8 +4444,8 @@
    "title": "What If It Rained for a Million Years? It Already Did",
    "privacy": "public",
    "published": "2026-12-14T18:00:21Z",
-   "views": 27,
-   "likes": 0,
+   "views": 34,
+   "likes": 1,
    "comments": 0
   },
   "c1DZyK2VHl0": {
@@ -4052,7 +4454,7 @@
    "title": "What If Earth Lost Its Atmosphere in an Instant?",
    "privacy": "public",
    "published": "2026-12-15T01:00:33Z",
-   "views": 136,
+   "views": 138,
    "likes": 2,
    "comments": 0
   },
@@ -4060,20 +4462,20 @@
    "item": "episodes/0041-rogue-planet-flyby/shorts/short-01.json",
    "history": [],
    "title": "What If a Rogue Planet Flew Through Our Solar System?",
-   "privacy": "private",
-   "published": "2026-12-08T08:06:53Z",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
+   "privacy": "public",
+   "published": "2026-12-15T18:00:31Z",
+   "views": 171,
+   "likes": 4,
+   "comments": 1
   },
   "tuauUcjM4hM": {
    "item": "episodes/0042-snowball-earth/shorts/short-01.json",
    "history": [],
    "title": "What If Earth Froze Over Completely?",
-   "privacy": "private",
-   "published": "2026-12-09T08:01:13Z",
-   "views": 0,
-   "likes": 0,
+   "privacy": "public",
+   "published": "2026-12-16T01:00:27Z",
+   "views": 73,
+   "likes": 2,
    "comments": 0
   },
   "xyie1qtawV8": {
@@ -4214,16 +4616,16 @@
    "minutes": 0
   },
   "SUBSCRIBER": {
-   "views": 5,
+   "views": 6,
    "minutes": 3
   },
   "YT_CHANNEL": {
-   "views": 26,
+   "views": 28,
    "minutes": 3
   },
   "YT_SEARCH": {
-   "views": 763,
-   "minutes": 199
+   "views": 780,
+   "minutes": 203
   },
   "RELATED_VIDEO": {
    "views": 2,
@@ -4238,8 +4640,8 @@
    "minutes": 1
   },
   "SHORTS": {
-   "views": 8751,
-   "minutes": 3607
+   "views": 8856,
+   "minutes": 3637
   }
  },
  "channel_daily_28d": [
@@ -4364,7 +4766,7 @@
   ],
   [
    "2026-12-11",
-   194,
+   193,
    0,
    0,
    43
@@ -4375,7 +4777,14 @@
    0,
    0,
    32
+  ],
+  [
+   "2026-12-13",
+   125,
+   0,
+   0,
+   34
   ]
  ],
- "updated": "2026-12-15T08:54:53+00:00"
+ "updated": "2026-12-16T05:12:05+00:00"
 }

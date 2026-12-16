@@ -14,20 +14,6 @@
   "added": "2026-11-27"
  },
  {
-  "idea": "What if a day on Earth lasted a year?",
-  "premise": "Earth becomes tidally locked to the Sun.",
-  "angle": "Eternal day/night sides, terminator zone; like many exoplanets around red dwarfs.",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-27"
- },
- {
   "idea": "What if you lived to 1,000?",
   "premise": "Human lifespan stretches tenfold.",
   "angle": "What biology limits aging; Greenland shark ~400 years; immortal jellyfish.",
@@ -185,21 +171,6 @@
   "added": "2026-12-15"
  },
  {
-  "idea": "What if Earth's ozone layer vanished?",
-  "premise": "No ozone shield against UV-C and UV-B.",
-  "angle": "Montreal Protocol success story; what UV would do to plankton and skin; ozone recovery timeline.",
-  "theme": "Earth",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 5,
-   "visual_fit": 3,
-   "freshness": 5,
-   "advertiser_friendly": 4
-  },
-  "added": "2026-12-15"
- },
- {
   "idea": "What if sound traveled as fast as light?",
   "premise": "Thunder arrives with the flash; echoes vanish.",
   "angle": "Physics of sound speed in air, why we hear thunder late, bat and dolphin echolocation impossible.",
@@ -213,5 +184,35 @@
    "advertiser_friendly": 5
   },
   "added": "2026-12-15"
+ },
+ {
+  "idea": "What if Earth spun backwards?",
+  "premise": "Earth's rotation reverses direction.",
+  "angle": "Climate-model studies of a retrograde-spinning Earth: deserts move, Sahara greens, ocean currents flip.",
+  "theme": "Earth",
+  "scores": {
+   "curiosity": 5,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "idea": "What if the Moon's far side faced Earth?",
+  "premise": "The Moon is locked the other way round.",
+  "angle": "Far side has few dark maria and a thicker crust; what our night sky and folklore would look like.",
+  "theme": "Space",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 5,
+   "freshness": 4,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-16"
  }
 ]

@@ -1,0 +1,471 @@
+{
+ "title": "What If One Side of Earth Always Faced the Sun?",
+ "slug": "0057-sun-stands-still-short-01",
+ "format": "vertical",
+ "pace": "fast",
+ "palette": "deep_space",
+ "music_mood": "mystery",
+ "seed": 157,
+ "status": "ready",
+ "meta": {
+  "title": "What If One Side of Earth Always Faced the Sun?",
+  "summary": "If Earth were tidally locked like our Moon, one half would have endless day and the other endless night. Here's what real planets and climate models say that world would be like.",
+  "tags": [
+   "what if",
+   "tidal locking",
+   "tidally locked",
+   "exoplanets",
+   "red dwarf",
+   "earth",
+   "climate",
+   "space",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "NASA Science: Tidal Locking (the Moon)",
+   "url": "https://science.nasa.gov/moon/tidal-locking/"
+  },
+  {
+   "title": "NASA/JPL: NASA Gets a Rare Look at a Rocky Exoplanet's Surface (LHS 3844b)",
+   "url": "https://www.jpl.nasa.gov/news/nasa-gets-a-rare-look-at-a-rocky-exoplanets-surface"
+  },
+  {
+   "title": "Kreidberg et al. (2019), Absence of a thick atmosphere on the terrestrial exoplanet LHS 3844b, Nature",
+   "url": "https://arxiv.org/abs/1908.06834"
+  },
+  {
+   "title": "Yang, Cowan & Abbot (2013), Stabilizing Cloud Feedback Dramatically Expands the Habitable Zone of Tidally Locked Planets, ApJL",
+   "url": "https://arxiv.org/abs/1307.0515"
+  },
+  {
+   "title": "The Planetary Society: Are exoplanet 'terminator zones' a lead in the search for life?",
+   "url": "https://www.planetary.org/articles/exoplanet-terminator-zones-search-for-life"
+  },
+  {
+   "title": "MIT News: Rocky, Earth-sized exoplanet is missing an atmosphere",
+   "url": "https://news.mit.edu/2019/earth-exoplanet-no-atmosphere-0819"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The Moon is tidally locked to Earth and always shows the same face",
+   "source": 0
+  },
+  {
+   "claim": "LHS 3844b is a rocky planet orbiting a red dwarf, most likely tidally locked",
+   "source": 1
+  },
+  {
+   "claim": "LHS 3844b most likely has no atmosphere; its dayside reaches about 770 C",
+   "source": 1
+  },
+  {
+   "claim": "LHS 3844b's nightside emission is broadly consistent with zero kelvin (almost no heat detected)",
+   "source": 2
+  },
+  {
+   "claim": "With an atmosphere, heat is carried toward the night side; a thick heat-spreading atmosphere would reduce the day-night contrast",
+   "source": 1
+  },
+  {
+   "claim": "Climate models: strong convection under the star builds thick clouds near the substellar point that raise albedo and cool the planet",
+   "source": 3
+  },
+  {
+   "claim": "Terminator zones of tidally locked planets likely have more moderate temperatures than the day or night side",
+   "source": 4
+  },
+  {
+   "claim": "M dwarfs (red dwarfs) are the most common type of star; planets close to them are expected to be tidally locked",
+   "source": 5
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "narration": "Imagine the Sun stopped moving across your sky. Forever. Half of Earth stuck in endless noon, the other half in endless night.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.95
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -150,
+       1.1
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": 0.0,
+      "light_dir": [
+       1.0,
+       0.0,
+       0.25
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@noon",
+     "dur": 2.0,
+     "text": "ENDLESS DAY",
+     "style": "label",
+     "y": 1300,
+     "size": 60,
+     "color": "accent"
+    },
+    {
+     "at": "@night",
+     "dur": 2.0,
+     "text": "ENDLESS NIGHT",
+     "style": "label",
+     "y": 1300,
+     "size": 60,
+     "color": "cool"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@Forever",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Tap like if you'd pick the sunny side.",
+   "params": {
+    "lines": [
+     "SUN SIDE",
+     "OR DARK SIDE?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "moon",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "It sounds impossible, but our Moon already does it. It's tidally locked, so it always shows Earth the same face.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       1.0
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -150,
+       1.08
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "x": 0,
+      "y": -150,
+      "r": 260,
+      "spin": 0.0,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "label": "THE MOON"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@locked",
+     "dur": 2.4,
+     "text": "TIDALLY LOCKED",
+     "style": "label",
+     "y": 1420,
+     "size": 60,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "lhs",
+   "type": "cosmos",
+   "music_intensity": 0.64,
+   "transition": "cut",
+   "narration": "Astronomers have even studied a locked rocky planet, L H S thirty-eight forty-four b, circling a red dwarf star.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       1.0
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -150,
+       1.1
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "class": "red_dwarf",
+      "x": -330,
+      "y": -430,
+      "r": 120
+     },
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "x": 120,
+      "y": -60,
+      "r": 220,
+      "spin": 0.0,
+      "light_dir": [
+       -0.8,
+       -0.5,
+       0.35
+      ],
+      "label": "LHS 3844 b"
+     }
+    ]
+   }
+  },
+  {
+   "id": "heat",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "With no air to spread the heat, its day side reaches about seven hundred seventy degrees Celsius. Its night side gives off almost no heat at all.",
+   "params": {
+    "kicker": "NO ATMOSPHERE",
+    "lines": [
+     "DAY: ~770°C",
+     "NIGHT: ~NO HEAT"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@seventy",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "storm",
+   "type": "cosmos",
+   "music_intensity": 0.68,
+   "transition": "cut",
+   "narration": "Earth has air and oceans, so winds would drag heat into the dark. Climate models predict towering storm clouds under the unmoving Sun, reflecting sunlight and cooling the planet.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       1.0
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -150,
+       1.1
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": 0.0,
+      "atmo": [
+       [
+        0,
+        0.8
+       ],
+       [
+        "@clouds",
+        1.6,
+        "in_out"
+       ]
+      ],
+      "atmo_color": [
+       0.95,
+       0.97,
+       1.0
+      ],
+      "light_dir": [
+       1.0,
+       0.0,
+       0.25
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@storm",
+     "dur": 2.6,
+     "text": "STORM CLOUDS",
+     "style": "label",
+     "y": 1440,
+     "size": 54,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@winds",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "twilight",
+   "type": "figures",
+   "music_intensity": 0.64,
+   "transition": "crossfade",
+   "narration": "And along the border between day and night, a ring of eternal twilight, where temperatures might be the mildest on the planet.",
+   "params": {
+    "backdrop": "stars",
+    "kicker": "THE TWILIGHT ZONE",
+    "figures": [
+     {
+      "shape": "sun",
+      "x": 540,
+      "y": 820,
+      "size": 300,
+      "color": "warn",
+      "at": 0.2,
+      "glow": 0.6
+     },
+     {
+      "shape": "person",
+      "x": 300,
+      "y": 930,
+      "size": 300,
+      "color": "cool",
+      "at": 0.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@mildest",
+     "dur": 2.4,
+     "text": "THE MILDEST PLACE?",
+     "style": "label",
+     "y": 1300,
+     "size": 56,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@twilight",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "cosmos",
+   "music_intensity": 0.62,
+   "transition": "dip",
+   "narration": "Red dwarfs are the most common stars, and close-in planets around them should often be locked like this. So if life is out there, it might be watching a sunset that never ends.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       1.0
+      ]
+     ],
+     [
+      9,
+      [
+       0,
+       -200,
+       0.88
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "class": "red_dwarf",
+      "x": -360,
+      "y": -520,
+      "r": 110
+     },
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 80,
+      "y": -120,
+      "r": 240,
+      "spin": 0.0,
+      "light_dir": [
+       -0.8,
+       -0.6,
+       0.3
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

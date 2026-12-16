@@ -1,10 +1,10 @@
 {
- "sample_size": 38,
- "updated": "2026-12-16T05:12:05+00:00",
+ "sample_size": 40,
+ "updated": "2026-12-16T20:24:37+00:00",
  "lessons": [
   "Study what the top videos' hooks and first 3 seconds do differently from the bottom ones; apply it to hooks, not topics alone."
  ],
- "median_avg_view_pct": 49.9,
+ "median_avg_view_pct": 48.7,
  "top": [
   {
    "title": "What If Asteroid Apophis Hit Earth in 2029?",
@@ -13,8 +13,8 @@
   },
   {
    "title": "What If Humans Could Photosynthesize?",
-   "avg_view_pct": 43.47,
-   "views": 1396
+   "avg_view_pct": 43.55,
+   "views": 1398
   },
   {
    "title": "What If Earth Had No Tilt?",
@@ -45,14 +45,14 @@
   },
   {
    "title": "What If You Could Hear Like a Bat?",
-   "avg_view_pct": 14.24,
-   "views": 13
+   "avg_view_pct": 11.87,
+   "views": 14
   }
  ],
  "theme_avg_view_pct": {
-  "What If: Space": 56.5,
-  "What If: Earth": 68.4,
-  "What If: Life": 33.8,
-  "What If: Humans": 45.0
+  "What If: Space": 57.0,
+  "What If: Earth": 62.5,
+  "What If: Life": 34.5,
+  "What If: Humans": 46.0
  }
 }

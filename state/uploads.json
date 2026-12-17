@@ -797,5 +797,47 @@
   "uploaded_at": "2026-12-16T08:05:04+00:00",
   "plan_hash": "200f20a5a27ef33e",
   "warnings": []
+ },
+ "episodes/0058-earth-spins-backwards/shorts/short-01.json": {
+  "video_id": "_-bm6pDQ-8w",
+  "title": "What If Earth Spun Backwards?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-24T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 65.1,
+  "uploaded_at": "2026-12-17T08:05:00+00:00",
+  "plan_hash": "b5b6f4ca416192b9",
+  "warnings": []
+ },
+ "episodes/0059-moon-far-side/shorts/short-01.json": {
+  "video_id": "uWkwO3vcwC4",
+  "title": "What If the Moon's Far Side Faced Earth?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-24T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 62.5,
+  "uploaded_at": "2026-12-17T08:06:49+00:00",
+  "plan_hash": "ac3e8975e6f5a046",
+  "warnings": []
+ },
+ "episodes/0060-cat-night-vision/shorts/short-01.json": {
+  "video_id": "m2UnyuK1290",
+  "title": "What If You Could See in the Dark Like a Cat?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-25T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Life",
+  "duration": 61.8,
+  "uploaded_at": "2026-12-17T08:08:07+00:00",
+  "plan_hash": "b5de33726131ab12",
+  "warnings": []
  }
 }

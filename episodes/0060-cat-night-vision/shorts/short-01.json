@@ -1,0 +1,362 @@
+{
+ "title": "What If You Could See in the Dark Like a Cat?",
+ "slug": "0060-cat-night-vision-short-01",
+ "format": "vertical",
+ "pace": "fast",
+ "palette": "violet",
+ "music_mood": "warm",
+ "seed": 160,
+ "status": "ready",
+ "meta": {
+  "title": "What If You Could See in the Dark Like a Cat?",
+  "summary": "Cats see in light that leaves us nearly blind, thanks to flexible pupils and a mirror behind the retina. But their eyes pay for it in sharpness and colour.",
+  "tags": [
+   "what if",
+   "cat vision",
+   "night vision",
+   "tapetum lucidum",
+   "cat eyes",
+   "animals",
+   "biology",
+   "science shorts"
+  ],
+  "playlist": "What If: Life"
+ },
+ "sources": [
+  {
+   "title": "Wikipedia: Cat senses (vision)",
+   "url": "https://en.wikipedia.org/wiki/Cat_senses"
+  },
+  {
+   "title": "Purina: Cat vision, how do cats see?",
+   "url": "https://www.purina.com/articles/cat/behavior/understanding-cats/cat-vision"
+  },
+  {
+   "title": "Wikipedia: Tapetum lucidum",
+   "url": "https://en.wikipedia.org/wiki/Tapetum_lucidum"
+  },
+  {
+   "title": "Popular Science: Why do cats' eyes glow in the dark?",
+   "url": "https://www.popsci.com/environment/why-cat-eyes-glow/"
+  },
+  {
+   "title": "PetMD: How do cats see the world? What to know about cat vision",
+   "url": "https://www.petmd.com/cat/general-health/cat-vision"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A cat's slit pupil can change from a thin line to a wide round pupil depending on light",
+   "source": 3
+  },
+  {
+   "claim": "The tapetum lucidum reflects light back through the retina, increasing light available to photoreceptors; this causes eyeshine",
+   "source": 2
+  },
+  {
+   "claim": "Cats can see using roughly one-sixth the light humans need (one estimate)",
+   "source": 0
+  },
+  {
+   "claim": "Cats have a visual field of about 200 degrees versus about 180 in humans",
+   "source": 0
+  },
+  {
+   "claim": "Cat visual acuity is typically estimated at 20/100 to 20/200",
+   "source": 4
+  },
+  {
+   "claim": "Cats' colour vision is limited, similar to a human with colour blindness; reds and greens are weakest",
+   "source": 1
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "figures",
+   "music_intensity": 0.55,
+   "narration": "Imagine the power goes out, and you can still make out the whole room: the couch, the doorway, the toy on the floor. That's just an ordinary night for a cat.",
+   "params": {
+    "backdrop": "none",
+    "figures": [
+     {
+      "shape": "cat_eye_wide",
+      "x": 330,
+      "y": 760,
+      "size": 170,
+      "color": [
+       0.95,
+       0.82,
+       0.3
+      ],
+      "at": 0.3,
+      "detail_color": [
+       0.03,
+       0.03,
+       0.05
+      ],
+      "glow": 0.7
+     },
+     {
+      "shape": "cat_eye_wide",
+      "x": 750,
+      "y": 760,
+      "size": 170,
+      "color": [
+       0.95,
+       0.82,
+       0.3
+      ],
+      "at": 0.3,
+      "detail_color": [
+       0.03,
+       0.03,
+       0.05
+      ],
+      "glow": 0.7
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@out",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Subscribe if you've ever tripped over your cat in the dark.",
+   "params": {
+    "lines": [
+     "EVER TRIPPED",
+     "OVER YOUR CAT?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "pupil",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "Trick one: a slit pupil that can open from a thin line into a wide circle, flooding your eye with light. In bright sun, it pinches back to a sliver.",
+   "params": {
+    "backdrop": "stars",
+    "kicker": "TRICK 1: THE PUPIL",
+    "figures": [
+     {
+      "shape": "cat_eye",
+      "x": 540,
+      "y": 760,
+      "size": 520,
+      "color": [
+       0.95,
+       0.82,
+       0.3
+      ],
+      "at": 0.2,
+      "out": "@circle",
+      "detail_color": [
+       0.03,
+       0.03,
+       0.05
+      ],
+      "glow": 0.3
+     },
+     {
+      "shape": "cat_eye_wide",
+      "x": 540,
+      "y": 760,
+      "size": 520,
+      "color": [
+       0.95,
+       0.82,
+       0.3
+      ],
+      "at": "@circle",
+      "detail_color": [
+       0.03,
+       0.03,
+       0.05
+      ],
+      "glow": 0.5
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@circle",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "mirror",
+   "type": "figures",
+   "music_intensity": 0.64,
+   "transition": "cut",
+   "narration": "Trick two: a mirror behind the retina, the tapetum lucidum, bouncing light back through for a second chance. It's why cat eyes glow in headlights.",
+   "params": {
+    "backdrop": "pulse",
+    "kicker": "TRICK 2: THE MIRROR",
+    "figures": [
+     {
+      "shape": "cat",
+      "x": 540,
+      "y": 780,
+      "size": 620,
+      "color": "cool",
+      "at": 0.2,
+      "glow": 0.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@glow",
+     "dur": 2.4,
+     "text": "EYESHINE",
+     "style": "label",
+     "y": 1300,
+     "size": 58,
+     "color": "danger"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@glow",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "type": "statement",
+   "music_intensity": 0.68,
+   "transition": "crossfade",
+   "narration": "By one estimate, cats need only about a sixth of the light we do. A dim room could feel more like dusk.",
+   "params": {
+    "kicker": "LIGHT NEEDED",
+    "lines": [
+     "~1/6",
+     "OF OURS"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@sixth",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "fov",
+   "type": "compare",
+   "music_intensity": 0.66,
+   "transition": "cut",
+   "narration": "Your view would widen too, to about two hundred degrees, so you'd catch movement almost beside you.",
+   "params": {
+    "title": "FIELD OF VIEW",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "Human",
+      "value": 180,
+      "display": "~180°",
+      "color": "cool"
+     },
+     {
+      "label": "Cat",
+      "value": 200,
+      "display": "~200°",
+      "color": "accent"
+     }
+    ],
+    "source": "Cat vision studies",
+    "reveal_at": [
+     0.3,
+     "@two"
+    ]
+   }
+  },
+  {
+   "id": "blur",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "But here's the catch. Studies put cat sharpness around twenty over one hundred, or worse. A sign you'd read from a hundred feet away, you'd have to walk to twenty.",
+   "params": {
+    "kicker": "THE CATCH",
+    "lines": [
+     "20/100",
+     "OR WORSE"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   },
+   "sfx": [
+    {
+     "at": "@catch",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "dip",
+   "narration": "And reds and greens would fade into muddy tones, a lot like human color blindness. So you'd own the night, but spend your days squinting at a blurry world.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "cat",
+      "x": 540,
+      "y": 760,
+      "size": 640,
+      "color": [
+       0.95,
+       0.82,
+       0.3
+      ],
+      "at": 0.2,
+      "glow": 0.4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@night",
+     "dur": 2.0,
+     "text": "OWN THE NIGHT",
+     "style": "label",
+     "y": 1300,
+     "size": 58,
+     "color": "cool"
+    },
+    {
+     "at": "@squinting",
+     "dur": 2.0,
+     "text": "SQUINT ALL DAY",
+     "style": "label",
+     "y": 1300,
+     "size": 58,
+     "color": "danger"
+    }
+   ]
+  }
+ ]
+}

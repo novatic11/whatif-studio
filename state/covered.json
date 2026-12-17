@@ -334,5 +334,23 @@
   "title": "What If One Side of Earth Always Faced the Sun?",
   "premise": "Earth tidally locked to the Sun; LHS 3844b, substellar clouds, twilight terminator.",
   "date": "2026-12-16"
+ },
+ {
+  "slug": "0058-earth-spins-backwards-short-01",
+  "title": "What If Earth Spun Backwards?",
+  "premise": "Earth's rotation reverses; a climate-model study shows the Sahara greening, new South American deserts and a colder Western Europe.",
+  "date": "2026-12-17"
+ },
+ {
+  "slug": "0059-moon-far-side-short-01",
+  "title": "What If the Moon's Far Side Faced Earth?",
+  "premise": "The Moon's hidden side faces us: almost no dark maria, a thicker crust, and no familiar face in the sky.",
+  "date": "2026-12-17"
+ },
+ {
+  "slug": "0060-cat-night-vision-short-01",
+  "title": "What If You Could See in the Dark Like a Cat?",
+  "premise": "Human eyes with cat vision: slit pupils, a reflective tapetum, ~1/6 the light needed, but blurrier and less colourful.",
+  "date": "2026-12-17"
  }
 ]

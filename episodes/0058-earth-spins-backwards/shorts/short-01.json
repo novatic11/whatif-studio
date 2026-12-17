@@ -1,0 +1,497 @@
+{
+ "title": "What If Earth Spun Backwards?",
+ "slug": "0058-earth-spins-backwards-short-01",
+ "format": "vertical",
+ "pace": "fast",
+ "palette": "verdant",
+ "music_mood": "mystery",
+ "seed": 158,
+ "status": "ready",
+ "meta": {
+  "title": "What If Earth Spun Backwards?",
+  "summary": "Climate scientists simulated an Earth that rotates the other way. The Sahara turns green, new deserts appear in South America, and Western Europe gets much colder.",
+  "tags": [
+   "what if",
+   "earth spin",
+   "retrograde rotation",
+   "climate model",
+   "sahara",
+   "coriolis effect",
+   "earth science",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "Mikolajewicz et al. (2018), The climate of a retrograde rotating Earth, Earth System Dynamics 9, 1191-1215",
+   "url": "https://esd.copernicus.org/articles/9/1191/2018/"
+  },
+  {
+   "title": "Max Planck Institute for Meteorology: What would happen to the climate system if Earth turned the other way around?",
+   "url": "https://mpimet.mpg.de/en/communication/news/new-study-what-would-happen-to-the-climate-system-if-earth-turned-the-other-way-around"
+  },
+  {
+   "title": "Eos: Reversing Earth's Spin Moves Deserts, Reshapes Ocean Currents",
+   "url": "https://eos.org/articles/reversing-earths-spin-moves-deserts-reshapes-ocean-currents"
+  },
+  {
+   "title": "DKRZ: Project Retrograde, imagine Earth rotated in the opposite direction",
+   "url": "https://www.dkrz.de/en/projects-and-partners/projects/focus/retrograde-earth"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Max Planck Institute scientists simulated a retrograde (backwards) rotating Earth with the MPI Earth System Model",
+   "source": 1
+  },
+  {
+   "claim": "The simulations reversed the sign of the Coriolis parameter in both atmosphere and ocean and ran for 6990 model years (nearly seven thousand)",
+   "source": 0
+  },
+  {
+   "claim": "In the retrograde simulation the Sahara and the Arabian desert become greener",
+   "source": 1
+  },
+  {
+   "claim": "Southern Brazil and Argentina become Earth's biggest deserts in the retrograde run",
+   "source": 0
+  },
+  {
+   "claim": "The retrograde Earth has about 11 million square kilometres less desert than the real Earth",
+   "source": 2
+  },
+  {
+   "claim": "On the retrograde Earth much more sea ice forms in the North Atlantic and Nordic Seas",
+   "source": 0
+  },
+  {
+   "claim": "A co-author said that in western Europe you're better off on the real Earth because the retrograde Earth is really cold there",
+   "source": 2
+  },
+  {
+   "claim": "Deep-water formation shifts from the North Atlantic to the North Pacific",
+   "source": 1
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "narration": "Imagine waking up and watching the Sun rise in the west. Nothing else feels different, but overnight, Earth has started spinning the other way.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       0.95
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -150,
+       1.1
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": -0.25,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@west",
+     "dur": 2.4,
+     "text": "SUNRISE: WEST",
+     "style": "label",
+     "y": 1350,
+     "size": 58,
+     "color": "danger"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@overnight",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Guess in the comments which desert disappears.",
+   "params": {
+    "lines": [
+     "WHICH DESERT",
+     "DISAPPEARS?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "model",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "Scientists at the Max Planck Institute actually ran this world in a climate model, for nearly seven thousand simulated years.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       1.05
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -150,
+       0.95
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": -0.25,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "label": "BACKWARDS EARTH"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@seven",
+     "dur": 2.4,
+     "text": "~7,000 MODEL YEARS",
+     "style": "label",
+     "y": 1350,
+     "size": 58,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@model",
+     "name": "tick",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "coriolis",
+   "type": "statement",
+   "music_intensity": 0.64,
+   "transition": "cut",
+   "narration": "Reverse the spin and the Coriolis effect flips. Trade winds and ocean currents all swing the opposite way, and the rain belts move with them.",
+   "params": {
+    "kicker": "CORIOLIS EFFECT",
+    "lines": [
+     "WINDS FLIP",
+     "CURRENTS FLIP"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@flips",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "sahara",
+   "type": "figures",
+   "music_intensity": 0.68,
+   "transition": "crossfade",
+   "narration": "The payoff? The Sahara and the Arabian desert, some of the driest places on Earth, turn green.",
+   "params": {
+    "backdrop": "pulse",
+    "kicker": "SAHARA + ARABIA",
+    "grid": {
+     "shape": "leaf",
+     "cols": 5,
+     "rows": 3,
+     "x": 540,
+     "y": 760,
+     "cell": 150,
+     "size": 110,
+     "at": 0.4,
+     "stagger": 0.12,
+     "color": "accent"
+    }
+   },
+   "overlays": [
+    {
+     "at": "@green",
+     "dur": 2.4,
+     "text": "GREEN",
+     "style": "label",
+     "y": 1300,
+     "size": 70,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@green",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "brazil",
+   "type": "cosmos",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "But the deserts move instead. Southern Brazil and Argentina become the biggest deserts on Earth.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -200,
+       1.0
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -200,
+       1.15
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -200,
+      "r": 300,
+      "spin": -0.25,
+      "light_dir": [
+       0.6,
+       -0.2,
+       0.7
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@Argentina",
+     "dur": 2.4,
+     "text": "NEW DESERTS",
+     "style": "label",
+     "y": 1350,
+     "size": 58,
+     "color": "danger"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@deserts",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "net",
+   "type": "statement",
+   "music_intensity": 0.66,
+   "transition": "crossfade",
+   "narration": "Add it all up, and the backwards planet has about eleven million square kilometers less desert.",
+   "params": {
+    "kicker": "NET CHANGE",
+    "lines": [
+     "−11 MILLION KM²",
+     "OF DESERT"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   },
+   "sfx": [
+    {
+     "at": "@eleven",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "ocean",
+   "type": "cosmos",
+   "music_intensity": 0.64,
+   "transition": "cut",
+   "narration": "Even the deep ocean rearranges. The great sinking of cold water that drives today's Atlantic circulation moves to the North Pacific.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       1.1
+      ]
+     ],
+     [
+      7,
+      [
+       0,
+       -150,
+       1.0
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": -0.25,
+      "light_dir": [
+       -0.2,
+       -0.5,
+       0.8
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@Pacific",
+     "dur": 2.4,
+     "text": "DEEP WATER: PACIFIC",
+     "style": "label",
+     "y": 1350,
+     "size": 58,
+     "color": "cool"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@sinking",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "transition": "dip",
+   "narration": "A greener world. Unless you live in Western Europe. There, far more sea ice forms in the North Atlantic, and one of the researchers summed it up: it's really cold.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -150,
+       1.0
+      ]
+     ],
+     [
+      10,
+      [
+       0,
+       -150,
+       0.9
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "x": 0,
+      "y": -150,
+      "r": 300,
+      "spin": -0.25,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "atmo": [
+       [
+        0,
+        0.8
+       ],
+       [
+        "@ice",
+        1.6,
+        "in_out"
+       ]
+      ],
+      "atmo_color": [
+       0.9,
+       0.95,
+       1.0
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@ice",
+     "dur": 2.4,
+     "text": "MORE SEA ICE",
+     "style": "label",
+     "y": 1350,
+     "size": 58,
+     "color": "cool"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@cold",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

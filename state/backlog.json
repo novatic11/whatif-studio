@@ -128,20 +128,6 @@
   "added": "2026-12-12"
  },
  {
-  "idea": "What if you could see in the dark like a cat?",
-  "premise": "Human eyes with a cat's tapetum and rod density",
-  "angle": "Eyeshine, how much less light cats need, and what you'd trade away (colour, sharp daytime vision).",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-14"
- },
- {
   "idea": "What if you could smell like a dog?",
   "premise": "A dog's nose on a human",
   "angle": "Receptor counts, sniffing mechanics, smelling time (old vs new scent trails).",
@@ -186,33 +172,48 @@
   "added": "2026-12-15"
  },
  {
-  "idea": "What if Earth spun backwards?",
-  "premise": "Earth's rotation reverses direction.",
-  "angle": "Climate-model studies of a retrograde-spinning Earth: deserts move, Sahara greens, ocean currents flip.",
+  "idea": "What if you stood on Pluto?",
+  "premise": "A visit to the dwarf planet New Horizons mapped.",
+  "angle": "Nitrogen-ice plains, water-ice mountains, a hazy blue sky and a Sun that looks like a bright star.",
+  "theme": "Space",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 5,
+   "visual_fit": 5,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-17"
+ },
+ {
+  "idea": "What if a Tambora-sized eruption happened today?",
+  "premise": "A repeat of the 1815 eruption behind 1816's 'year without a summer'.",
+  "angle": "Aerosols, cooled summers, failed harvests then, and what forecasters expect now; keep it non-sensational.",
   "theme": "Earth",
   "scores": {
    "curiosity": 5,
+   "payoff": 4,
+   "evidence": 5,
+   "visual_fit": 4,
+   "freshness": 4,
+   "advertiser_friendly": 4
+  },
+  "added": "2026-12-17"
+ },
+ {
+  "idea": "What if you could sense Earth's magnetic field like a bird?",
+  "premise": "A built-in compass like migrating birds.",
+  "angle": "Cryptochrome and the radical-pair idea in robins; what 'seeing' a field might be like (clearly framed as hypothesis).",
+  "theme": "Life",
+  "scores": {
+   "curiosity": 4,
    "payoff": 4,
    "evidence": 4,
    "visual_fit": 4,
    "freshness": 5,
    "advertiser_friendly": 5
   },
-  "added": "2026-12-16"
- },
- {
-  "idea": "What if the Moon's far side faced Earth?",
-  "premise": "The Moon is locked the other way round.",
-  "angle": "Far side has few dark maria and a thicker crust; what our night sky and folklore would look like.",
-  "theme": "Space",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 5,
-   "freshness": 4,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-16"
+  "added": "2026-12-17"
  }
 ]

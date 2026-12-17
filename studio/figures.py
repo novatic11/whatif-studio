@@ -592,10 +592,60 @@ def sign(ctx, layer, t):
                        (0.20 * math.cos(a1), -0.24 + 0.20 * math.sin(a1)), (0.20 * math.cos(a0), -0.24 + 0.20 * math.sin(a0))])
 
 
+
+def cat(ctx, layer, t):
+    """Domestic cat sitting upright, side view facing right, tail curled at its feet;
+    detail = the eye."""
+    if layer == "base":
+        ctx.new_sub_path()
+        ctx.move_to(-0.20, 0.46)                                    # base of rump
+        ctx.curve_to(-0.32, 0.40, -0.30, 0.16, -0.20, 0.00)         # haunch
+        ctx.curve_to(-0.12, -0.12, -0.02, -0.18, 0.04, -0.20)       # back to neck
+        ctx.curve_to(0.10, -0.12, 0.14, 0.04, 0.12, 0.20)           # chest
+        ctx.curve_to(0.11, 0.32, 0.14, 0.42, 0.16, 0.46)            # front leg
+        ctx.close_path()
+        circle(ctx, 0.10, -0.25, 0.13)                              # head
+        ellipse(ctx, 0.19, -0.215, 0.055, 0.045)                      # muzzle
+        poly(ctx, [(0.00, -0.30), (0.02, -0.48), (0.10, -0.36)])    # back ear
+        poly(ctx, [(0.10, -0.37), (0.17, -0.50), (0.20, -0.32)])    # front ear
+        sw = 0.02 * math.sin(t * 1.3)
+        ctx.new_sub_path()                                          # tail along the ground
+        ctx.move_to(-0.22, 0.40)
+        ctx.curve_to(-0.34, 0.46, -0.10, 0.49 + sw, 0.12, 0.44 + sw)
+        ctx.curve_to(0.17, 0.42 + sw, 0.18, 0.47 + sw, 0.12, 0.48 + sw)
+        ctx.curve_to(-0.10, 0.54, -0.40, 0.52, -0.22, 0.40)
+        ctx.close_path()
+    else:
+        ellipse(ctx, 0.155, -0.27, 0.028, 0.018, -0.2)
+
+
+def _almond(ctx, w, h):
+    ctx.new_sub_path()
+    ctx.move_to(-w, 0)
+    ctx.curve_to(-w * 0.5, -h * 1.33, w * 0.5, -h * 1.33, w, 0)
+    ctx.curve_to(w * 0.5, h * 1.33, -w * 0.5, h * 1.33, -w, 0)
+    ctx.close_path()
+
+
+def cat_eye(ctx, layer, t):
+    """Close-up cat eye (almond iris) in bright light; detail = narrow slit pupil."""
+    if layer == "base":
+        _almond(ctx, 0.50, 0.30)
+    else:
+        ellipse(ctx, 0.0, 0.0, 0.035, 0.30)
+
+
+def cat_eye_wide(ctx, layer, t):
+    """Close-up cat eye in the dark; detail = fully dilated round pupil."""
+    if layer == "base":
+        _almond(ctx, 0.50, 0.30)
+    else:
+        ellipse(ctx, 0.0, 0.0, 0.25, 0.29)
+
 SHAPES = {
     "person": person, "head": head, "bee": bee, "butterfly": butterfly, "beetle": beetle,
     "flower": flower, "leaf": leaf, "bird": bird, "dolphin": dolphin, "sea_slug": sea_slug,
     "sun": sun, "axolotl": axolotl, "axolotl_stub": axolotl_stub, "bat": bat, "tardigrade": tardigrade, "tardigrade_tun": tardigrade_tun,
-    "sperm_whale": sperm_whale, "bear": bear, "hippo": hippo,
+    "sperm_whale": sperm_whale, "cat": cat, "cat_eye": cat_eye, "cat_eye_wide": cat_eye_wide, "bear": bear, "hippo": hippo,
     "raindrop": raindrop, "elephant": elephant, "pine": pine, "bolt": bolt, "dinosaur": dinosaur, "geyser": geyser, "sign": sign,
 }

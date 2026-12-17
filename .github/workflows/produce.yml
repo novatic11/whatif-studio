@@ -27,7 +27,7 @@ jobs:
           mkdir -p ~/.local/share/fonts && cp assets/fonts/*.otf assets/fonts/*.ttf ~/.local/share/fonts/ && fc-cache -f > /dev/null
       - name: Python packages
         run: |
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "torch==2.8.0" --index-url https://download.pytorch.org/whl/cpu
           pip install -q -r requirements.txt
       - uses: actions/cache@v4
         with:

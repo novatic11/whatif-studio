@@ -839,5 +839,47 @@
   "uploaded_at": "2026-12-17T08:08:07+00:00",
   "plan_hash": "b5de33726131ab12",
   "warnings": []
+ },
+ "episodes/0061-stand-on-pluto/shorts/short-01.json": {
+  "video_id": "QMZ7Zo4ry8E",
+  "title": "What If You Stood on Pluto?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-25T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 65.4,
+  "uploaded_at": "2026-12-19T08:07:25+00:00",
+  "plan_hash": "00ccc091fd8916d3",
+  "warnings": []
+ },
+ "episodes/0062-tambora-today/shorts/short-01.json": {
+  "video_id": "roqetPjv0jM",
+  "title": "What If a Tambora-Sized Eruption Happened Today?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-26T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 61.8,
+  "uploaded_at": "2026-12-19T08:09:30+00:00",
+  "plan_hash": "73d876c86e779f00",
+  "warnings": []
+ },
+ "episodes/0063-earth-two-moons/shorts/short-01.json": {
+  "video_id": "NTh_yZ2anpU",
+  "title": "What If Earth Had Two Moons? It May Have Once",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-26T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 61.2,
+  "uploaded_at": "2026-12-19T08:12:05+00:00",
+  "plan_hash": "d4e53f274dfc3c83",
+  "warnings": []
  }
 }

@@ -683,5 +683,32 @@
  {
   "at": "2026-12-18T19:04:27+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-12-19T08:07:25+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0061-stand-on-pluto/shorts/short-01.json",
+  "video_id": "QMZ7Zo4ry8E",
+  "publish_at": "2026-12-25T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-19T08:09:30+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0062-tambora-today/shorts/short-01.json",
+  "video_id": "roqetPjv0jM",
+  "publish_at": "2026-12-26T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-19T08:12:06+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0063-earth-two-moons/shorts/short-01.json",
+  "video_id": "NTh_yZ2anpU",
+  "publish_at": "2026-12-26T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
  }
 ]

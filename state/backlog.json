@@ -1,19 +1,5 @@
 [
  {
-  "idea": "What if Earth had two moons?",
-  "premise": "A second moon joins ours.",
-  "angle": "Tides, eclipses, orbital stability, and the hypothesis Earth once had a second moon.",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 4,
-   "evidence": 3,
-   "visual_fit": 4,
-   "freshness": 4,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-11-27"
- },
- {
   "idea": "What if you lived to 1,000?",
   "premise": "Human lifespan stretches tenfold.",
   "angle": "What biology limits aging; Greenland shark ~400 years; immortal jellyfish.",
@@ -172,36 +158,6 @@
   "added": "2026-12-15"
  },
  {
-  "idea": "What if you stood on Pluto?",
-  "premise": "A visit to the dwarf planet New Horizons mapped.",
-  "angle": "Nitrogen-ice plains, water-ice mountains, a hazy blue sky and a Sun that looks like a bright star.",
-  "theme": "Space",
-  "scores": {
-   "curiosity": 4,
-   "payoff": 4,
-   "evidence": 5,
-   "visual_fit": 5,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-17"
- },
- {
-  "idea": "What if a Tambora-sized eruption happened today?",
-  "premise": "A repeat of the 1815 eruption behind 1816's 'year without a summer'.",
-  "angle": "Aerosols, cooled summers, failed harvests then, and what forecasters expect now; keep it non-sensational.",
-  "theme": "Earth",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 4,
-   "evidence": 5,
-   "visual_fit": 4,
-   "freshness": 4,
-   "advertiser_friendly": 4
-  },
-  "added": "2026-12-17"
- },
- {
   "idea": "What if you could sense Earth's magnetic field like a bird?",
   "premise": "A built-in compass like migrating birds.",
   "angle": "Cryptochrome and the radical-pair idea in robins; what 'seeing' a field might be like (clearly framed as hypothesis).",
@@ -215,5 +171,47 @@
    "advertiser_friendly": 5
   },
   "added": "2026-12-17"
+ },
+ {
+  "idea": "What if you stood on Io?",
+  "premise": "Jupiter's moon Io is the most volcanically active world known",
+  "angle": "Hundreds of volcanoes, lava lakes, plumes hundreds of km high, Jupiter filling the sky",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 5,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-19"
+ },
+ {
+  "idea": "What if the dinosaur-killing asteroid had missed?",
+  "premise": "The Chicxulub impact 66 million years ago ended the non-avian dinosaurs",
+  "angle": "Mammals stay small; what the impact actually did in hours, days, years",
+  "scores": {
+   "curiosity": 5,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-19"
+ },
+ {
+  "idea": "What if you lived on Mars' moon Phobos?",
+  "premise": "Phobos orbits Mars three times a day and is slowly spiraling inward",
+  "angle": "Mars fills the sky, a jump could nearly launch you, and Phobos will eventually break apart",
+  "scores": {
+   "curiosity": 4,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 5,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-19"
  }
 ]

@@ -69,6 +69,25 @@ def planet_texture(kind="earth", seed=3):
         h = (h - h.mean()) / h.std()
         rgb = _ramp(h, [(-2.5, (0.35, 0.16, 0.08)), (0, (0.66, 0.34, 0.18)), (1.5, (0.82, 0.55, 0.36)), (2.5, (0.9, 0.85, 0.8))])
         return rgb, zeros, zeros, zeros
+    if kind == "pluto":  # beige/peach ice with dark red-brown lowlands and one bright heart-shaped glacier
+        h = _fbm(p, seed, octaves=7, base_freq=1.8)
+        h = (h - h.mean()) / h.std()
+        rgb = _ramp(h, [(-2.5, (0.30, 0.15, 0.10)), (-0.6, (0.48, 0.28, 0.20)), (0.4, (0.80, 0.66, 0.54)),
+                        (2.5, (0.93, 0.86, 0.78))])
+        # equatorial dark belt, broken up by noise
+        belt = np.clip(1.0 - np.abs(p[..., 1] + 0.05) * 4.5 + _fbm(p, seed + 9, 4, 3.0) * 1.2, 0, 1)
+        rgb = rgb * (1 - 0.55 * belt[..., None]) + np.array([0.33, 0.16, 0.11]) * 0.55 * belt[..., None]
+        # heart: implicit heart curve on the hemisphere facing lon 0 (+z), just north of the equator
+        u = p[..., 0] / 0.42
+        v = (p[..., 1] - 0.18) / 0.42 + 0.15
+        wob = _fbm(p, seed + 13, 5, 5.0)
+        c1 = 0.55 - np.sqrt((u + 0.45) ** 2 + (v - 0.35) ** 2)  # two rounded lobes...
+        c2 = 0.50 - np.sqrt((u - 0.48) ** 2 + (v - 0.30) ** 2)
+        tri = np.minimum((v + 1.05) * 0.62 - np.abs(u), 0.45 - v)  # ...tapering to a point below
+        hf = np.maximum(np.maximum(c1, c2), tri) + wob * 0.14
+        heart = np.where(p[..., 2] > 0, np.clip(hf * 5.0, 0, 1), 0.0)
+        rgb = rgb * (1 - heart[..., None]) + np.array([0.96, 0.94, 0.90]) * heart[..., None]
+        return rgb, zeros, zeros, zeros
     if kind == "moon":
         h = _fbm(p, seed, octaves=7, base_freq=2.0)
         h = (h - h.mean()) / h.std()

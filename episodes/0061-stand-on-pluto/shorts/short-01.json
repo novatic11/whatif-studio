@@ -1,0 +1,554 @@
+{
+ "title": "What If You Stood on Pluto?",
+ "slug": "0061-stand-on-pluto-short-01",
+ "format": "vertical",
+ "pace": "fast",
+ "palette": "deep_space",
+ "music_mood": "awe",
+ "seed": 161,
+ "status": "ready",
+ "meta": {
+  "title": "What If You Stood on Pluto?",
+  "summary": "Pluto is a tiny, frozen world with a heart-shaped glacier of nitrogen ice. Here's what standing on it would be like, from the dim noon light to a moon that never moves in the sky.",
+  "tags": [
+   "what if",
+   "pluto",
+   "dwarf planet",
+   "new horizons",
+   "charon",
+   "sputnik planitia",
+   "space",
+   "solar system",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "sources": [
+  {
+   "title": "NASA Science: Pluto Facts",
+   "url": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+  },
+  {
+   "title": "NASA NSSDCA: Pluto Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html"
+  },
+  {
+   "title": "NASA Science: Pluto Time",
+   "url": "https://science.nasa.gov/dwarf-planets/pluto/plutotime"
+  },
+  {
+   "title": "Stern et al. (2015), The Pluto system: Initial results from its exploration by New Horizons, Science",
+   "url": "https://arxiv.org/abs/1510.07704"
+  },
+  {
+   "title": "Nimmo et al. (2016), Reorientation of Sputnik Planitia implies a subsurface ocean on Pluto, Nature",
+   "url": "https://www.nature.com/articles/nature20148"
+  },
+  {
+   "title": "NASA: New Horizons Finds Blue Skies and Water Ice on Pluto",
+   "url": "https://www.nasa.gov/missions/new-horizons-finds-blue-skies-and-water-ice-on-pluto"
+  },
+  {
+   "title": "New Constraints on Pluto's Sputnik Planitia Ice Sheet (2021), describing a ~1000 km-wide nitrogen ice sheet",
+   "url": "https://arxiv.org/abs/2109.11479"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Pluto averages about 5.9 billion km from the Sun",
+   "source": 0
+  },
+  {
+   "claim": "Pluto's average temperature is about -232 C (-387 F)",
+   "source": 0
+  },
+  {
+   "claim": "Sunlight on Pluto is about 1,000 times dimmer than on Earth; noon on Pluto is about as bright as dawn or dusk on Earth",
+   "source": 2
+  },
+  {
+   "claim": "Surface gravity 0.62 m/s^2 (about 6% of Earth's 9.8); a 3 m/s jump rises v^2/2g ~ 7 m and stays aloft 2v/g ~ 10 s",
+   "source": 1
+  },
+  {
+   "claim": "Sputnik Planitia, the western lobe of the heart, is an ice sheet of frozen nitrogen about 1,000 km wide",
+   "source": 6
+  },
+  {
+   "claim": "Pluto's haze is blue",
+   "source": 5
+  },
+  {
+   "claim": "Charon's radius (606 km) is about half of Pluto's (1,187 km)",
+   "source": 3
+  },
+  {
+   "claim": "A Pluto day (about 153 hours, 6.4 Earth days) equals Charon's orbital period, so the two keep the same faces turned to each other",
+   "source": 0
+  },
+  {
+   "claim": "Sputnik Planitia lies close to the anti-Charon point, so Charon is not visible from there",
+   "source": 4
+  },
+  {
+   "claim": "Pluto takes about 248 Earth years to orbit the Sun; it was discovered in 1930, so its first full orbit since discovery ends around 2178",
+   "source": 0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "narration": "Imagine stepping onto Pluto, a tiny frozen world almost six billion kilometers from the Sun, with a giant heart of ice on its face.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       0.85
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -250,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "pluto",
+      "spin": 0.0,
+      "rot0": 0.0,
+      "seed": 3,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "tilt": 0.2,
+      "atmo": 0.4,
+      "atmo_color": [
+       0.45,
+       0.65,
+       1.0
+      ],
+      "x": 0,
+      "y": -230,
+      "r": 300
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@six",
+     "dur": 2.6,
+     "text": "~5.9 BILLION KM FROM THE SUN",
+     "style": "label",
+     "y": 1300,
+     "size": 52,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@heart",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Comment where you'd plant your flag.",
+   "params": {
+    "lines": [
+     "WHERE'S",
+     "YOUR FLAG?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "cold",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "crossfade",
+   "narration": "First, the cold. The average temperature is about minus two hundred thirty degrees Celsius.",
+   "params": {
+    "kicker": "AVERAGE TEMPERATURE",
+    "lines": [
+     "-232°C"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@minus",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "The Sun is just a brilliant point. Its light is about a thousand times dimmer than on Earth, so noon here looks like twilight back home.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       1.0
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -250,
+       1.06
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "star",
+      "x": 330,
+      "y": -640,
+      "r": 14,
+      "light": 0.8
+     },
+     {
+      "kind": "planet",
+      "planet": "pluto",
+      "spin": 0.0,
+      "rot0": 0.0,
+      "seed": 3,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "tilt": 0.2,
+      "atmo": 0.4,
+      "atmo_color": [
+       0.45,
+       0.65,
+       1.0
+      ],
+      "x": -60,
+      "y": -120,
+      "r": 260,
+      "light": 0.55
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@thousand",
+     "dur": 2.6,
+     "text": "~1,000x DIMMER",
+     "style": "label",
+     "y": 1300,
+     "size": 60,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "jump",
+   "type": "figures",
+   "music_intensity": 0.64,
+   "transition": "cut",
+   "narration": "Gravity is about six percent of Earth's. A normal jump would carry you about seven meters up, and you'd float for nearly ten seconds.",
+   "params": {
+    "backdrop": "stars",
+    "kicker": "LOW GRAVITY",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 540,
+      "y": [
+       [
+        0,
+        920
+       ],
+       [
+        "@jump",
+        920
+       ],
+       [
+        "@seconds",
+        470,
+        "in_out"
+       ]
+      ],
+      "size": 300,
+      "color": "accent",
+      "at": 0.2,
+      "glow": 0.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@six",
+     "dur": 2.6,
+     "text": "~6% OF EARTH'S GRAVITY",
+     "style": "label",
+     "y": 1250,
+     "size": 56,
+     "color": "accent"
+    },
+    {
+     "at": "@seven",
+     "dur": 2.6,
+     "text": "~7 M UP",
+     "style": "label",
+     "y": 1250,
+     "size": 60,
+     "color": "cool"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@jump",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "type": "cosmos",
+   "music_intensity": 0.68,
+   "transition": "crossfade",
+   "narration": "That heart is Sputnik Planitia, a sheet of frozen nitrogen about a thousand kilometers wide, under a sky of soft blue haze.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -230,
+       1.0
+      ]
+     ],
+     [
+      7,
+      [
+       -20,
+       -230,
+       1.3
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "pluto",
+      "spin": 0.0,
+      "rot0": 0.0,
+      "seed": 3,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "tilt": 0.2,
+      "atmo": 0.4,
+      "atmo_color": [
+       0.45,
+       0.65,
+       1.0
+      ],
+      "x": 0,
+      "y": -330,
+      "r": 300
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@Sputnik",
+     "dur": 2.6,
+     "text": "SPUTNIK PLANITIA",
+     "style": "label",
+     "y": 1360,
+     "size": 56,
+     "color": "cool"
+    },
+    {
+     "at": "@thousand",
+     "dur": 2.6,
+     "text": "~1,000 KM OF NITROGEN ICE",
+     "style": "label",
+     "y": 1360,
+     "size": 52,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "id": "charon",
+   "type": "cosmos",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "Pluto's moon Charon is half its width, and it circles once per Pluto day. So from one side, Charon hangs frozen in the sky, never rising or setting.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       0.95
+      ]
+     ],
+     [
+      9,
+      [
+       0,
+       -250,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "pluto",
+      "spin": 0.0,
+      "rot0": 2.6,
+      "seed": 3,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "tilt": 0.2,
+      "atmo": 0.4,
+      "atmo_color": [
+       0.45,
+       0.65,
+       1.0
+      ],
+      "x": -170,
+      "y": -80,
+      "r": 240
+     },
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "x": 250,
+      "y": -560,
+      "r": 120,
+      "spin": 0.0,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "atmo": 0.0,
+      "label": "CHARON"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@half",
+     "dur": 2.6,
+     "text": "HALF PLUTO'S WIDTH",
+     "style": "label",
+     "y": 1300,
+     "size": 56,
+     "color": "cool"
+    },
+    {
+     "at": "@frozen",
+     "dur": 2.6,
+     "text": "NEVER RISES OR SETS",
+     "style": "label",
+     "y": 1300,
+     "size": 56,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@frozen",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "anti",
+   "type": "statement",
+   "music_intensity": 0.66,
+   "transition": "crossfade",
+   "narration": "But stand in the heart, and you'd never see it at all. The heart sits almost exactly opposite Charon.",
+   "params": {
+    "kicker": "FROM THE HEART",
+    "lines": [
+     "NO CHARON",
+     "IN THE SKY"
+    ],
+    "accent_line": 0,
+    "backdrop": "stars"
+   }
+  },
+  {
+   "id": "end",
+   "type": "timeline",
+   "music_intensity": 0.62,
+   "transition": "dip",
+   "narration": "One orbit of the Sun takes Pluto two hundred forty-eight years. Since its discovery in nineteen thirty, it hasn't finished even half a lap.",
+   "params": {
+    "title": "ONE PLUTO YEAR",
+    "fit": true,
+    "spacing": 330,
+    "span": [
+     "1930",
+     "2178"
+    ],
+    "events": [
+     {
+      "at": "@discovery",
+      "label": "Discovered",
+      "when": "1930",
+      "color": "cool"
+     },
+     {
+      "at": "@half",
+      "label": "Under half a lap",
+      "when": "today",
+      "color": "accent"
+     },
+     {
+      "at": "@lap",
+      "label": "First full lap",
+      "when": "~2178",
+      "color": "warn"
+     }
+    ]
+   }
+  }
+ ]
+}

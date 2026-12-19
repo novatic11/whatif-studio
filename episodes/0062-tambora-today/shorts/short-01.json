@@ -1,0 +1,321 @@
+{
+ "title": "What If a Tambora-Sized Eruption Happened Today?",
+ "slug": "0062-tambora-today-short-01",
+ "format": "vertical",
+ "pace": "fast",
+ "palette": "ember",
+ "music_mood": "tense",
+ "seed": 162,
+ "status": "ready",
+ "meta": {
+  "title": "What If a Tambora-Sized Eruption Happened Today?",
+  "summary": "In 1815 Mount Tambora produced the largest eruption in recorded history and helped cause 1816's 'Year Without a Summer'. Researchers estimate a one-in-six chance of an eruption that size this century.",
+  "tags": [
+   "what if",
+   "tambora",
+   "volcano",
+   "year without a summer",
+   "1816",
+   "eruption",
+   "climate",
+   "earth science",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "NASA Earth Observatory: Mount Tambora Volcano, Sumbawa Island, Indonesia",
+   "url": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/"
+  },
+  {
+   "title": "Luterbacher & Pfister (2015), The year without a summer, Nature Geoscience",
+   "url": "https://www.nature.com/articles/ngeo2404"
+  },
+  {
+   "title": "University of Cambridge: Risk of volcano catastrophe 'a roll of the dice' (Cassidy & Mani, Nature 2022)",
+   "url": "https://www.birmingham.ac.uk/news-archive/2022/risk-of-volcano-catastrophe-a-roll-of-the-dice-say-experts"
+  },
+  {
+   "title": "Discover Magazine (Erik Klemetti): Tambora 1815: Just How Big Was The Eruption?",
+   "url": "https://www.discovermagazine.com/tambora-1815-just-how-big-was-the-eruption-6692"
+  },
+  {
+   "title": "Scientific American: April 10, 1815: The Eruption that Shook the World",
+   "url": "https://www.scientificamerican.com/blog/history-of-geology/april-10-1815-the-eruption-that-shook-the-world/"
+  },
+  {
+   "title": "Cassidy & Mani (2022), Huge volcanic eruptions: time to prepare, Nature 608, 469",
+   "url": "https://www.nature.com/articles/d41586-022-02177-x"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Tambora, on Sumbawa in Indonesia, erupted in April 1815 in the largest eruption in recorded history",
+   "source": 4
+  },
+  {
+   "claim": "About 150 cubic kilometers of tephra (rock and ash) were erupted",
+   "source": 0
+  },
+  {
+   "claim": "Ash was recognized at least 1,300 km away; New York to Chicago is about 1,150 km",
+   "source": 0
+  },
+  {
+   "claim": "The eruption column reached about 33 km and possibly 43 km high; airliners cruise at about 10-12 km",
+   "source": 3
+  },
+  {
+   "claim": "Sulfate aerosols from Tambora dimmed sunlight and caused the cold 'year without a summer' of 1816, with harvest failures and food crises in Europe",
+   "source": 1
+  },
+  {
+   "claim": "New England had summer frosts in 1816",
+   "source": 4
+  },
+  {
+   "claim": "Cassidy and Mani estimate a one-in-six chance of a magnitude-7 eruption in the next 100 years",
+   "source": 2
+  },
+  {
+   "claim": "Only 27% of eruptions since 1950 have had a seismometer anywhere near them",
+   "source": 2
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "narration": "In April eighteen fifteen, Mount Tambora in Indonesia exploded in the biggest eruption in recorded history. So what if one that size went off today?",
+   "params": {
+    "kicker": "INDONESIA, 1815",
+    "lines": [
+     "TAMBORA"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@exploded",
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Guess in the comments: how far would it reach?",
+   "params": {
+    "lines": [
+     "HOW FAR",
+     "WOULD IT REACH?"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "plume",
+   "type": "compare",
+   "music_intensity": 0.66,
+   "transition": "cut",
+   "narration": "Tambora threw out about a hundred fifty cubic kilometers of rock and ash, in a column up to forty-three kilometers high, about four times higher than airliners fly.",
+   "params": {
+    "title": "HOW HIGH IT REACHED",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "AIRLINER",
+      "value": 11,
+      "display": "~11 KM",
+      "color": "muted",
+      "at": "@airliners"
+     },
+     {
+      "label": "TAMBORA'S COLUMN",
+      "value": 43,
+      "display": "UP TO 43 KM",
+      "color": "accent",
+      "at": "@column"
+     }
+    ],
+    "source": "Klemetti / Discover"
+   },
+   "overlays": [
+    {
+     "at": "@hundred",
+     "dur": 2.6,
+     "text": "~150 KM³ OF ROCK AND ASH",
+     "style": "label",
+     "y": 1380,
+     "size": 54,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@column",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "ash",
+   "type": "compare",
+   "music_intensity": 0.64,
+   "transition": "crossfade",
+   "narration": "Its ash was found at least thirteen hundred kilometers away. That's farther than from New York to Chicago.",
+   "params": {
+    "title": "HOW FAR THE ASH FELL",
+    "mode": "bars",
+    "items": [
+     {
+      "label": "NEW YORK TO CHICAGO",
+      "value": 1150,
+      "display": "~1,150 KM",
+      "color": "muted",
+      "at": "@New"
+     },
+     {
+      "label": "TAMBORA'S ASH",
+      "value": 1300,
+      "display": "1,300+ KM",
+      "color": "accent",
+      "at": "@thirteen"
+     }
+    ],
+    "source": "NASA Earth Observatory"
+   }
+  },
+  {
+   "id": "sky",
+   "type": "figures",
+   "music_intensity": 0.64,
+   "transition": "crossfade",
+   "narration": "Sulfur from the blast spread through the upper atmosphere and dimmed the Sun. The next year, 1816, became the year without a summer.",
+   "params": {
+    "backdrop": "none",
+    "kicker": "1816",
+    "figures": [
+     {
+      "shape": "sun",
+      "x": 540,
+      "y": 620,
+      "size": 420,
+      "color": "accent",
+      "to_color": "muted",
+      "tint_at": "@dimmed",
+      "tint_dur": 2.0,
+      "at": 0.2,
+      "glow": 0.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@year",
+     "dur": 2.6,
+     "text": "THE YEAR WITHOUT A SUMMER",
+     "style": "label",
+     "y": 1250,
+     "size": 52,
+     "color": "cool"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@dimmed",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "crops",
+   "type": "figures",
+   "music_intensity": 0.66,
+   "transition": "cut",
+   "narration": "New England saw frost in the middle of summer. Harvests failed across Europe, and food ran short.",
+   "params": {
+    "backdrop": "stars",
+    "kicker": "HARVESTS FAIL",
+    "grid": {
+     "shape": "leaf",
+     "cols": 5,
+     "rows": 3,
+     "x": 540,
+     "y": 640,
+     "cell": 170,
+     "size": 120,
+     "at": 0.2,
+     "stagger": 0.05,
+     "color": [
+      0.45,
+      0.75,
+      0.35
+     ],
+     "hi": 3,
+     "hi_color": "accent",
+     "hi_at": "@failed",
+     "rest": "dim"
+    }
+   },
+   "overlays": [
+    {
+     "at": "@frost",
+     "dur": 2.6,
+     "text": "FROST IN SUMMER",
+     "style": "label",
+     "y": 1250,
+     "size": 56,
+     "color": "cool"
+    }
+   ]
+  },
+  {
+   "id": "odds",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "crossfade",
+   "narration": "Today, with eight billion people depending on global harvests, researchers estimate about a one in six chance of an eruption that size this century.",
+   "params": {
+    "kicker": "THIS CENTURY",
+    "lines": [
+     "1 IN 6"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse"
+   },
+   "sfx": [
+    {
+     "at": "@six",
+     "name": "impact",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "statement",
+   "music_intensity": 0.6,
+   "transition": "dip",
+   "narration": "And since nineteen fifty, only about a quarter of eruptions had a seismometer anywhere nearby. The next Tambora could be a volcano almost nobody is watching.",
+   "params": {
+    "kicker": "ERUPTIONS SINCE 1950",
+    "lines": [
+     "27%",
+     "MONITORED NEARBY"
+    ],
+    "accent_line": 0,
+    "backdrop": "stars"
+   }
+  }
+ ]
+}

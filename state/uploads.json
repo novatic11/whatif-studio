@@ -881,5 +881,47 @@
   "uploaded_at": "2026-12-19T08:12:05+00:00",
   "plan_hash": "d4e53f274dfc3c83",
   "warnings": []
+ },
+ "episodes/0064-stand-on-io/shorts/short-01.json": {
+  "video_id": "l2HhTXnSHos",
+  "title": "What If You Stood on Io, the Most Volcanic World We Know?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-27T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 63.0,
+  "uploaded_at": "2026-12-20T08:09:51+00:00",
+  "plan_hash": "ed6e835859035174",
+  "warnings": []
+ },
+ "episodes/0065-live-on-phobos/shorts/short-01.json": {
+  "video_id": "W2BBXpibf4c",
+  "title": "What If You Lived on Mars' Moon Phobos?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-27T18:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Space",
+  "duration": 62.4,
+  "uploaded_at": "2026-12-20T08:12:04+00:00",
+  "plan_hash": "827280318e420253",
+  "warnings": []
+ },
+ "episodes/0066-asteroid-missed/shorts/short-01.json": {
+  "video_id": "AmzQ0jJt7u8",
+  "title": "What If the Asteroid That Killed the Dinosaurs Had Missed?",
+  "kind": "short",
+  "status": "uploaded",
+  "privacy": "private",
+  "publish_at": "2026-12-28T01:00:00Z",
+  "mode": "scheduled_public",
+  "playlist": "What If: Earth",
+  "duration": 63.5,
+  "uploaded_at": "2026-12-20T08:14:16+00:00",
+  "plan_hash": "6a7583c2aa78cb9a",
+  "warnings": []
  }
 }

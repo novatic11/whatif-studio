@@ -714,5 +714,32 @@
  {
   "at": "2026-12-19T18:38:03+00:00",
   "msg": "Nothing ready to produce"
+ },
+ {
+  "at": "2026-12-20T08:09:52+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0064-stand-on-io/shorts/short-01.json",
+  "video_id": "l2HhTXnSHos",
+  "publish_at": "2026-12-27T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-20T08:12:04+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0065-live-on-phobos/shorts/short-01.json",
+  "video_id": "W2BBXpibf4c",
+  "publish_at": "2026-12-27T18:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
+ },
+ {
+  "at": "2026-12-20T08:14:17+00:00",
+  "msg": "Uploaded",
+  "item": "episodes/0066-asteroid-missed/shorts/short-01.json",
+  "video_id": "AmzQ0jJt7u8",
+  "publish_at": "2026-12-28T01:00:00Z",
+  "mode": "scheduled_public",
+  "warnings": []
  }
 ]

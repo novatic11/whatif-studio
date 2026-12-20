@@ -1,0 +1,560 @@
+{
+ "title": "What If You Lived on Phobos?",
+ "slug": "0065-live-on-phobos-short-01",
+ "format": "vertical",
+ "pace": "fast",
+ "palette": "ember",
+ "music_mood": "awe",
+ "seed": 165,
+ "status": "ready",
+ "meta": {
+  "title": "What If You Lived on Mars' Moon Phobos?",
+  "summary": "From Phobos, Mars would fill a huge part of the sky and you'd weigh less than a golf ball. But Phobos is slowly falling toward Mars, and in tens of millions of years it should break apart into a ring.",
+  "tags": [
+   "what if",
+   "phobos",
+   "mars",
+   "moons of mars",
+   "low gravity",
+   "planetary rings",
+   "space",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "sources": [
+  {
+   "title": "NASA Science: Mars' moons facts",
+   "url": "https://science.nasa.gov/mars/moons/facts"
+  },
+  {
+   "title": "Space.com: Phobos, facts about the doomed Martian moon",
+   "url": "https://www.space.com/20346-phobos-moon.html"
+  },
+  {
+   "title": "NASA: Phobos is slowly falling apart",
+   "url": "https://www.nasa.gov/feature/goddard/phobos-is-falling-apart"
+  },
+  {
+   "title": "Scientific American: Mars may become a ringed planet someday",
+   "url": "https://www.scientificamerican.com/article/mars-may-become-a-ringed-planet-someday/"
+  },
+  {
+   "title": "Nature News: Mars moon will crumble into a ring (Black & Mittal, Nature Geoscience 2015)",
+   "url": "https://www.nature.com/articles/nature.2015.18852"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Phobos orbits about 6,000 km above Mars' surface, circling three times a day",
+   "source": 0
+  },
+  {
+   "claim": "Mars (radius ~3,390 km) seen from ~9,400 km from its centre spans roughly 42 degrees, about 80 times the full Moon's 0.52 degrees (calculation)",
+   "source": 0
+  },
+  {
+   "claim": "Phobos is about 27 km across at its longest",
+   "source": 0
+  },
+  {
+   "claim": "Phobos surface gravity is about 0.0057 m/s^2, roughly 1/1,700 of Earth's; a 70 kg person would weigh like ~41 g on Earth, less than a 45.9 g golf ball (calculation)",
+   "source": 1
+  },
+  {
+   "claim": "Rough estimate: a 3 m/s jump in 0.0057 m/s^2 gravity rises ~790 m and lasts ~17 minutes, ignoring Phobos' irregular shape and rotation (calculation)",
+   "source": 1
+  },
+  {
+   "claim": "Phobos is moving closer to Mars by about 2 meters per century",
+   "source": 3
+  },
+  {
+   "claim": "Long grooves on Phobos may be early signs of structural failure from tidal stress ('stretch marks')",
+   "source": 2
+  },
+  {
+   "claim": "Phobos may break apart into a ring around Mars in about 20 to 40 million years",
+   "source": 4
+  },
+  {
+   "claim": "Phobos is tidally locked, so Mars stays in the same part of its sky as seen from the near side",
+   "source": 1
+  },
+  {
+   "claim": "Stickney crater is about 10 km (six miles) across, nearly half the moon's width",
+   "source": 0
+  },
+  {
+   "claim": "Phobos escape velocity is about 41 km/h (~11 m/s)",
+   "source": 1
+  },
+  {
+   "claim": "The ring could last from about 1 million to 100 million years before its debris falls to Mars",
+   "source": 4
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "narration": "Live on Phobos, and Mars hangs over you, about eighty times wider than our full Moon looks from Earth. And it never sets. It just sits there in your sky.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       0.95
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -250,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 40,
+      "y": -560,
+      "r": 360,
+      "atmo": 0.25,
+      "seed": 5,
+      "atmo_color": [
+       0.9,
+       0.6,
+       0.45
+      ],
+      "label": "MARS"
+     },
+     {
+      "kind": "planet",
+      "planet": "phobos",
+      "spin": 0.0,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": -60,
+      "y": 420,
+      "r": 430,
+      "atmo": 0.0,
+      "seed": 17,
+      "rot0": 0.0
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@eighty",
+     "dur": 2.6,
+     "text": "~80× THE FULL MOON",
+     "style": "label",
+     "y": 230,
+     "size": 54,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@Mars",
+     "name": "shimmer",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Subscribe if you'd move in for that view.",
+   "params": {
+    "lines": [
+     "MARS-VIEW",
+     "APARTMENT?"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "orbit",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "Phobos is a lumpy rock about twenty-seven kilometers long. It skims just six thousand kilometers above Mars, and laps it three times a day.",
+   "params": {
+    "camera": [
+     0,
+     -500,
+     1.1
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": -500,
+      "r": 200,
+      "atmo": 0.25,
+      "seed": 5,
+      "atmo_color": [
+       0.9,
+       0.6,
+       0.45
+      ],
+      "label": "MARS"
+     },
+     {
+      "kind": "planet",
+      "planet": "phobos",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": 0,
+      "r": 16,
+      "atmo": 0.0,
+      "seed": 17,
+      "orbit": {
+       "cx": 0,
+       "cy": -500,
+       "r": 320,
+       "period": 8,
+       "phase": 0.3,
+       "squash": 0.8
+      },
+      "label": "PHOBOS"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@six",
+     "dur": 2.6,
+     "text": "6,000 KM UP",
+     "style": "label",
+     "y": 1300,
+     "size": 60,
+     "color": "cool"
+    },
+    {
+     "at": "@three",
+     "dur": 2.6,
+     "text": "3 LAPS A DAY",
+     "style": "label",
+     "y": 1300,
+     "size": 60,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@skims",
+     "name": "whoosh",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "stickney",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "transition": "cut",
+   "narration": "Up close, one side is dominated by a crater called Stickney, about ten kilometers across. That's nearly half the width of the whole moon.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -300,
+       0.95
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -300,
+       1.1
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "phobos",
+      "spin": 0.0,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": -560,
+      "r": 320,
+      "atmo": 0.0,
+      "seed": 17,
+      "label": "PHOBOS",
+      "rot0": 0.0
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@ten",
+     "dur": 2.6,
+     "text": "STICKNEY: ~10 KM",
+     "style": "label",
+     "y": 1240,
+     "size": 56,
+     "color": "accent"
+    },
+    {
+     "at": "@half",
+     "dur": 2.6,
+     "text": "~HALF THE MOON'S WIDTH",
+     "style": "label",
+     "y": 1240,
+     "size": 52,
+     "color": "cool"
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "type": "compare",
+   "music_intensity": 0.62,
+   "transition": "crossfade",
+   "narration": "Its gravity is so weak that you'd weigh less than a golf ball. One good jump could carry you hundreds of meters up, and you'd drift for a quarter of an hour.",
+   "params": {
+    "title": "YOUR WEIGHT",
+    "mode": "bars",
+    "log": true,
+    "items": [
+     {
+      "label": "ON EARTH",
+      "value": 70000,
+      "display": "70 kg",
+      "color": "muted"
+     },
+     {
+      "label": "ON PHOBOS",
+      "value": 41,
+      "display": "~40 g",
+      "color": "accent"
+     }
+    ],
+    "source": "Space.com"
+   }
+  },
+  {
+   "id": "escape",
+   "type": "statement",
+   "music_intensity": 0.64,
+   "transition": "cut",
+   "narration": "Run at about forty kilometers per hour, and you could escape Phobos completely.",
+   "params": {
+    "kicker": "ESCAPE SPEED",
+    "lines": [
+     "~40 KM/H",
+     "AND YOU'RE GONE"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   },
+   "sfx": [
+    {
+     "at": "@escape",
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "doomed",
+   "type": "statement",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "But Phobos is doomed. Mars drags it about two meters closer every century, and its long grooves may be the first stretch marks.",
+   "params": {
+    "lines": [
+     "STRETCH",
+     "MARKS"
+    ],
+    "accent_line": 1,
+    "backdrop": "pulse",
+    "kicker": "FALLING TOWARD MARS"
+   },
+   "sfx": [
+    {
+     "at": "@doomed",
+     "name": "drone_drop",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "ring",
+   "type": "cosmos",
+   "music_intensity": 0.66,
+   "transition": "dip",
+   "narration": "In twenty to forty million years, Mars should tear it apart. The moon you were standing on becomes a ring around Mars, one that could last millions of years before it rains down.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -300,
+       0.8
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -300,
+       0.95
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": -300,
+      "r": 200,
+      "atmo": 0.25,
+      "seed": 5,
+      "atmo_color": [
+       0.9,
+       0.6,
+       0.45
+      ],
+      "rings": {
+       "inner": 1.25,
+       "outer": 1.65,
+       "squash": 0.3,
+       "angle": -10,
+       "alpha": 0.85,
+       "grow": [
+        [
+         0,
+         0
+        ],
+        [
+         "@ring",
+         0
+        ],
+        [
+         "@ring+1.5",
+         1,
+         "in_out"
+        ]
+       ],
+       "color": [
+        0.55,
+        0.5,
+        0.47
+       ],
+       "seed": 4
+      }
+     },
+     {
+      "kind": "planet",
+      "planet": "phobos",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": 0,
+      "r": [
+       [
+        0,
+        16
+       ],
+       [
+        "@apart",
+        16
+       ],
+       [
+        "@apart+0.8",
+        0
+       ]
+      ],
+      "atmo": 0.0,
+      "seed": 17,
+      "orbit": {
+       "cx": 0,
+       "cy": -300,
+       "r": 290,
+       "period": 8,
+       "phase": 0.3,
+       "squash": 0.3
+      }
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@twenty",
+     "dur": 2.6,
+     "text": "20-40 MILLION YEARS",
+     "style": "label",
+     "y": 1150,
+     "size": 54,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@apart",
+     "name": "impact",
+     "gain": -7
+    },
+    {
+     "at": "@ring",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

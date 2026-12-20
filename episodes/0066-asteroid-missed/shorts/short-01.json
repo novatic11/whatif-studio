@@ -1,0 +1,532 @@
+{
+ "title": "What If the Dinosaur-Killing Asteroid Missed?",
+ "slug": "0066-asteroid-missed-short-01",
+ "format": "vertical",
+ "pace": "fast",
+ "palette": "verdant",
+ "music_mood": "mystery",
+ "seed": 166,
+ "status": "ready",
+ "meta": {
+  "title": "What If the Asteroid That Killed the Dinosaurs Had Missed?",
+  "summary": "66 million years ago an asteroid about 10 km wide hit Mexico and ended the age of the non-bird dinosaurs. One study says the spot it hit made the disaster far worse, and mammals, including our ancestors, grew into the gap.",
+  "tags": [
+   "what if",
+   "dinosaurs",
+   "chicxulub",
+   "asteroid",
+   "mass extinction",
+   "mammals",
+   "birds are dinosaurs",
+   "science shorts"
+  ],
+  "playlist": "What If: Earth"
+ },
+ "sources": [
+  {
+   "title": "Natural History Museum: How an asteroid caused the extinction of the dinosaurs",
+   "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html"
+  },
+  {
+   "title": "Kaiho & Oshima (2017), Site of asteroid impact changed the history of life on Earth: the low probability of mass extinction, Scientific Reports",
+   "url": "https://www.nature.com/articles/s41598-017-14199-x"
+  },
+  {
+   "title": "Tohoku University: the asteroid hit an unlucky spot (press release)",
+   "url": "https://www.sci.tohoku.ac.jp/english/news/20171110-9417.html"
+  },
+  {
+   "title": "University of Edinburgh: Mammals put brawn before brains after dinosaurs died out",
+   "url": "https://www.ed.ac.uk/news/2022/mammals-put-brawn-before-brains-after-dinosaurs"
+  },
+  {
+   "title": "American Museum of Natural History: Birds are living dinosaurs",
+   "url": "https://www.amnh.org/exhibitions/fighting-dinos/birds-living-dinosaurs"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "About 66 million years ago an asteroid roughly 10 km wide hit what is now Mexico's Yucatan peninsula",
+   "source": 0
+  },
+  {
+   "claim": "The impact wiped out about three quarters of animal species, including all non-bird dinosaurs",
+   "source": 0
+  },
+  {
+   "claim": "Kaiho & Oshima: the mass extinction could only have happened if the asteroid hit hydrocarbon-rich areas covering about 13% of Earth's surface",
+   "source": 1
+  },
+  {
+   "claim": "Before the extinction many mammals were about the size of a shrew; afterwards their body size grew quickly over ~10 million years",
+   "source": 3
+  },
+  {
+   "claim": "Whether large dinosaurs would have kept dominating, or humans would have evolved, is speculation",
+   "source": 0
+  },
+  {
+   "claim": "Birds are living dinosaurs, descended from a group of theropod dinosaurs",
+   "source": 4
+  },
+  {
+   "claim": "In the Kaiho & Oshima model, soot from burning hydrocarbons in the target rock reached the stratosphere, blocked sunlight and caused global cooling",
+   "source": 1
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.58,
+   "narration": "Sixty-six million years ago, a rock about ten kilometers wide was heading for Earth. Imagine if it had missed.",
+   "params": {
+    "camera": [
+     0,
+     -250,
+     1.0
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": -200,
+      "r": 330,
+      "seed": 3
+     },
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "spin": 0.3,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": [
+       [
+        0,
+        460
+       ],
+       [
+        "@missed",
+        120,
+        "in_out"
+       ],
+       [
+        "@missed+3",
+        -520,
+        "in_out"
+       ]
+      ],
+      "y": [
+       [
+        0,
+        -800
+       ],
+       [
+        "@missed",
+        -640,
+        "in_out"
+       ],
+       [
+        "@missed+3",
+        -760,
+        "in_out"
+       ]
+      ],
+      "r": 40,
+      "atmo": 0.0,
+      "seed": 12,
+      "label": "~10 KM"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@missed",
+     "name": "whoosh",
+     "gain": -7
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Comment your guess: who would rule Earth today?",
+   "params": {
+    "lines": [
+     "WHO RULES",
+     "TODAY?"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "hit",
+   "type": "cosmos",
+   "music_intensity": 0.68,
+   "transition": "flash",
+   "narration": "Instead, it hit what's now Mexico, and about three quarters of animal species vanished, including every dinosaur that couldn't fly.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -300,
+       1.0
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -300,
+       1.12
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": -560,
+      "r": 340,
+      "seed": 3
+     },
+     {
+      "kind": "planet",
+      "planet": "rocky",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": [
+       [
+        0,
+        330
+       ],
+       [
+        "@hit",
+        40,
+        "in"
+       ]
+      ],
+      "y": [
+       [
+        0,
+        -980
+       ],
+       [
+        "@hit",
+        -720,
+        "in"
+       ]
+      ],
+      "r": [
+       [
+        0,
+        24
+       ],
+       [
+        "@hit",
+        24
+       ],
+       [
+        "@hit+0.3",
+        0
+       ]
+      ],
+      "atmo": 0.0,
+      "seed": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@three",
+     "dur": 2.6,
+     "text": "~75% OF SPECIES GONE",
+     "style": "label",
+     "y": 1250,
+     "size": 56,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@hit",
+     "name": "impact",
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "unlucky",
+   "type": "statement",
+   "music_intensity": 0.66,
+   "transition": "cut",
+   "narration": "And the spot was unlucky. One study found it hit oil-rich rock, the kind under only about thirteen percent of Earth's surface.",
+   "params": {
+    "lines": [
+     "13% OF",
+     "EARTH"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse",
+    "kicker": "AN UNLUCKY SPOT"
+   }
+  },
+  {
+   "id": "soot",
+   "type": "cosmos",
+   "music_intensity": 0.66,
+   "transition": "cut",
+   "narration": "Burning it filled the sky with soot that blotted out the Sun. Almost anywhere else, a mass extinction was far less likely.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -300,
+       1.0
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -300,
+       1.08
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "earth",
+      "spin": 0.02,
+      "seed": 3,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": -560,
+      "r": 340,
+      "atmo": [
+       [
+        0,
+        0.9
+       ],
+       [
+        "@soot",
+        3.0
+       ]
+      ],
+      "atmo_color": [
+       0.25,
+       0.22,
+       0.2
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@anywhere",
+     "dur": 2.6,
+     "text": "FAR LESS LIKELY ELSEWHERE",
+     "style": "label",
+     "y": 1250,
+     "size": 50,
+     "color": "cool"
+    }
+   ]
+  },
+  {
+   "id": "dinos",
+   "type": "figures",
+   "music_intensity": 0.62,
+   "transition": "crossfade",
+   "narration": "If it had missed, big dinosaurs might still rule the land. Mammals were mostly shrew-sized back then, living in the dinosaurs' shadow. After the impact, with the giants gone, they grew fast.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "dinosaur",
+      "x": [
+       [
+        0,
+        560
+       ],
+       [
+        10,
+        500
+       ]
+      ],
+      "y": 620,
+      "size": [
+       [
+        0,
+        200
+       ],
+       [
+        "@dinosaurs",
+        560,
+        "in_out"
+       ]
+      ],
+      "color": "accent",
+      "at": 0.2,
+      "bob": 4
+     },
+     {
+      "shape": "cat",
+      "x": 880,
+      "y": [
+       [
+        0,
+        880
+       ],
+       [
+        "@fast",
+        820
+       ]
+      ],
+      "size": [
+       [
+        0,
+        60
+       ],
+       [
+        "@fast",
+        60
+       ],
+       [
+        "@fast+1.5",
+        240,
+        "in_out"
+       ]
+      ],
+      "color": "cool",
+      "at": "@Mammals",
+      "label": "MAMMALS",
+      "label_color": "cool"
+     }
+    ]
+   }
+  },
+  {
+   "id": "us",
+   "type": "figures",
+   "music_intensity": 0.64,
+   "transition": "cut",
+   "narration": "Eventually one group of them became us. Without that rock, nobody knows if we'd ever have appeared. The planet might belong to something else entirely.",
+   "params": {
+    "backdrop": "pulse",
+    "figures": [
+     {
+      "shape": "person",
+      "x": 540,
+      "y": 640,
+      "size": [
+       [
+        0,
+        120
+       ],
+       [
+        "@us",
+        520,
+        "in_out"
+       ]
+      ],
+      "color": "text",
+      "at": 0.2,
+      "glow": 0.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@nobody",
+     "dur": 2.6,
+     "text": "PURE SPECULATION",
+     "style": "label",
+     "y": 1180,
+     "size": 50,
+     "color": "muted"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "figures",
+   "music_intensity": 0.6,
+   "transition": "dip",
+   "narration": "But here's the twist. Birds are dinosaurs. So every pigeon outside your window is a dinosaur that made it through. In a way, the asteroid did miss some of them.",
+   "params": {
+    "backdrop": "stars",
+    "figures": [
+     {
+      "shape": "dinosaur",
+      "x": 540,
+      "y": 620,
+      "size": 440,
+      "color": "muted",
+      "at": 0.1,
+      "out": "@Birds+0.4"
+     },
+     {
+      "shape": "bird",
+      "x": 540,
+      "y": [
+       [
+        0,
+        640
+       ],
+       [
+        9,
+        600
+       ]
+      ],
+      "size": 420,
+      "color": "accent",
+      "at": "@Birds+0.3",
+      "bob": 8,
+      "glow": 0.35
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@pigeon",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

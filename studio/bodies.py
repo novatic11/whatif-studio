@@ -88,6 +88,43 @@ def planet_texture(kind="earth", seed=3):
         heart = np.where(p[..., 2] > 0, np.clip(hf * 5.0, 0, 1), 0.0)
         rgb = rgb * (1 - heart[..., None]) + np.array([0.96, 0.94, 0.90]) * heart[..., None]
         return rgb, zeros, zeros, zeros
+    if kind == "io":  # sulfur-yellow plains, orange-red plume rings, scattered dark volcanic paterae
+        h = _fbm(p, seed, octaves=6, base_freq=1.6)
+        h = (h - h.mean()) / h.std()
+        rgb = _ramp(h, [(-2.5, (0.62, 0.42, 0.16)), (-0.5, (0.86, 0.72, 0.32)), (0.6, (0.93, 0.86, 0.52)),
+                        (2.5, (0.97, 0.95, 0.80))])
+        polar = np.clip((lat - 0.55) * 2.5, 0, 1)[..., None]  # darker, browner poles
+        rgb = rgb * (1 - 0.45 * polar) + np.array([0.45, 0.32, 0.20]) * 0.45 * polar
+        rng = np.random.default_rng(seed + 77)
+        n = 60
+        dirs = rng.normal(size=(n, 3))
+        dirs /= np.linalg.norm(dirs, axis=1, keepdims=True)
+        dot = np.clip((p.reshape(-1, 3) @ dirs.T).reshape(p.shape[:-1] + (n,)), -1, 1)
+        ang = np.arccos(dot) + _fbm(p, seed + 5, 4, 7.0)[..., None] * 0.012
+        rad = rng.uniform(0.012, 0.045, n) * np.where(np.arange(n) < 6, 1.6, 1.0)
+        halo = np.where(np.arange(n) < 5, 1.0, 0.0)  # a few big plume deposits (Pele-like red rings)
+        ring = (halo * np.exp(-((ang - rad * 5) / (rad * 1.6)) ** 2)).max(-1)[..., None]
+        glow = np.exp(-(ang / (rad * 2.6)) ** 2).max(-1)[..., None]  # orange-brown aprons around vents
+        vent = np.clip((rad - ang) / (rad * 0.35), 0, 1).max(-1)[..., None]
+        rgb = rgb * (1 - 0.5 * ring) + np.array([0.78, 0.33, 0.14]) * 0.5 * ring
+        rgb = rgb * (1 - 0.45 * glow) + np.array([0.55, 0.30, 0.12]) * 0.45 * glow
+        rgb = rgb * (1 - 0.9 * vent) + np.array([0.12, 0.08, 0.06]) * 0.9 * vent
+        return rgb, zeros, zeros, zeros
+    if kind == "phobos":  # dark grey-brown rubble moon: one huge crater (Stickney) facing the camera at rot0 0, plus parallel grooves
+        h = _fbm(p, seed, octaves=7, base_freq=2.2)
+        h = (h - h.mean()) / h.std()
+        rgb = _ramp(h, [(-2.5, (0.16, 0.14, 0.13)), (0, (0.30, 0.27, 0.25)), (2.5, (0.50, 0.46, 0.42))])
+        ang = np.arccos(np.clip(p[..., 2] * 0.94 + p[..., 0] * 0.34, -1, 1))  # crater centre a little off-centre
+        cr = 0.42
+        floor = np.clip((cr - ang) / 0.06, 0, 1)
+        rim = np.exp(-((ang - cr) / 0.05) ** 2)
+        bowl = np.clip(1 - ang / cr, 0, 1)
+        rgb = rgb * (1 - 0.35 * floor[..., None] * (0.4 + 0.6 * bowl[..., None]))
+        rgb = rgb * (1 - 0.6 * rim[..., None]) + np.array([0.62, 0.57, 0.52]) * 0.6 * rim[..., None]
+        wob = _fbm(p, seed + 3, 3, 3.0) * 0.08
+        groove = np.clip(np.cos((p[..., 1] + wob) * 70) * 4 - 3.2, 0, 1) * np.clip((ang - cr - 0.12) * 4, 0, 1)
+        rgb = rgb * (1 - 0.45 * groove[..., None])
+        return rgb, zeros, zeros, zeros
     if kind == "moon":
         h = _fbm(p, seed, octaves=7, base_freq=2.0)
         h = (h - h.mean()) / h.std()

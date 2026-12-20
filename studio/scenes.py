@@ -183,7 +183,7 @@ def _body_pos(b, t):
 def cosmos(ctx, t, dur, p, env):
     """Free camera over a 2D world of stars, planets and black holes.
     bodies: [{kind: star|planet|black_hole, x, y, r, ...}]
-    stars may set class: sun (default) | red_dwarf | neutron. planet kinds: earth|rocky|moon|gas|venus|pluto (heart-shaped glacier faces the camera at rot0 0).
+    stars may set class: sun (default) | red_dwarf | neutron. planet kinds: earth|rocky|moon|gas|venus|pluto|io|phobos (io: sulfur-yellow with dark volcanic vents; phobos: dark, grooved, big crater facing the camera at rot0 0; heart-shaped glacier faces the camera at rot0 0).
     planets may set tilt (radians, keyframable; default 0.35), atmo (haze strength, keyframable) and
     atmo_color [r,g,b] (haze tint, e.g. orange for Titan). planets may add rings: {inner, outer, squash, angle, alpha, grow, color, shadow} (see _draw_rings)."""
     cam = _camera(p, t)

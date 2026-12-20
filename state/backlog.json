@@ -173,9 +173,9 @@
   "added": "2026-12-17"
  },
  {
-  "idea": "What if you stood on Io?",
-  "premise": "Jupiter's moon Io is the most volcanically active world known",
-  "angle": "Hundreds of volcanoes, lava lakes, plumes hundreds of km high, Jupiter filling the sky",
+  "idea": "What if you landed on a comet?",
+  "premise": "Rosetta and Philae at comet 67P: gravity so weak Philae bounced for two hours, jets of gas, a dusty, duck-shaped world",
+  "angle": "Real mission story told as your landing",
   "scores": {
    "curiosity": 4,
    "payoff": 4,
@@ -184,34 +184,34 @@
    "freshness": 5,
    "advertiser_friendly": 5
   },
-  "added": "2026-12-19"
+  "added": "2026-12-20"
  },
  {
-  "idea": "What if the dinosaur-killing asteroid had missed?",
-  "premise": "The Chicxulub impact 66 million years ago ended the non-avian dinosaurs",
-  "angle": "Mammals stay small; what the impact actually did in hours, days, years",
-  "scores": {
-   "curiosity": 5,
-   "payoff": 4,
-   "evidence": 4,
-   "visual_fit": 4,
-   "freshness": 5,
-   "advertiser_friendly": 5
-  },
-  "added": "2026-12-19"
- },
- {
-  "idea": "What if you lived on Mars' moon Phobos?",
-  "premise": "Phobos orbits Mars three times a day and is slowly spiraling inward",
-  "angle": "Mars fills the sky, a jump could nearly launch you, and Phobos will eventually break apart",
+  "idea": "What if Earth's day were only 6 hours long?",
+  "premise": "Faster spin: stronger winds and storms, flatter planet, shorter nights; links to early Earth's faster rotation",
+  "angle": "Escalate from your morning to global weather",
   "scores": {
    "curiosity": 4,
    "payoff": 4,
-   "evidence": 4,
+   "evidence": 3,
    "visual_fit": 4,
-   "freshness": 5,
+   "freshness": 4,
    "advertiser_friendly": 5
   },
-  "added": "2026-12-19"
+  "added": "2026-12-20"
+ },
+ {
+  "idea": "What if you stood on Callisto, the most cratered moon?",
+  "premise": "Ancient battered surface, low radiation compared to Io and Europa, NASA's proposed human base site",
+  "angle": "Contrast with Io: the quiet moon of Jupiter",
+  "scores": {
+   "curiosity": 3,
+   "payoff": 4,
+   "evidence": 4,
+   "visual_fit": 4,
+   "freshness": 4,
+   "advertiser_friendly": 5
+  },
+  "added": "2026-12-20"
  }
 ]

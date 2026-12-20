@@ -1,0 +1,597 @@
+{
+ "title": "What If You Stood on Io?",
+ "slug": "0064-stand-on-io-short-01",
+ "format": "vertical",
+ "pace": "fast",
+ "palette": "ember",
+ "music_mood": "tense",
+ "seed": 164,
+ "status": "ready",
+ "meta": {
+  "title": "What If You Stood on Io, the Most Volcanic World We Know?",
+  "summary": "Jupiter's moon Io is squeezed by tides until its rock melts, feeding roughly 400 active volcanoes and plumes hundreds of kilometers high. Here's what standing there would be like, and why Jupiter keeps stealing from it.",
+  "tags": [
+   "what if",
+   "io",
+   "jupiter",
+   "moons of jupiter",
+   "volcanoes",
+   "tidal heating",
+   "space",
+   "science shorts"
+  ],
+  "playlist": "What If: Space"
+ },
+ "sources": [
+  {
+   "title": "NASA Science: Io facts",
+   "url": "https://science.nasa.gov/jupiter/moons/io/facts"
+  },
+  {
+   "title": "The Planetary Society: Io, Jupiter's chaotic volcano moon",
+   "url": "https://www.planetary.org/worlds/io"
+  },
+  {
+   "title": "NASA JPL: Galileo and Cassini image two giant plumes on Io (PIA02588)",
+   "url": "https://www.jpl.nasa.gov/images/pia02588-galileo-and-cassini-image-two-giant-plumes-on-io/"
+  },
+  {
+   "title": "NASA Science: Jupiter facts",
+   "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Jupiter's ~71,500 km equatorial radius seen from Io's ~421,700 km orbit spans about 19 degrees, about 37 times the Moon's 0.52 degrees (calculation from NASA figures)",
+   "source": 3
+  },
+  {
+   "claim": "Io is caught between Jupiter's gravity and the periodic pulls of Europa and Ganymede",
+   "source": 0
+  },
+  {
+   "claim": "Tides make Io's surface bulge up and down by as much as 100 meters",
+   "source": 0
+  },
+  {
+   "claim": "Io is the most volcanically active body in the solar system",
+   "source": 0
+  },
+  {
+   "claim": "Roughly 400 active volcanoes; lava can exceed 1,000 degrees Celsius",
+   "source": 1
+  },
+  {
+   "claim": "Pele's plume reached a total height of about 390 km",
+   "source": 2
+  },
+  {
+   "claim": "Io's orbit lies entirely within Jupiter's radiation belts",
+   "source": 0
+  },
+  {
+   "claim": "Jupiter's magnetic field strips about 1 ton of Io's material every second, forming a plasma torus of intense radiation",
+   "source": 0
+  },
+  {
+   "claim": "Io has an extremely thin atmosphere (mostly sulfur dioxide)",
+   "source": 0
+  },
+  {
+   "claim": "Io is slightly larger than Earth's Moon",
+   "source": 0
+  },
+  {
+   "claim": "Io's surface temperature is about -130 degrees Celsius",
+   "source": 0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "cosmos",
+   "music_intensity": 0.55,
+   "narration": "Stand on Io, and Jupiter fills your sky, about thirty-seven times wider than our full Moon. And the ground under your feet is alive.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -250,
+       0.95
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       -250,
+       1.05
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "gas",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 60,
+      "y": -560,
+      "r": 300,
+      "atmo": 0.0,
+      "seed": 2,
+      "label": "JUPITER"
+     },
+     {
+      "kind": "planet",
+      "planet": "io",
+      "spin": 0.03,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": -80,
+      "y": 360,
+      "r": 420,
+      "atmo": 0.0,
+      "seed": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@wider",
+     "dur": 2.6,
+     "text": "~37× THE FULL MOON",
+     "style": "label",
+     "y": 230,
+     "size": 54,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@alive",
+     "name": "drone_drop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "statement",
+   "music_intensity": 0.5,
+   "transition": "cut",
+   "narration": "Tap like if you'd risk it for that view.",
+   "params": {
+    "lines": [
+     "WORTH",
+     "THE VIEW?"
+    ],
+    "accent_line": 0,
+    "backdrop": "grid"
+   }
+  },
+  {
+   "id": "tides",
+   "type": "cosmos",
+   "music_intensity": 0.62,
+   "transition": "cut",
+   "narration": "Io, a little bigger than our Moon, is caught in a tug of war between Jupiter and two other moons, Europa and Ganymede.",
+   "params": {
+    "camera": [
+     0,
+     -300,
+     0.72
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "gas",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": -300,
+      "r": 120,
+      "atmo": 0.0,
+      "seed": 2,
+      "label": "JUPITER"
+     },
+     {
+      "kind": "planet",
+      "planet": "io",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": 0,
+      "r": 22,
+      "atmo": 0.0,
+      "seed": 4,
+      "orbit": {
+       "cx": 0,
+       "cy": -300,
+       "r": 230,
+       "period": 12,
+       "phase": 0.4,
+       "squash": 0.85
+      },
+      "label": "IO"
+     },
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": 0,
+      "r": 20,
+      "atmo": 0.0,
+      "seed": 6,
+      "orbit": {
+       "cx": 0,
+       "cy": -300,
+       "r": 370,
+       "period": 24,
+       "phase": 1.4,
+       "squash": 0.85
+      },
+      "label": "EUROPA"
+     },
+     {
+      "kind": "planet",
+      "planet": "moon",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": 0,
+      "r": 30,
+      "atmo": 0.0,
+      "seed": 21,
+      "orbit": {
+       "cx": 0,
+       "cy": -300,
+       "r": 540,
+       "period": 48,
+       "phase": 2.5,
+       "squash": 0.85
+      },
+      "label": "GANYMEDE"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@war",
+     "name": "whoosh",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "flex",
+   "type": "cosmos",
+   "music_intensity": 0.64,
+   "transition": "cut",
+   "narration": "The tides flex it so hard that its surface rises and falls by up to a hundred meters.",
+   "params": {
+    "camera": [
+     0,
+     -300,
+     1.0
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "io",
+      "spin": 0.03,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": -520,
+      "r": [
+       [
+        0,
+        300
+       ],
+       [
+        1.2,
+        318,
+        "in_out"
+       ],
+       [
+        2.4,
+        300,
+        "in_out"
+       ],
+       [
+        3.6,
+        318,
+        "in_out"
+       ],
+       [
+        4.8,
+        300,
+        "in_out"
+       ],
+       [
+        6,
+        318,
+        "in_out"
+       ],
+       [
+        7.2,
+        300,
+        "in_out"
+       ]
+      ],
+      "atmo": 0.0,
+      "seed": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@hundred",
+     "dur": 2.6,
+     "text": "UP TO 100 M",
+     "style": "label",
+     "y": 1250,
+     "size": 64,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@flex",
+     "name": "drone_drop",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "volcanoes",
+   "type": "cosmos",
+   "music_intensity": 0.7,
+   "transition": "cut",
+   "narration": "All that squeezing melts its insides. Io has about four hundred active volcanoes, more than any world we know, with lava over a thousand degrees Celsius.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -300,
+       0.9
+      ]
+     ],
+     [
+      10,
+      [
+       0,
+       -300,
+       1.15
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "io",
+      "spin": 0.05,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": -560,
+      "r": 300,
+      "atmo": 0.0,
+      "seed": 4,
+      "label": "IO"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@four",
+     "dur": 2.6,
+     "text": "~400 ACTIVE VOLCANOES",
+     "style": "label",
+     "y": 1240,
+     "size": 56,
+     "color": "accent"
+    },
+    {
+     "at": "@thousand",
+     "dur": 2.6,
+     "text": ">1,000 °C",
+     "style": "label",
+     "y": 1240,
+     "size": 72,
+     "color": "warn"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@melts",
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "plume",
+   "type": "statement",
+   "music_intensity": 0.72,
+   "transition": "crossfade",
+   "narration": "Some eruptions blast sulfur about three hundred ninety kilometers up. Io has almost no air, so it sprays straight out into space.",
+   "params": {
+    "lines": [
+     "390 KM",
+     "STRAIGHT UP"
+    ],
+    "accent_line": 0,
+    "backdrop": "pulse",
+    "kicker": "PELE'S PLUME"
+   },
+   "sfx": [
+    {
+     "at": "@blast",
+     "name": "riser",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "radiation",
+   "type": "statement",
+   "music_intensity": 0.66,
+   "transition": "cut",
+   "narration": "And you couldn't stay long. Away from the lava, the ground sits near minus one hundred thirty degrees Celsius, and Io's whole orbit runs through Jupiter's fierce radiation belts.",
+   "params": {
+    "lines": [
+     "NOWHERE",
+     "TO HIDE"
+    ],
+    "accent_line": 1,
+    "backdrop": "grid",
+    "kicker": "RADIATION"
+   }
+  },
+  {
+   "id": "end",
+   "type": "cosmos",
+   "music_intensity": 0.6,
+   "transition": "dip",
+   "narration": "Jupiter even steals from Io, about a ton of it every second, and spins it into a ring of radiation. Io feeds the very thing that makes it deadly.",
+   "params": {
+    "camera": [
+     [
+      0,
+      [
+       0,
+       -300,
+       0.85
+      ]
+     ],
+     [
+      9,
+      [
+       0,
+       -300,
+       0.95
+      ]
+     ]
+    ],
+    "bodies": [
+     {
+      "kind": "planet",
+      "planet": "gas",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": -520,
+      "r": 150,
+      "atmo": 0.0,
+      "seed": 2,
+      "rings": {
+       "inner": 2.3,
+       "outer": 2.9,
+       "squash": 0.3,
+       "angle": -8,
+       "alpha": [
+        [
+         0,
+         0
+        ],
+        [
+         "@ring",
+         0.7
+        ]
+       ],
+       "color": [
+        0.85,
+        0.45,
+        0.95
+       ],
+       "seed": 3
+      }
+     },
+     {
+      "kind": "planet",
+      "planet": "io",
+      "spin": 0.02,
+      "light_dir": [
+       -0.7,
+       -0.3,
+       0.6
+      ],
+      "x": 0,
+      "y": 0,
+      "r": 22,
+      "atmo": 0.0,
+      "seed": 4,
+      "orbit": {
+       "cx": 0,
+       "cy": -520,
+       "r": 390,
+       "period": 14,
+       "phase": 0.2,
+       "squash": 0.3
+      },
+      "label": "IO"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "at": "@ton",
+     "dur": 2.6,
+     "text": "~1 TON PER SECOND",
+     "style": "label",
+     "y": 1250,
+     "size": 56,
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "@deadly",
+     "name": "shimmer",
+     "gain": -8
+    }
+   ]
+  }
+ ]
+}

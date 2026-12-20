@@ -1,6 +1,6 @@
 {
- "sample_size": 44,
- "updated": "2026-12-19T16:00:47+00:00",
+ "sample_size": 46,
+ "updated": "2026-12-20T16:17:41+00:00",
  "lessons": [
   "Study what the top videos' hooks and first 3 seconds do differently from the bottom ones; apply it to hooks, not topics alone."
  ],
@@ -19,7 +19,7 @@
   {
    "title": "What If Earth Had No Tilt?",
    "avg_view_pct": 90.23,
-   "views": 1076
+   "views": 1077
   },
   {
    "title": "What If the Sun Suddenly Disappeared?",
@@ -34,9 +34,9 @@
  ],
  "bottom": [
   {
-   "title": "What If Every Insect Vanished Overnight?",
-   "avg_view_pct": 27.76,
-   "views": 72
+   "title": "What If You Dove to the Bottom of the Mariana Trench?",
+   "avg_view_pct": 40.66,
+   "views": 30
   },
   {
    "title": "What If You Stood on Titan, Saturn's Biggest Moon?",
@@ -46,12 +46,12 @@
   {
    "title": "What If You Could Hear Like a Bat?",
    "avg_view_pct": 11.87,
-   "views": 14
+   "views": 15
   }
  ],
  "theme_avg_view_pct": {
-  "What If: Space": 59.1,
-  "What If: Earth": 59.2,
+  "What If: Space": 58.6,
+  "What If: Earth": 59.3,
   "What If: Life": 34.3,
   "What If: Humans": 45.7
  }
